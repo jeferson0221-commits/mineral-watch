@@ -2,7 +2,7 @@
  "te-ga": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/gallium",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "te-ge": {
   "n": "Trading Economics",
@@ -22,22 +22,22 @@
  "te-co": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/cobalt",
-  "d": "2026-12-29"
+  "d": "2026-12-30"
  },
  "te-cu": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/copper",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "te-ni": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/nickel",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "te-fx": {
-  "n": "Trading Economics, USD/CNY 6.66",
+  "n": "Trading Economics, USD/CNY 6.669",
   "u": "https://tradingeconomics.com/china/currency",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "smm-re": {
   "n": "SMM weekly review (China)",
@@ -62,7 +62,7 @@
  "smm-c": {
   "n": "SMM graphite and anode page",
   "u": "https://www.metal.com/carbon-anode",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "smm-flake": {
   "n": "SMM flake graphite -195",

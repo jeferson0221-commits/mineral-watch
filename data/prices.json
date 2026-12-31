@@ -1,22 +1,22 @@
 {
- "asOf": "2026-12-30",
- "usdcny": 6.66,
- "note": "Yuan prices are converted straight at 6.66 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
+ "asOf": "2026-12-31",
+ "usdcny": 6.669,
+ "note": "Yuan prices are converted straight at 6.669 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
  "items": {
   "ga": {
    "main": {
-    "v": 1650.0,
+    "v": 1760.0,
     "unit": "CNY/kg",
     "label": "Gallium, China",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "src": "te-ga"
    },
    "d30": {
-    "p": -6.25,
+    "p": 0.0,
     "src": "te-ga"
    },
    "y1": {
-    "p": 0.0,
+    "p": 6.67,
     "src": "te-ga"
    },
    "ex": {
@@ -166,7 +166,7 @@
     "v": 49585.0,
     "unit": "USD/t",
     "label": "Cobalt benchmark",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "src": "te-co"
    },
    "d30": {
@@ -174,16 +174,16 @@
     "src": "te-co"
    },
    "y1": {
-    "p": -6.07,
+    "p": -7.07,
     "src": "te-co"
    }
   },
   "c": {
    "main": {
-    "v": 4564.3,
+    "v": 4569.58,
     "unit": "USD/t",
     "label": "Artificial graphite anode, high-end EV grade, China",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "src": "smm-c"
    },
    "d30": null,
@@ -201,35 +201,35 @@
   },
   "cu": {
    "main": {
-    "v": 5.46,
+    "v": 6.12,
     "unit": "USD/lb",
     "label": "Copper benchmark",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "src": "te-cu"
    },
    "d30": {
-    "p": -0.79,
+    "p": 11.24,
     "src": "te-cu"
    },
    "y1": {
-    "p": -4.06,
+    "p": 7.57,
     "src": "te-cu"
    }
   },
   "ni": {
    "main": {
-    "v": 14550.0,
+    "v": 14737.25,
     "unit": "USD/t",
     "label": "Nickel benchmark",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "src": "te-ni"
    },
    "d30": {
-    "p": -9.2,
+    "p": -8.04,
     "src": "te-ni"
    },
    "y1": {
-    "p": -13.13,
+    "p": -12.49,
     "src": "te-ni"
    }
   },
