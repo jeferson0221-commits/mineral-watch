@@ -325,6 +325,16 @@
    "m": []
   },
   {
+   "n": "FT",
+   "type": "major",
+   "t": "Core Lithium Ltd, CXO:ASX summary",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uTWxHbGVxOWZST2tkVXpOVkZ5YU5odkpSbG9Zd2xyMWtuSy1PNGdFNm82NWdhbVNkS0NoV3RLczA4V21CNUJaTnVGSm13elk0TERwdXpaaEUtbTl2RE9iQWl4VlNKQW96TUlLWjJOaEdiUQ?oc=5",
+   "d": "2026-12-28T17:59+00:00",
+   "m": [
+    "li"
+   ]
+  },
+  {
    "n": "Bloomberg",
    "type": "major",
    "t": "US Miner Virtus Gets $475 Million Loan for Congo Copper Projects",
@@ -384,14 +394,6 @@
    "m": [
     "cu"
    ]
-  },
-  {
-   "n": "WSJ",
-   "type": "major",
-   "t": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkNnJ2RXNTWDJUWWRJOUs5eEt5ZldsYU9UamIzbVY5YjIwY1hxSEZPU0pwSFRfSVowQTI1WE1lbmxzdjZPQTFNWjlEMjNuSUlLblRhRllYSWlLMEhpdWtpWUlleV91SC1FOXJzUnRnTUtYQXRfQjliVllWLTZuSno2Njl1RFpwT1gtVG9JLTk4dWZ6OHRj?oc=5",
-   "d": "2026-12-28T12:33+00:00",
-   "m": []
   }
  ]
 }
