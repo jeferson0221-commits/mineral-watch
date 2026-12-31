@@ -1,0 +1,617 @@
+[
+ {
+  "m": "ga",
+  "co": "Nvidia",
+  "t": "big",
+  "comp": "Gallium nitride chips that convert power inside 800-volt AI racks",
+  "lvl": "Medium",
+  "single": "No. Infineon and Innoscience are both on its supplier list, but court rulings block each from some markets.",
+  "stock": "Not disclosed",
+  "sub": "Silicon carbide or silicon can do some stages, less efficiently",
+  "shock": "Next-generation rack power slips. The GPU itself is not gallium-based.",
+  "src": [
+   "toms-gan"
+  ]
+ },
+ {
+  "m": "ga",
+  "co": "Infineon",
+  "t": "big",
+  "comp": "Makes gallium nitride power chips",
+  "lvl": "High",
+  "single": "Raw gallium comes from a market China controls 99%",
+  "stock": "Not disclosed",
+  "sub": "Also sells silicon and silicon carbide, which softens the hit",
+  "shock": "Input cost and allocation risk. It is already barred from selling the disputed chips in mainland China.",
+  "src": [
+   "toms-gan",
+   "iea"
+  ]
+ },
+ {
+  "m": "ga",
+  "co": "Navitas",
+  "t": "startup",
+  "comp": "Gallium nitride power chips are its core product",
+  "lvl": "High",
+  "single": "Depends on outside foundries, which buy the gallium",
+  "stock": "Not disclosed",
+  "sub": "Has a silicon carbide line, but gallium nitride is the AI story",
+  "shock": "Small and concentrated, so a gallium squeeze hits most of its growth plan.",
+  "src": [
+   "thestreet"
+  ]
+ },
+ {
+  "m": "ga",
+  "co": "AXT",
+  "t": "startup",
+  "comp": "Gallium arsenide, germanium and indium phosphide wafers",
+  "lvl": "High",
+  "single": "Yes. Its plants are in China",
+  "stock": "Not disclosed",
+  "sub": "None quickly. The plants are the business",
+  "shock": "Permits decide revenue. North America fell to 1% of sales in early 2026.",
+  "src": [
+   "axt"
+  ]
+ },
+ {
+  "m": "ge",
+  "co": "Corning",
+  "t": "big",
+  "comp": "Germanium dioxide in the core of optical fiber",
+  "lvl": "High",
+  "single": "Not disclosed",
+  "stock": "Not disclosed",
+  "sub": "No easy swap for standard fiber cores",
+  "shock": "Fiber is already short. Losing germanium would stretch lead times further.",
+  "src": [
+   "introl",
+   "trendforce"
+  ]
+ },
+ {
+  "m": "ge",
+  "co": "Meta and Amazon",
+  "t": "big",
+  "comp": "Buy the fiber that links AI clusters",
+  "lvl": "Medium",
+  "single": "Both have Corning deals. Meta's runs up to $6 billion through 2030",
+  "stock": "They lock in supply by contract",
+  "sub": "Copper links for short runs only",
+  "shock": "Contract holders get served first. Smaller data center builders wait.",
+  "src": [
+   "introl",
+   "metalnomist"
+  ]
+ },
+ {
+  "m": "ge",
+  "co": "Umicore",
+  "t": "big",
+  "comp": "Refines and recycles germanium in Belgium",
+  "lvl": "Low",
+  "single": "No. Over half its germanium is recycled",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "Likely winner. Scarcity raises the value of non-Chinese supply.",
+  "src": [
+   "expind"
+  ]
+ },
+ {
+  "m": "ge",
+  "co": "LightPath",
+  "t": "startup",
+  "comp": "Infrared lenses and thermal cameras",
+  "lvl": "Medium",
+  "single": "Makes its own glass in Orlando",
+  "stock": "Not disclosed",
+  "sub": "Yes. Its BlackDiamond glass replaces germanium in many lenses",
+  "shock": "Likely winner in defense optics. It does nothing for AI fiber.",
+  "src": [
+   "expind"
+  ]
+ },
+ {
+  "m": "nd",
+  "co": "Western Digital",
+  "t": "big",
+  "comp": "Magnets that move the arm in every hard drive",
+  "lvl": "Medium",
+  "single": "Not disclosed",
+  "stock": "Not disclosed",
+  "sub": "Recovers rare earths from old drives with Microsoft",
+  "shock": "Bulk AI storage gets dearer or slower to ship.",
+  "src": [
+   "toms-wd"
+  ]
+ },
+ {
+  "m": "nd",
+  "co": "General Motors",
+  "t": "big",
+  "comp": "EV motor magnets",
+  "lvl": "Low",
+  "single": "No. MP Materials and Noveon both supply it",
+  "stock": "Long-term US contracts, about 1,000 tonnes a year from MP",
+  "sub": "Already moved to US supply",
+  "shock": "Better covered than rivals. It pays more in normal years for that cover.",
+  "src": [
+   "tesla-re",
+   "noveon"
+  ]
+ },
+ {
+  "m": "nd",
+  "co": "Tesla",
+  "t": "big",
+  "comp": "Motor magnets, plus about 3.5 kg in each Optimus robot",
+  "lvl": "High",
+  "single": "Relied on Chinese magnets for Optimus",
+  "stock": "Not disclosed",
+  "sub": "Promised a rare-earth-free motor in 2023. None confirmed in cars yet",
+  "shock": "Robots stall first. Musk said magnet limits hit Optimus in 2025.",
+  "src": [
+   "tesla-re"
+  ]
+ },
+ {
+  "m": "nd",
+  "co": "Noveon Magnetics",
+  "t": "startup",
+  "comp": "Makes magnets in Texas from recycled material",
+  "lvl": "Medium",
+  "single": "Mixes scrap and new material",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "Demand jumps, but it still needs feedstock. Raised $215 million in January 2026.",
+  "src": [
+   "noveon"
+  ]
+ },
+ {
+  "m": "dy",
+  "co": "ASML",
+  "t": "big",
+  "comp": "Magnets in lithography machines",
+  "lvl": "Medium",
+  "single": "Not disclosed",
+  "stock": "Began preparing in early 2024. Says its plans stay in place",
+  "sub": "Not disclosed",
+  "shock": "A long cutoff could slow the machines every advanced chip needs. It reported no material customer impact to date.",
+  "src": [
+   "asml"
+  ]
+ },
+ {
+  "m": "dy",
+  "co": "Ford",
+  "t": "big",
+  "comp": "EV and hybrid motor magnets",
+  "lvl": "High",
+  "single": "Not disclosed",
+  "stock": "Thin enough that Explorer output stopped in May 2025",
+  "sub": "Fewer heavy rare earths per magnet, slowly",
+  "shock": "Factory stoppages, not just higher cost. It has already happened once.",
+  "src": [
+   "ford-mag"
+  ]
+ },
+ {
+  "m": "dy",
+  "co": "Tesla",
+  "t": "big",
+  "comp": "High-heat magnets for motors and Optimus",
+  "lvl": "High",
+  "single": "Needs Chinese export licenses for some magnets",
+  "stock": "Not disclosed",
+  "sub": "Rare-earth-free motor still unproven at scale",
+  "shock": "License delays push back robot output.",
+  "src": [
+   "tesla-re"
+  ]
+ },
+ {
+  "m": "dy",
+  "co": "Vulcan Elements",
+  "t": "startup",
+  "comp": "Magnet plant in North Carolina, mainly for the Pentagon",
+  "lvl": "High",
+  "single": "Needs separated heavy rare earths, which China dominates",
+  "stock": "Not disclosed",
+  "sub": "Partners with ReElement on recycled oxides",
+  "shock": "Has the customer and a planned $620 million Pentagon loan. Feedstock is the weak link.",
+  "src": [
+   "vulcan"
+  ]
+ },
+ {
+  "m": "tb",
+  "co": "TSMC",
+  "t": "big",
+  "comp": "Magnets in fab robots and automation motors",
+  "lvl": "Medium",
+  "single": "Indirect. It buys the equipment, not the metal",
+  "stock": "Not disclosed",
+  "sub": "Reportedly testing motors with no rare earths. Not confirmed",
+  "shock": "New fab build-out slows before running fabs do.",
+  "src": [
+   "tsmc-motor"
+  ]
+ },
+ {
+  "m": "tb",
+  "co": "General Motors",
+  "t": "big",
+  "comp": "Heat-resistant EV motor magnets",
+  "lvl": "Medium",
+  "single": "US magnet supply, but heavy rare earth separation there is still small",
+  "stock": "Long-term contract with MP Materials",
+  "sub": "Lower terbium recipes",
+  "shock": "Covered on neodymium, less so on terbium.",
+  "src": [
+   "tesla-re",
+   "usgs"
+  ]
+ },
+ {
+  "m": "tb",
+  "co": "Vulcan Elements",
+  "t": "startup",
+  "comp": "Defense-grade magnets",
+  "lvl": "High",
+  "single": "Same heavy rare earth gap as dysprosium",
+  "stock": "Not disclosed",
+  "sub": "Recycled oxides",
+  "shock": "Price floors help its suppliers. A cutoff would still starve the line.",
+  "src": [
+   "vulcan"
+  ]
+ },
+ {
+  "m": "li",
+  "co": "Tesla",
+  "t": "big",
+  "comp": "Car packs and Megapack storage for grids and data centers",
+  "lvl": "Medium",
+  "single": "Runs its own Texas lithium refinery since January 2026",
+  "stock": "Not disclosed",
+  "sub": "Chemistry changes still need lithium",
+  "shock": "Refining at home helps. It still needs ore.",
+  "src": [
+   "tesla-li"
+  ]
+ },
+ {
+  "m": "li",
+  "co": "General Motors",
+  "t": "big",
+  "comp": "EV battery packs",
+  "lvl": "Medium",
+  "single": "Holds rights to all Phase 1 output from Thacker Pass, Nevada",
+  "stock": "Supply contract, not a stockpile",
+  "sub": "Exploring sodium-ion",
+  "shock": "Exposed until the Nevada mine delivers.",
+  "src": [
+   "gm-li"
+  ]
+ },
+ {
+  "m": "li",
+  "co": "Ford",
+  "t": "big",
+  "comp": "Lithium iron phosphate cells for cars and storage",
+  "lvl": "Medium",
+  "single": "Uses licensed CATL technology",
+  "stock": "Not disclosed",
+  "sub": "Avoids cobalt and nickel, not lithium",
+  "shock": "Cheaper chemistry, but reliant on a Chinese license.",
+  "src": [
+   "ford-lfp"
+  ]
+ },
+ {
+  "m": "li",
+  "co": "Redwood Materials",
+  "t": "startup",
+  "comp": "Recovers lithium, cobalt, nickel and copper from old packs",
+  "lvl": "Low",
+  "single": "Feedstock is US scrap",
+  "stock": "Scrap is its stockpile",
+  "sub": "It is the substitute",
+  "shock": "Likely winner when prices rise. Low lithium prices are its real risk.",
+  "src": [
+   "redwood"
+  ]
+ },
+ {
+  "m": "co",
+  "co": "CMOC and Glencore",
+  "t": "big",
+  "comp": "Mine cobalt in DR Congo",
+  "lvl": "High",
+  "single": "Yes. Congo controls the export door",
+  "stock": "Not disclosed",
+  "sub": "Glencore is reported to be weighing a metal plant in Congo",
+  "shock": "Volumes stop, prices rise. Already-exported stock wins.",
+  "src": [
+   "bench-co",
+   "inn-co"
+  ]
+ },
+ {
+  "m": "co",
+  "co": "Long-range EV makers",
+  "t": "big",
+  "comp": "Nickel-manganese-cobalt cathodes",
+  "lvl": "Medium",
+  "single": "Refined cobalt is 76% Chinese",
+  "stock": "Not disclosed",
+  "sub": "Yes. Cobalt-free packs are over half the global EV market",
+  "shock": "Premium models lose margin. Entry models mostly do not notice.",
+  "src": [
+   "iea"
+  ]
+ },
+ {
+  "m": "co",
+  "co": "Redwood Materials",
+  "t": "startup",
+  "comp": "Largest US source of recovered cobalt and nickel, by its own account",
+  "lvl": "Low",
+  "single": "US scrap",
+  "stock": "Scrap is its stockpile",
+  "sub": "It is the substitute",
+  "shock": "Likely winner. Cobalt is up about 6% in a month, which lifts what it sells.",
+  "src": [
+   "redwood",
+   "te-co"
+  ]
+ },
+ {
+  "m": "c",
+  "co": "Panasonic",
+  "t": "big",
+  "comp": "Anodes for US-made EV cells",
+  "lvl": "High",
+  "single": "Trying to add US supply. NOVONIX samples are in testing",
+  "stock": "Not disclosed",
+  "sub": "Silicon anode material from Sila",
+  "shock": "US cell plants still lean on Chinese graphite, now with heavy US duties on top.",
+  "src": [
+   "novonix",
+   "sila"
+  ]
+ },
+ {
+  "m": "c",
+  "co": "NOVONIX",
+  "t": "startup",
+  "comp": "Synthetic graphite plant in Tennessee",
+  "lvl": "Low",
+  "single": "US feedstock",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "A cutoff helps demand. Its risk is finishing the plant on time.",
+  "src": [
+   "novonix"
+  ]
+ },
+ {
+  "m": "c",
+  "co": "Sila",
+  "t": "startup",
+  "comp": "Silicon anode material that replaces graphite",
+  "lvl": "Low",
+  "single": "Makes it in Washington state",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "Likely winner. Raised $300 million in July 2026.",
+  "src": [
+   "sila"
+  ]
+ },
+ {
+  "m": "c",
+  "co": "Molten Industries",
+  "t": "startup",
+  "comp": "Graphite made from US natural gas",
+  "lvl": "Low",
+  "single": "US gas",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "Too small to fill a gap yet. Its plant makes about 300 tonnes a year.",
+  "src": [
+   "molten"
+  ]
+ },
+ {
+  "m": "cu",
+  "co": "Microsoft",
+  "t": "big",
+  "comp": "Power and cooling copper in data centers",
+  "lvl": "Medium",
+  "single": "No. Copper is widely traded",
+  "stock": "Not disclosed",
+  "sub": "Aluminum for some cable",
+  "shock": "Cost rises before supply fails. One older Chicago site used 2,177 tons.",
+  "src": [
+   "ms-cu"
+  ]
+ },
+ {
+  "m": "cu",
+  "co": "Data center builders",
+  "t": "big",
+  "comp": "About 20 to 40 tonnes per megawatt, by one estimate",
+  "lvl": "Medium",
+  "single": "No, but transformers and switchgear are bottlenecks",
+  "stock": "Not disclosed",
+  "sub": "Aluminum, and higher rack voltage that needs less copper",
+  "shock": "Budgets grow and equipment lead times stretch.",
+  "src": [
+   "smm-cu",
+   "toms-gan"
+  ]
+ },
+ {
+  "m": "cu",
+  "co": "Anglo American",
+  "t": "big",
+  "comp": "Los Bronces mine, Chile",
+  "lvl": "High",
+  "single": "One mine, shut by court order to at least Jan 15",
+  "stock": "Not relevant",
+  "sub": "None",
+  "shock": "This is the shock, and it is happening now.",
+  "src": [
+   "te-cu"
+  ]
+ },
+ {
+  "m": "cu",
+  "co": "Cuprum Metals",
+  "t": "startup",
+  "comp": "Gets copper out of sulfide ore and mine waste",
+  "lvl": "Low",
+  "single": "Works on ore others leave behind",
+  "stock": "None. It is early stage",
+  "sub": "It is extra supply, not a swap",
+  "shock": "High copper prices help its case, but it is too early to fill a gap. Raised $19.4 million in June 2026.",
+  "src": [
+   "cuprum"
+  ]
+ },
+ {
+  "m": "ni",
+  "co": "Tesla and Panasonic",
+  "t": "big",
+  "comp": "High-nickel cells for long-range cars",
+  "lvl": "Low",
+  "single": "Refining is split between Indonesia and China",
+  "stock": "Not disclosed",
+  "sub": "Yes. Iron phosphate cells use none",
+  "shock": "Little today, since nickel is in surplus. An Indonesian ore cut is the risk.",
+  "src": [
+   "te-ni"
+  ]
+ },
+ {
+  "m": "ni",
+  "co": "General Motors",
+  "t": "big",
+  "comp": "Nickel-rich EV cells",
+  "lvl": "Low",
+  "single": "Not disclosed",
+  "stock": "Not disclosed",
+  "sub": "Developing manganese-rich cells with LG",
+  "shock": "Falling nickel prices help it for now.",
+  "src": [
+   "gm-li",
+   "te-ni"
+  ]
+ },
+ {
+  "m": "ni",
+  "co": "Redwood Materials",
+  "t": "startup",
+  "comp": "Recovered nickel",
+  "lvl": "Medium",
+  "single": "US scrap",
+  "stock": "Scrap is its stockpile",
+  "sub": "It is the substitute",
+  "shock": "The squeeze here is a glut. Low nickel prices cut what recycled metal earns.",
+  "src": [
+   "redwood",
+   "te-ni"
+  ]
+ },
+ {
+  "m": "sb",
+  "co": "Backup power suppliers",
+  "t": "big",
+  "comp": "Lead-antimony plates in some lead-acid batteries",
+  "lvl": "Medium",
+  "single": "Not checked",
+  "stock": "Not checked",
+  "sub": "Yes. Lead-calcium plates, or lithium backup",
+  "shock": "A cost bump, not a stop. Data centers can switch battery types.",
+  "src": [
+   "usgs"
+  ]
+ },
+ {
+  "m": "sb",
+  "co": "US Antimony",
+  "t": "startup",
+  "comp": "Smelts antimony for the US stockpile",
+  "lvl": "Low",
+  "single": "Sole supplier on a $245 million federal contract",
+  "stock": "It is filling the US stockpile",
+  "sub": "It is the substitute",
+  "shock": "A renewed Chinese ban raises its value. Falling prices are the present risk.",
+  "src": [
+   "sb-us"
+  ]
+ },
+ {
+  "m": "sb",
+  "co": "Perpetua Resources",
+  "t": "startup",
+  "comp": "Stibnite gold and antimony mine, Idaho",
+  "lvl": "Low",
+  "single": "One mine",
+  "stock": "None until about 2029",
+  "sub": "It is the substitute",
+  "shock": "Too late to help with a 2027 cutoff.",
+  "src": [
+   "sb-us"
+  ]
+ },
+ {
+  "m": "w",
+  "co": "TSMC",
+  "t": "big",
+  "comp": "Tungsten gas for the contacts in every advanced chip",
+  "lvl": "High",
+  "single": "Unclear. Trade press said two Japanese suppliers would stop on July 1, 2026. Later reports say one had secured material for existing orders",
+  "stock": "Not disclosed",
+  "sub": "Molybdenum in some layers, years to spread",
+  "shock": "The most direct link from a mineral here to AI chip output. The two Japanese makers were about a quarter of world capacity.",
+  "src": [
+   "wf6",
+   "wf6b"
+  ]
+ },
+ {
+  "m": "w",
+  "co": "Samsung and SK hynix",
+  "t": "big",
+  "comp": "Same gas, used heavily in memory",
+  "lvl": "High",
+  "single": "Unclear, for the same reason as TSMC",
+  "stock": "Not disclosed",
+  "sub": "Molybdenum in some memory layers",
+  "shock": "Memory for AI servers gets dearer. Trade blogs report large contract increases, which are not confirmed by the companies.",
+  "src": [
+   "wf6",
+   "wf6b"
+  ]
+ },
+ {
+  "m": "w",
+  "co": "Almonty",
+  "t": "startup",
+  "comp": "Tungsten mines in Portugal and South Korea",
+  "lvl": "Low",
+  "single": "Own mines outside China",
+  "stock": "Not disclosed",
+  "sub": "It is the substitute",
+  "shock": "Likely winner. Third-quarter revenue rose 382% on the year.",
+  "src": [
+   "almonty"
+  ]
+ }
+]

@@ -1,0 +1,382 @@
+{
+ "te-ga": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/gallium",
+  "d": "2026-12-30"
+ },
+ "te-ge": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/germanium",
+  "d": "2026-12-30"
+ },
+ "te-nd": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/neodymium",
+  "d": "2026-12-30"
+ },
+ "te-li": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/lithium",
+  "d": "2026-12-30"
+ },
+ "te-co": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/cobalt",
+  "d": "2026-12-29"
+ },
+ "te-cu": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/copper",
+  "d": "2026-12-30"
+ },
+ "te-ni": {
+  "n": "Trading Economics",
+  "u": "https://tradingeconomics.com/commodity/nickel",
+  "d": "2026-12-30"
+ },
+ "te-fx": {
+  "n": "Trading Economics, USD/CNY 6.66",
+  "u": "https://tradingeconomics.com/china/currency",
+  "d": "2026-12-30"
+ },
+ "smm-re": {
+  "n": "SMM weekly review (China)",
+  "u": "https://news.metal.com/newscontent/CSQ7MXPPFQXN7AEHKHSTL75Q4KFGPGS6ZGIWRKI-pr-nd-retreats-after-rapid-rise-medium-heavy-rare-earth-diverges-under-pressure-smm-rare-earth-weekly-review",
+  "d": "2026-12-24"
+ },
+ "smm-rex": {
+  "n": "SMM ex-China weekly review",
+  "u": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review",
+  "d": "2026-12-24"
+ },
+ "ref-rd": {
+  "n": "SMM figures, collected by Rare Earth Fund",
+  "u": "https://rareearthfund.com/market-data",
+  "d": "2026-12-28"
+ },
+ "smi": {
+  "n": "Strategic Metals Invest (dealer price)",
+  "u": "https://strategicmetalsinvest.com/current-strategic-metals-prices/",
+  "d": "2026-12-30"
+ },
+ "smm-c": {
+  "n": "SMM graphite and anode page",
+  "u": "https://www.metal.com/carbon-anode",
+  "d": "2026-12-30"
+ },
+ "smm-flake": {
+  "n": "SMM flake graphite -195",
+  "u": "https://www.metal.com/carbon-anode/202005210038",
+  "d": "2026-10-08"
+ },
+ "smm-sb": {
+  "n": "SMM antimony weekly review",
+  "u": "https://news.metal.com/newscontent/LN22PHKT77ZDUVU7C4OAFLB2RGI3K4XRL5I6N2Y-the-antimony-market-lacked-trading-enthusiasm-near-the-end-of-the-year-with-quotes-consolidating-across-the-board-smm-antimony-market-spot-weekly-review",
+  "d": "2026-12-28"
+ },
+ "smm-sb1": {
+  "n": "SMM antimony weekly review",
+  "u": "https://news.metal.com/newscontent/U6CEIJ4TFCRQXXU3EKGGUHLKOTVUGDHOXMVQGZY-antimony-market-rebound-repair-smm-antimony-market-spot-weekly-review",
+  "d": "2026-11-30"
+ },
+ "melt": {
+  "n": "MeltValue",
+  "u": "https://meltvalue.com/antimony-price",
+  "d": "2026-12-30"
+ },
+ "yatech": {
+  "n": "Yatech tungsten tracker",
+  "u": "https://www.yatechmaterials.com/tungsten-price/",
+  "d": "2026-12-30"
+ },
+ "cmr-w": {
+  "n": "Fastmarkets, quoted by Canadian Mining Report",
+  "u": "https://www.canadianminingreport.com/blog/tungsten-price-holds-above-2-600-as-cme-futures-launch-december-7-what-a-january-1-defense-deadline-means-for-canadian-tungsten-stocks",
+  "d": "2026-11-20"
+ },
+ "crux-w": {
+  "n": "Fastmarkets, quoted by Crux Investor",
+  "u": "https://www.cruxinvestor.com/posts/western-tungsten-premium-moves-non-chinese-miners-best-bid-away-from-china",
+  "d": "2025-12-05"
+ },
+ "oregon-ga": {
+  "n": "Benchmark price, quoted by The Oregon Group",
+  "u": "https://theoregongroup.com/latest-news/china-sends-first-gallium-shipment-to-us-since-2023-as-exports-jump-783/",
+  "d": "2026-11-26"
+ },
+ "iea": {
+  "n": "IEA Global Critical Minerals Outlook 2026",
+  "u": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+  "d": "2026-07-16"
+ },
+ "usgs": {
+  "n": "USGS Mineral Commodity Summaries 2026",
+  "u": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+  "d": "2026-02"
+ },
+ "usgs-cn": {
+  "n": "USGS China study, quoted by AlloyIndex",
+  "u": "https://alloyindex.com/news/china-gallium-germanium-antimony-export-controls/",
+  "d": "2026-11-27"
+ },
+ "vester": {
+  "n": "IMF staff and IEA figures, collected by Our Elements",
+  "u": "https://vester.si/our-elements/elements/terbium/power/",
+  "d": "2024"
+ },
+ "oregon-mm": {
+  "n": "The Oregon Group",
+  "u": "https://theoregongroup.com/latest-news/thai-chemical-curbs-reportedly-halt-myanmar-rare-earth-mines-that-feed-china/",
+  "d": "2026-12-11"
+ },
+ "oregon-truce": {
+  "n": "The Oregon Group",
+  "u": "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
+  "d": "2026-12-24"
+ },
+ "asiatimes": {
+  "n": "Asia Times",
+  "u": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+  "d": "2026-12-24"
+ },
+ "invlive": {
+  "n": "investingLive",
+  "u": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+  "d": "2026-12-28"
+ },
+ "matdis": {
+  "n": "Materials Dispatch, citing MOFCOM notices 58 and 59",
+  "u": "https://www.materialsdispatch.com/en/blog/china-november-2026-export-control-cliff",
+  "d": "2026-12-05"
+ },
+ "alloy": {
+  "n": "AlloyIndex",
+  "u": "https://alloyindex.com/news/china-gallium-germanium-antimony-export-controls/",
+  "d": "2026-11-27"
+ },
+ "cmr-bill": {
+  "n": "Canadian Mining Report",
+  "u": "https://www.canadianminingreport.com/blog/house-passes-chip-export-controls-331-0-what-china-s-commerce-ministry-said-on-countermeasures-and-which-critical-mineral-controls-are-paused-until-january-2027",
+  "d": "2026-12-22"
+ },
+ "cnbc-bill": {
+  "n": "CNBC",
+  "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+  "d": "2026-12-27"
+ },
+ "oregon-dod": {
+  "n": "The Oregon Group",
+  "u": "https://theoregongroup.com/latest-news/pentagon-china-minerals-ban-supply-10-years/",
+  "d": "2026-11-03"
+ },
+ "bench-co": {
+  "n": "Benchmark Mineral Intelligence",
+  "u": "https://source.benchmarkminerals.com/article/drc-announces-new-four-month-cobalt-export-ban",
+  "d": "2026-11"
+ },
+ "inn-co": {
+  "n": "Investing News Network",
+  "u": "https://investingnews.com/drc-reimposes-cobalt-export-ban/",
+  "d": "2026-11"
+ },
+ "smm-zim": {
+  "n": "SMM",
+  "u": "https://news.metal.com/newscontent/NFRKBI2VWP4QJGJG33RJKXF7EI6TYZAT3BGIN7Q-zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas",
+  "d": "2026-12"
+ },
+ "trendforce": {
+  "n": "TrendForce, via Yahoo Finance",
+  "u": "https://finance.yahoo.com/technology/ai/articles/glw-vz-cohr-focus-ai-170924740.html",
+  "d": "2026"
+ },
+ "smm-cu": {
+  "n": "SMM",
+  "u": "https://news.metal.com/newscontent/104160535-ai-data-centers-use-20-40-tonnes-of-copper-per-mw-adding-new-demand",
+  "d": "2026"
+ },
+ "toms-gan": {
+  "n": "Tom's Hardware",
+  "u": "https://www.tomshardware.com/tech-industry/chinas-top-court-bars-infineon-from-selling-gan-power-chips-in-china",
+  "d": "2026"
+ },
+ "thestreet": {
+  "n": "TheStreet",
+  "u": "https://www.thestreet.com/investing/ai-data-center-power-chips-navitas-microchip",
+  "d": "2026"
+ },
+ "axt": {
+  "n": "Semiconductor Today",
+  "u": "https://www.semiconductor-today.com/news_items/2026/may/axt-050526.shtml",
+  "d": "2026-05-05"
+ },
+ "introl": {
+  "n": "Introl",
+  "u": "https://introl.com/blog/germanium-chokepoint-china-fiber-optic-supply-chain-2026",
+  "d": "2026"
+ },
+ "metalnomist": {
+  "n": "Metalnomist",
+  "u": "https://www.metalnomist.com/2026/10/amazon-corning-fiber-optics-deal.html",
+  "d": "2026-10"
+ },
+ "expind": {
+  "n": "Exponential Industry",
+  "u": "https://exponentialindustry.com/blog/2026-06-22-germanium-chokepoint-ai-data-center-fiber/",
+  "d": "2026-06-22"
+ },
+ "toms-wd": {
+  "n": "Tom's Hardware",
+  "u": "https://www.tomshardware.com/pc-components/hdds/wd-launches-hdd-recycling-process-that-reclaims-rare-earth-elements-cuts-out-china",
+  "d": "2025"
+ },
+ "tesla-re": {
+  "n": "Rare Earth Mining",
+  "u": "https://rare-earth-mining.com/tesla-rare-earth/",
+  "d": "2026"
+ },
+ "noveon": {
+  "n": "Rare Earth Directory",
+  "u": "https://rareearthdirectory.com/rare-earth-companies-in-the-us/noveon-magnetics/",
+  "d": "2026"
+ },
+ "asml": {
+  "n": "ASML Annual Report 2025",
+  "u": "https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf",
+  "d": "2026"
+ },
+ "ford-mag": {
+  "n": "Sponsored release, via Nasdaq",
+  "u": "https://www.nasdaq.com/press-release/why-rare-earth-magnets-are-real-battlefield-between-us-and-china-2026-02-27",
+  "d": "2026-02-27"
+ },
+ "vulcan": {
+  "n": "SMM",
+  "u": "https://news.metal.com/newscontent/103610667-multiple-countries-continue-to-develop-rare-earth-mineral-resources-as-the-us-increases-financial-support-for-existing-rare-earth-producers-smm-weekly-overseas-rare-earth-review",
+  "d": "2025-11"
+ },
+ "tsmc-motor": {
+  "n": "TMC Insight",
+  "u": "https://insight.tmcnet.com/insight/rare-earth-risks-spur-tsmc-to-explore-alternative-fab-motors-72db45",
+  "d": "2026"
+ },
+ "tesla-li": {
+  "n": "Charged EVs",
+  "u": "https://chargedevs.com/features/forget-about-x-ai-and-robots-tesla-is-quietly-building-a-complete-ev-battery-supply-chain/",
+  "d": "2026"
+ },
+ "gm-li": {
+  "n": "Enki AI",
+  "u": "https://enkiai.com/ev/gm-battery-critical-minerals/",
+  "d": "2026"
+ },
+ "ford-lfp": {
+  "n": "BigGo Finance",
+  "u": "https://finance.biggo.com/news/2802b2c5-0d71-4f6f-8710-7bbfbe807c2e",
+  "d": "2026"
+ },
+ "redwood": {
+  "n": "Redwood testimony to Congress",
+  "u": "https://d1dth6e84htgma.cloudfront.net/04_22_2026_ENVT_Testimony_Gubkin_a0bf038a5c.pdf",
+  "d": "2026-04-22"
+ },
+ "novonix": {
+  "n": "NOVONIX, SEC Form 6-K",
+  "u": "https://www.sec.gov/Archives/edgar/data/0001859795/000119312526378825/nvx-ex99_1.htm",
+  "d": "2026"
+ },
+ "sila": {
+  "n": "TechCrunch",
+  "u": "https://techcrunch.com/2026/07/21/bucking-ev-slowdown-sila-raises-300m-to-expand-battery-materials-factory/",
+  "d": "2026-07-21"
+ },
+ "molten": {
+  "n": "TechCrunch",
+  "u": "https://techcrunch.com/2026/11/18/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly/",
+  "d": "2026-11-18"
+ },
+ "ms-cu": {
+  "n": "Skillings",
+  "u": "https://www.skillings.net/copper-demand-ai-data-centers-2026-outlook-and-deficit-impact/",
+  "d": "2026"
+ },
+ "sb-us": {
+  "n": "The Daily Breakdown",
+  "u": "https://thedailybreakdown.com/p/tearing-apart-the-antimony-countdown",
+  "d": "2026"
+ },
+ "wf6": {
+  "n": "The Front Runners",
+  "u": "https://thefrontrunners.io/article/tungsten-hexafluoride-shortage-japan-shutdown",
+  "d": "2026"
+ },
+ "wf6b": {
+  "n": "Pure Tungsten",
+  "u": "https://www.puretungsten.io/insights/tungsten-semiconductors-ai",
+  "d": "2026"
+ },
+ "almonty": {
+  "n": "Canadian Mining Report",
+  "u": "https://www.canadianminingreport.com/blog/tungsten-price-holds-above-2-600-as-cme-futures-launch-december-7-what-a-january-1-defense-deadline-means-for-canadian-tungsten-stocks",
+  "d": "2026-12-03"
+ },
+ "spg-w": {
+  "n": "S&P Global tungsten report",
+  "u": "https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20Tungsten%20-%2008052026.pdf",
+  "d": "2026"
+ },
+ "vester-sb": {
+  "n": "UK assessment, quoted by Our Elements",
+  "u": "https://vester.si/our-elements/elements/antimony/power/",
+  "d": "2024"
+ },
+ "cuprum": {
+  "n": "Cuprum Metals press release",
+  "u": "https://www.aap.com.au/aapreleases/cision20260618ae86756/",
+  "d": "2026-06-18"
+ },
+ "bne-co": {
+  "n": "bne IntelliNews, via Yahoo Finance",
+  "u": "https://finance.yahoo.com/energy/articles/congos-cobalt-ban-leads-africas-145121828.html",
+  "d": "2026-11-26"
+ },
+ "ng-zim": {
+  "n": "NewsGhana",
+  "u": "https://newsghana.com.gh/zimbabwe-lithium-concentrate-export-ban-january/",
+  "d": "2026-12-17"
+ },
+ "reu-indo": {
+  "n": "Reuters, via Business Recorder",
+  "u": "https://www.brecorder.com/news/40455796/indonesian-mining-shares-drop-after-new-60-government-levy-ruling",
+  "d": "2026-12-29"
+ },
+ "bbg-retal": {
+  "n": "Bloomberg, via Yahoo Finance",
+  "u": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+  "d": "2026-12-30"
+ },
+ "cbs-bill": {
+  "n": "CBS News",
+  "u": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china",
+  "d": "2026-12-30"
+ },
+ "oregon-waiver": {
+  "n": "The Oregon Group",
+  "u": "https://theoregongroup.com/latest-news/pentagon-set-to-grant-waivers-jan-1-ban-chinese-magnets-tungsten-western-supply-falls-short/",
+  "d": "2026-12-07"
+ },
+ "nm-cu": {
+  "n": "The Northern Miner",
+  "u": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
+  "d": "2026-12-30"
+ },
+ "smm-ga": {
+  "n": "SMM gallium and indium page",
+  "u": "https://www.metal.com/indium-germanium-gallium",
+  "d": "2026-12-30"
+ },
+ "aclara": {
+  "n": "Reuters, via Mining.com.au",
+  "u": "https://mining.com.au/aclara-delays-us-chile-rare-earths-projects-to-2029/",
+  "d": "2026-12-30"
+ }
+}

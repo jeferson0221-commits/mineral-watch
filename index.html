@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-look="dark">
+<head>
+<meta charset="utf-8">
+<title>Mineral Watch</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/180.png">
+<link rel="apple-touch-icon" href="icons/180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mineral Watch">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#050508">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@700;800&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.look=localStorage.getItem('mw-look')||'dark'}catch{}</script>
+<style>
+:root{--display:Oxanium,"Arial Narrow",system-ui,sans-serif;--body:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-look=dark]{color-scheme:dark;--bg:#050508;--ink:#fff;--soft:#c5cad6;--up:#3be584;--down:#ff7a70;--lift:#1b1c24}
+[data-look=light]{color-scheme:light;--bg:#fff;--ink:#000;--soft:#2f333c;--up:#00602b;--down:#ab120a;--lift:#e9ebf0}
+/* Worked out again on every element that sets its own mineral colour. */
+[data-look=dark] :is(body,[style*="--hue-d"]){--accent:var(--hue-d);--plate:color-mix(in oklab,var(--hue-d) 21%,#07070b);--glow:color-mix(in oklab,var(--hue-d) 50%,transparent)}
+[data-look=light] :is(body,[style*="--hue-d"]){--accent:var(--hue-l);--plate:color-mix(in oklab,var(--hue-d) 38%,#fff);--glow:#ffffffd9}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}
+html,body{height:100%;margin:0}
+body{--hue-d:#c4d6ee;--hue-l:#33485f;background:var(--bg);color:var(--ink);font:500 16px/1.4 var(--body);display:flex;flex-direction:column;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+main{flex:1;overflow:hidden auto;overscroll-behavior:contain}
+#view{max-width:560px;margin:0 auto;padding:0 16px 24px}
+h1,h2,h3,p{margin:0}
+.d{font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.soft{color:var(--soft)}.s{font-size:14px;line-height:1.35}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+#main:focus,.tale:focus{outline:none}
+.ib{width:44px;height:44px;display:grid;place-items:center;flex:none}
+.ib svg{width:22px;height:22px}
+svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg.logo{fill:currentColor;stroke:none}
+.cut{clip-path:polygon(20px 0,100% 0,100% 100%,0 100%,0 20px)}
+.press{transition:transform .12s}.press:has(.go:active),button.press:active{transform:scale(.97)}
+.top{display:flex;align-items:center;gap:4px;height:52px;margin-right:-10px}
+.top .d{font-size:19px;flex:1}
+/* change: arrow + sign + percent, never colour alone */
+.chg{display:inline-flex;align-items:center;gap:5px;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chg svg{width:1em;height:1em;fill:currentColor;stroke:none}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--soft)}
+.tag{display:inline-block;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;line-height:1;padding:6px 8px;border-radius:4px;white-space:nowrap}
+.flag{width:24px;height:18px;border-radius:2px;flex:none;box-shadow:0 0 0 1px #0003;object-fit:cover}
+.go::after{content:"";position:absolute;inset:0}
+.go{text-decoration:none}
+/* mover */
+.mover{position:relative;height:246px;background:radial-gradient(circle at 80% 54%,var(--glow),transparent 56%),var(--plate);padding:18px 0 0 20px;overflow:hidden}
+.mover img.rock{position:absolute;right:-38px;top:22px;width:222px;height:222px}
+.mover .name{font-size:42px;line-height:1;margin-top:4px}
+.mover .price{font-size:24px;line-height:1.1;margin-top:10px}
+.mover .chg{font-size:35px;line-height:1;margin:14px 0}
+.mover .foot{position:absolute;left:20px;bottom:16px;display:flex;align-items:center;gap:10px}
+.info{position:absolute;right:0;top:0;z-index:2}
+.chip{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;margin:10px 0;padding:0 14px;background:var(--lift);border-radius:6px;text-align:left;font-weight:700}
+.chip .d{font-size:20px;white-space:nowrap}.chip svg{width:20px;height:20px;margin-left:auto;flex:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.card{position:relative;background:radial-gradient(circle at 50% 28%,var(--glow),transparent 58%),var(--plate);padding:8px 12px 12px}
+.card img.rock{display:block;width:104px;height:104px;margin:-2px auto 12px}
+.card .tag{position:absolute;left:12px;top:93px}
+.card .name{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:19px;line-height:1.2}
+.card .sym{color:var(--accent)}
+.card .price{font-size:17px;line-height:1.3}
+.card .chg{font-size:17px}
+.row{display:flex;align-items:center;gap:7px}
+.card .foot{margin-top:7px;font-weight:700;font-size:14px;justify-content:space-between}
+/* tab bar */
+nav{background:var(--bg);border-top:1px solid var(--lift);padding-bottom:env(safe-area-inset-bottom)}
+nav div{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:60px;font-size:13px;font-weight:700;text-decoration:none;color:var(--soft)}
+nav svg{width:23px;height:23px}
+nav a[aria-current]{color:var(--ink)}nav a[aria-current] svg{fill:color-mix(in oklab,var(--ink) 28%,transparent)}
+/* mineral page */
+.stage{position:relative;height:236px;margin:0 -16px;background:radial-gradient(closest-side,var(--glow),transparent);display:grid;place-items:center;perspective:700px;touch-action:pan-y}
+.stage .big{width:232px;height:232px;cursor:grab;user-select:none;-webkit-user-drag:none;touch-action:none;will-change:transform}
+[data-look=light] .stage{background:radial-gradient(closest-side,var(--hue-d),transparent)}
+.side{position:absolute;top:50%;width:64px;height:88px;margin-top:-44px;overflow:hidden}
+.side img{width:88px;height:88px;opacity:.55}
+.side.l{left:0}.side.l img{margin-left:-36px}.side.r{right:0}
+.who{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.who>div+div{text-align:right;padding-top:9px}
+.who h1{font-size:44px;line-height:1}
+.who .price{font-size:27px;line-height:1.05;text-align:right}
+.who .chg{font-size:21px}.who>div+div,.lab b,.lab .flag,.chip .d,.fresh>.d,.mv .chg{flex:none;white-space:nowrap}.who h1.long{font-size:35px}.who h1.xl{font-size:31px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}
+.meta .chg{vertical-align:middle}.meta .chg,.meta b{line-height:1}
+.meta .tag.b{background:var(--lift);color:var(--ink)}
+section{margin-top:26px}
+.sh{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-right:-10px}
+h2{font-size:23px;line-height:1.15}
+.lab{display:flex;align-items:center;gap:8px;font-weight:700}
+.lab b{margin-left:auto;font-size:26px;line-height:1.1}
+.track{position:relative;height:46px;margin:4px 0 14px;background:var(--lift)}
+.fill{position:absolute;inset:0}[data-look=light] .fill{box-shadow:inset 0 0 0 1px #0003}
+.pair{position:relative}
+.chain{display:grid;grid-template-columns:1fr 14px 1fr 14px 1fr 14px 1fr;align-items:start}
+.node{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:700;line-height:1.15;text-align:center;min-height:98px}
+.node>span{width:68px;height:68px;border-radius:50%;background:var(--plate);display:grid;place-items:center;border:3px solid transparent}
+.node span span{font-size:26px}
+.node[aria-pressed=true]>span{border-color:var(--accent)}
+.node img.rock{width:56px;height:56px}.node .flag{width:40px;height:30px}.node svg{width:34px;height:34px}
+.link{height:6px;margin:31px -8px 0;position:relative}
+.link i{position:absolute;top:0;height:6px;width:50%;background:var(--accent)}.link i:first-child{left:0;transform-origin:left}.link i:last-child{right:0;transform-origin:right}
+.panel{background:var(--plate);padding:14px 16px;margin-top:10px;min-height:64px}
+.co{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;text-align:left}
+.tile{width:44px;height:44px;border-radius:6px;background:var(--ink);color:var(--bg);display:grid;place-items:center;flex:none;font-size:17px}
+.tile svg{width:30px;height:30px}
+.co .lv{margin-left:auto;flex:none;font-weight:700;font-size:14px;white-space:nowrap}
+.fact{background:var(--plate);padding:20px 20px 18px}
+.fact .d{font-size:30px;line-height:1.05;margin:4px 0 8px}
+.big-btn{display:block;width:100%;min-height:56px;background:var(--ink);color:var(--bg);font-size:19px;margin-top:14px}
+.foot-note{margin-top:26px;text-align:center}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:86%;background:var(--bg);color:var(--ink);border-top:3px solid var(--accent);overflow:auto}
+dialog::backdrop{background:#000a}
+.sheet{padding:8px 20px calc(24px + env(safe-area-inset-bottom))}
+.sheet .sh h2{padding-right:8px}
+.sheet dl{display:grid;grid-template-columns:96px 1fr;gap:10px 12px;margin:8px 0 0}.sheet dt{color:var(--soft)}.sheet dd{margin:0}
+.sheet p{margin:0 0 12px}.sheet a{text-underline-offset:3px;display:inline-block;padding:3px 0}
+.sheet img.shot{display:block;width:100%;max-width:300px;margin:4px auto 12px}
+.soon{padding:40px 4px}
+.h1{font-size:30px;line-height:1.08}
+.tile.two{grid-template-rows:1fr 1fr;gap:0;padding:3px 0;font-size:14px;line-height:1}.tile.two svg{width:30px;height:18px}
+.minis{display:flex;margin-top:2px}.minis img{width:30px;height:30px;margin-right:-4px}
+.fresh{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;text-align:left;padding:6px 0;border-top:1px solid var(--lift)}
+.fresh>svg{width:20px;height:20px;margin-left:auto;flex:none}.fresh b{display:block;line-height:1.25}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--lift);border-radius:6px;margin:12px 0}
+.seg button{min-height:44px;font-weight:700;border-radius:6px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+/* map */
+.world{position:relative;margin:6px -10px 10px}.world svg{display:block;width:100%;height:auto;stroke:var(--bg);stroke-width:.7}
+.world .land{fill:var(--lift)}.world .c{fill:color-mix(in oklab,var(--accent) var(--p),var(--lift));transition:fill .25s}
+.pin{position:absolute;display:flex;align-items:center;gap:5px;transform:translate(-50%,-50%);background:var(--bg);padding:4px 6px;border-radius:4px;font-size:15px;line-height:1;pointer-events:none}
+.world .stem{stroke:var(--ink);stroke-width:2.4}.world .dot{fill:var(--ink);stroke:none}
+.pin .flag{width:20px;height:15px}
+.pick{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.pick button{display:grid;justify-items:center;min-height:62px;padding:4px 0;border-radius:6px;font-size:13px;font-weight:700;border:2px solid transparent}
+.pick img{width:36px;height:36px}.pick [aria-pressed=true]{border-color:var(--accent);background:var(--plate)}
+/* news */
+.reel{display:flex;gap:10px;overflow:auto hidden;scroll-snap-type:x mandatory;margin:10px -16px 0;padding:0 16px;scrollbar-width:none}.reel::-webkit-scrollbar{display:none}
+.story-card{flex:0 0 calc(100% - 22px);scroll-snap-align:center;display:flex;flex-direction:column;min-height:min(620px,calc(100dvh - 262px));padding:18px 20px 16px;background:radial-gradient(circle at 50% 26%,var(--glow),transparent 56%),var(--plate)}
+.rocks{display:flex;justify-content:center;margin:2px 0 14px}.rocks img{width:150px;height:150px}.rocks img+img{margin-left:-54px}.rocks.n3 img{width:128px;height:128px}
+.story-card h2{font-size:27px;line-height:1.1}
+.story-card .end{margin-top:auto;padding-top:14px}
+.story-card .big-btn{margin-top:8px}.txt{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:3px}
+.pager{display:flex;align-items:center;justify-content:center;gap:14px;font-weight:700}
+/* brief */
+.bars{display:grid;grid-auto-flow:column;gap:4px;margin:4px 0 10px}.bars i{height:4px;background:var(--lift)}.bars i.on{background:var(--ink)}
+.tale{position:relative;display:flex;flex-direction:column;min-height:calc(100dvh - 196px);padding:22px 20px 16px;background:radial-gradient(circle at 50% 20%,var(--glow),transparent 52%),var(--plate)}
+.tale h2{font-size:36px;line-height:1.04}.tale .say{font-size:21px;line-height:1.42;margin-top:12px}
+.tale .zone{position:absolute;top:0;bottom:80px}.tale .zone.a{left:0;width:30%}.tale .zone.b{right:0;width:70%}
+.tale .end{position:relative;margin-top:auto;padding-top:14px}
+.mv{display:flex;align-items:center;gap:12px;padding:5px 0;font-size:17px;line-height:1.3}.mv img{width:52px;height:52px;flex:none}.mv .chg{margin-left:auto;font-size:23px}
+.when{display:flex;align-items:center;gap:14px;width:100%;text-align:left;min-height:84px;padding:12px 0;border-top:1px solid var(--lift)}.when .d{font-size:22px;width:88px;flex:none;line-height:1.05}.when svg{width:20px;height:20px;margin-left:auto;flex:none}.when b{display:block;line-height:1.28}
+@media (max-width:374px){.mover .name{font-size:36px}.mover img.rock{width:200px;height:200px;top:20px}.who h1{font-size:36px}.who h1.long{font-size:29px}.who h1.xl{font-size:26px}.who .price{font-size:24px}.card .name{font-size:17px}.node>span{width:60px;height:60px}.link{margin-top:27px}}
+@media (min-width:540px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="main" tabindex="-1"><div id="view"></div></main>
+<nav aria-label="Sections"><div>
+<a href="#rocks"><svg viewBox="0 0 24 24"><path d="M7 4h10l4 6-9 11L3 10zM3 10h18M9 10l3 11 3-11-3-6z"/></svg>Rocks</a>
+<a href="#map"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9S15 18 12 21c-3-3-3.500-6-3.500-9S9 6 12 3z"/></svg>Map</a>
+<a href="#companies"><svg viewBox="0 0 24 24"><path d="M4 21V6l8-3v18M12 9h8v12M2 21h20M8 9v.01M8 13v.01M8 17v.01M16 13v.01M16 17v.01"/></svg>Companies</a>
+<a href="#news"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg>News</a>
+<a href="#brief"><svg viewBox="0 0 24 24"><path d="M7 7h13v14H7zM4 17V3h13"/></svg>Brief</a>
+</div></nav>
+<dialog id="sheet"></dialog>
+<script type="module">
+const DATA='data/';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const D={},view=$('#view'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const get=async u=>{const o=u.startsWith(DATA)?{cache:'no-cache'}:{},r=await fetch(u,o).catch(()=>fetch(u,o));if(!r.ok)throw Error(`${u} ${r.status}`);return r};
+const load=async(...n)=>Promise.all(n.map(async f=>D[f]??=await(await get(f==='look'||f==='map'?f+'.json':`${DATA}${f}.json`)).json()));
+const motion=import('./vendor/motion-mini.js');
+const go=async(el,k,o)=>{if(still)return;const{animate}=await motion;return animate(el,k,o)};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https:\/\//.test(u)?esc(u):'#rocks';
+const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day=(s,y=true)=>{const[a,m,d]=s.split('-').map(Number);return d?`${MO[m-1]} ${d}${y?', '+a:''}`:m?`${MO[m-1]} ${a}`:`${a}`};
+const daysTo=s=>{const[y,m,d]=s.split('-').map(Number),n=new Date();return Math.round((new Date(y,m-1,d)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5)};
+const I={info:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',share:'<svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg>',light:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',again:'<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.200M4 4v5h5"/></svg>',chip:'<svg viewBox="0 0 24 24"><path d="M6 6h12v12H6zM10 10h4v4h-4zM9 6V3M15 6V3M9 21v-3M15 21v-3M6 9H3M6 15H3M21 9h-3M21 15h-3"/></svg>',
+fiber:'<svg viewBox="0 0 24 24"><path d="M3 21C3 11 8 6 15 6M7 21c0-7 3-11 9-11M11 21c0-4 2-7 6-7"/><circle cx="18" cy="5" r="2"/><circle cx="19" cy="10" r="1.500"/><circle cx="20" cy="14.500" r="1.500"/></svg>',
+magnet:'<svg viewBox="0 0 24 24"><path d="M4 4h5v9a3 3 0 0 0 6 0V4h5v9a8 8 0 0 1-16 0zM4 8h5M15 8h5"/></svg>',
+battery:'<svg viewBox="0 0 24 24"><path d="M3 7h16v10H3zM22 10v4M12 9l-3 3.500h4L10 15.500"/></svg>',
+cable:'<svg viewBox="0 0 24 24"><path d="M8 3v5M16 3v5M5 8h14v3a7 7 0 0 1-14 0zM12 18v4"/></svg>',
+wafer:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M4 9h16M4 15h16M9 4v16M15 4v16"/></svg>',
+car:'<svg viewBox="0 0 24 24"><path d="M3 16v-4l3-1 2-4h8l3 4 2 1v4zM8 11h9"/><circle cx="7.500" cy="17" r="2"/><circle cx="16.500" cy="17" r="2"/></svg>',
+server:'<svg viewBox="0 0 24 24"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.500v.01M8 16.500v.01M12 7.500h5M12 16.500h5"/></svg>'};
+const cite=k=>{const s=typeof k==='string'?D.sources[k]:k;return`<a href="${url(s.u)}">${esc(s.n)}</a>, ${s.read?'read ':''}${day(s.d)}`};
+const look=id=>D.look.minerals[id],min=id=>D.minerals.find(m=>m.id===id),item=id=>D.prices.items[id];
+const hue=id=>`--hue-d:${look(id).dark};--hue-l:${look(id).light}`;
+const rock=(id,c='rock',alt='')=>`<img class="${c}" src="rocks/${id}.svg" alt="${alt}" draggable="false">`;
+const flag=n=>D.look.flags[n]?`<img class="flag" src="flags/${D.look.flags[n].f}.svg" alt="">`:''; // a country without a flag file still shows its name
+
+// Shown in dollars. The approx sign marks a figure converted from yuan.
+function price(p){
+  const[cur,per]=p.unit.split('/');let v=p.v,u=per,a='';
+  if(cur==='CNY'){v/=D.prices.usdcny;a='≈';if(per==='t'&&v>20000){v/=1000;u='kg'}}
+  return{v,dp:v<100?2:0,pre:a+'$',post:'/'+u};
+}
+const put=(p,v=p.v)=>p.pre+v.toLocaleString('en-US',{minimumFractionDigits:p.dp,maximumFractionDigits:p.dp})+p.post;
+// How many times the China price buyers elsewhere pay, when both quotes are the same product.
+const perKg=q=>{const[c,u]=q.unit.split('/');return q.v/(c==='CNY'?D.prices.usdcny:1)/({kg:1,t:1000}[u]||NaN)};
+function gap(id){const p=item(id);if(!p.premium)return'';const r=p.cn?p.main.v/p.cn.v:perKg(p.ex)/perKg(p.main);return r>0?`${r>=10?Math.round(r):r.toFixed(1)}x China`:''}
+const own=p=>{const[c,u]=p.unit.split('/');return(c==='CNY'?'¥':'$')+p.v.toLocaleString('en-US')+'/'+u};
+const way=c=>!c?'flat':c.p>=.05?'up':c.p<=-.05?'down':'flat';
+const ARROW={up:'<svg viewBox="0 0 16 16"><path d="M8 1l7 8h-4v6H5V9H1z"/></svg>',down:'<svg viewBox="0 0 16 16"><path d="M8 15L1 7h4V1h6v6h4z"/></svg>',flat:'<svg viewBox="0 0 16 16"><path d="M1 6.500h14v3H1z"/></svg>'};
+const pct=c=>c?`${c.p>0?'+':c.p<0?'−':''}${Math.abs(c.p).toFixed(1)}%`:'No data';
+const chg=c=>`<span class="chg ${way(c)}">${ARROW[way(c)]}<span>${pct(c)}</span></span>`;
+const est=c=>c?.calc?' est.':'';
+// Moves under 2% help nobody much, so they get no tag.
+function tags(id){const c=item(id).d30,l=look(id);if(!c||Math.abs(c.p)<2)return[];return c.p>0?[`${l.maker} win`,`${l.buyer} pay more`]:[item(id).main.unit.startsWith('CNY')?'China buyers win':'Buyers win',`${l.buyer} pay less`]}
+function nextPause(){return D.policy.items.filter(p=>p.flag&&daysTo(p.date)>=0).sort((a,b)=>a.date<b.date?-1:1)[0]}
+const inDays=n=>n===0?'Today':n===1?'1 day':`${n} days`;
+
+const clock=s=>{const d=new Date(s),n=new Date();return`${d.toDateString()===n.toDateString()?'today':MO[d.getMonth()]+' '+d.getDate()}, ${d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}`};
+// Says when the robot last read the price pages, and owns up when it is late or some pages failed.
+function fresh(){const s=D.status;if(!s?.pricesAt)return`Prices from ${day(D.prices.asOf,false)}`;const h=(Date.now()-new Date(s.pricesAt))/36e5;return`Prices checked ${clock(s.pricesAt)}${h>4?'. Updates are running late':s.priceCount<s.priceTotal?`. ${s.priceCount} of ${s.priceTotal} pages read`:''}`}
+function statusSheet(){const s=D.status;open('How this updates',`<p>A small program checks price pages and news feeds about once an hour. It runs on GitHub. No one checks its work by hand.</p><p><b>Prices checked.</b> ${s.pricesAt?clock(s.pricesAt):'Not yet'}<br><b>Headlines checked.</b> ${s.headlinesAt?clock(s.headlinesAt):'Not yet'}</p><p><b>Checked hourly.</b> Gallium, germanium, neodymium, lithium, cobalt, graphite, copper and nickel.</p><p><b>Updated by hand or by Claude.</b> Dysprosium, terbium, antimony, tungsten, the brief, the compared stories and the dates. Last brief: ${day(D.brief.date)}.</p><p>Each price shows the date its source gives. Some sources only change once a day.</p>${s.notes.length?`<p><b>Could not update.</b><br>${s.notes.map(esc).join('<br>')}</p>`:''}`)}
+
+function home(){
+  const ids=D.minerals.map(m=>m.id),top=ids.filter(i=>item(i).d30).sort((a,b)=>Math.abs(item(b).d30.p)-Math.abs(item(a).d30.p))[0];
+  const T=item(top),pause=nextPause();
+  return`<header class="top"><h1 class="d">Mineral Watch</h1><button class="ib" data-renew aria-label="Get the newest data">${I.again}</button><button class="ib" data-look-btn aria-label="Switch between dark and light">${I.light}</button></header>
+  <button class="txt s soft" data-status style="min-height:32px;margin:-6px 0 6px;font-weight:500;text-decoration:none">${fresh()}</button>
+  <article class="mover cut press" style="${hue(top)}">${rock(top)}
+    <div class="s">Biggest mover, 30 days</div>
+    <a class="go d name" style="display:block" href="#m-${top}">${look(top).name}</a>
+    <div class="d price" data-count="${top}">${put(price(T.main))}</div>${chg(T.d30)}
+    <div class="foot">${tags(top)[0]?`<span class="tag">${tags(top)[0]}</span>`:''}<span class="s">${day(T.main.date,false)}</span></div>
+    <button class="ib info" data-src="${top}" aria-label="Sources for ${look(top).name}">${I.info}</button></article>
+  ${pause?`<button class="chip press" data-pause><span class="d">${inDays(daysTo(pause.date))}</span><span class="s">${esc(D.look.chips[pause.date]||pause.title)}</span>${I.next}</button>`:''}
+  <h2 class="s soft" style="font-weight:700">30-day moves. Flags show the top refiner.</h2>
+  <div class="grid">${D.minerals.map(m=>{const p=item(m.id),[c,s]=m.refine[0],t=tags(m.id)[0];return`<article class="card cut press" style="${hue(m.id)}">${rock(m.id)}
+    ${t?`<span class="tag">${t}</span>`:''}
+    <div class="name d"><a class="go" href="#m-${m.id}">${look(m.id).name}</a><span class="sym">${esc(m.sym)}</span></div>
+    <div class="price d">${put(price(p.main))}</div>
+    <div class="row">${chg(p.d30)}<span class="s soft">${est(p.d30)}</span></div>
+    <div class="row foot"><span class="row">${flag(c)}${esc(c)} ${s}%</span></div><div class="s soft" style="margin-top:3px">${day(p.main.date,false)}</div>
+    <button class="ib info" data-src="${m.id}" aria-label="Sources for ${look(m.id).name}">${I.info}</button></article>`}).join('')}</div>`;
+}
+
+const firstStop=s=>s.match(/^.*?\.(?=\s|$)/)?.[0]??s;
+const mono=n=>n.replace(/[^A-Za-z ]/g,'').slice(0,1);
+const mark=n=>D.logos[n]||`<span>${esc(mono(n))}</span>`;
+const tile=n=>{const t=n.split(' and ');return`<span class="tile d${t.length>1?' two':''}" aria-hidden="true">${t.map(mark).join('')}</span>`};
+const LV={High:0,Medium:1,Low:2};
+const ordered=id=>D.companies.filter(c=>c.m===id).sort((a,b)=>LV[a.lvl]-LV[b.lvl]);
+const coRow=(c,sub)=>`<button class="co" data-co="${esc(c.co)}">${tile(c.co)}<span><b>${esc(c.co)}</b>${sub?`<br><span class="s">${esc(sub)}</span>`:''}</span><span class="lv">${esc(c.lvl)}</span></button>`;
+
+function mineral(id){
+  const m=min(id),l=look(id),p=item(id),ids=D.minerals.map(x=>x.id),n=ids.indexOf(id),prev=ids.at(n-1),next=ids[(n+1)%ids.length];
+  const[mc,ms]=m.mine[0]||[null,0],[rc,rs]=m.refine[0],F=D.look.flags,t=tags(id);
+  // A bar starts with the flag at its true shape, then runs on in the flag's own colours. Diagonal flags stretch instead.
+  const bar=(c,s)=>{const f=F[c];return`clip-path:inset(0 ${100-s}% 0 0);background:${!c?'none':!f?'var(--accent)':f.plain?f.fill:f.fill==='stretch'?`url(flags/${f.f}.svg) no-repeat 0/${Math.max(s,1)}% 100%`:`url(flags/${f.f}.svg) no-repeat 0/61.4px 100%,${f.fill}`}`};
+  const stories=D.news.stories.map((x,i)=>[x,i]).filter(([x])=>x.m.includes(id)).slice(0,3);
+  const nodes=[rock(id),flag(rc),I[l.icon],l.end?I[l.end]:mark(l.steps[3])];
+  const link='<div class="link"><i></i><i></i></div>';
+  return`<header class="top" style="margin-left:-12px"><a class="ib" href="#rocks" aria-label="Back to all rocks">${I.back}</a><span class="s soft" style="flex:1">Price from ${day(p.main.date)}</span><button class="ib" data-src="${id}" aria-label="Sources">${I.info}</button><button class="ib" data-share="${id}" aria-label="Share this card">${I.share}</button></header>
+  <div class="stage">${rock(id,'big',`${l.name}. ${l.shown}`)}
+    <button class="side l" data-to="${prev}" aria-label="Previous: ${look(prev).name}">${rock(prev)}</button><button class="side r" data-to="${next}" aria-label="Next: ${look(next).name}">${rock(next)}</button></div>
+  <div class="who"><div><h1 class="d${l.name.length>9?' long xl':l.name.length>8?' long':''}">${l.name}</h1><span class="s soft">Shown: ${l.shown}</span></div>
+    <div><div class="d price" data-count="${id}">${put(price(p.main))}</div>${chg(p.d30)} <span class="s soft">30d${est(p.d30)}</span></div></div>
+  <div class="meta"><span class="s">1 year ${chg(p.y1)}${est(p.y1)}</span>${p.ex?`<span class="s">Outside China <b class="d">${put(price(p.ex))}</b>${gap(id)?', '+gap(id):''} <span class="soft">${day(p.ex.date,false)}</span></span>`:p.cn?`<span class="s">Inside China <b class="d">${put(price(p.cn))}</b>${gap(id)?`. Rotterdam is ${gap(id)}`:''} <span class="soft">${day(p.cn.date,false)}</span></span>`:''}${t.map((x,i)=>`<span class="tag${i?' b':''}">${x}</span>`).join('')}</div>
+
+  <section id="control"><div class="sh"><h2 class="d">Who controls it</h2><button class="ib" data-replay aria-label="Play it again">${I.again}</button></div>
+    <div class="pair"><div class="lab">${mc?`${flag(mc)}<span>${esc(l.mined||'Mined')} in ${esc(mc)}</span><b class="d">${ms}%</b>`:'<span>Mined: no country split published</span>'}</div><div class="track"><div class="fill" id="mined" style="${bar(mc,ms)}"></div></div>
+    <div class="lab" id="rl">${flag(rc)}Refined in ${esc(rc)}<b class="d" id="rn">${rs}%</b></div><div class="track"><div class="fill" id="refined" style="${bar(rc,rs)}"></div><div class="fill" id="ghost" style="${bar(mc,ms)};opacity:0"></div></div></div>
+    <p class="s soft">${m.mineNote?esc(m.mineNote)+' ':''}${l.yr?`${l.yr}.`:`2025 data. Refining figures published ${day(D.sources[m.refSrc].d)}.`}</p>${m.dispute?`<p class="s" style="margin-top:8px"><b>Sources disagree.</b> ${esc(m.dispute)}</p>`:''}</section>
+
+  <section><div class="sh"><h2 class="d">Where it ends up</h2></div><p style="margin:-4px 0 14px">${esc(m.use)}</p>
+    <div class="chain">${l.steps.map((s,i)=>`${i?link:''}<button class="node press" data-step="${i}" aria-pressed="${i===3}"><span>${nodes[i]}</span>${esc(i===1?`${rc} ${rs}%`:s)}</button>`).join('')}</div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+    <button class="big-btn d press" data-cut aria-pressed="false">What if it gets cut off?</button></section>
+
+  <section class="fact cut"><div class="s" style="font-weight:700">Wait, what?</div><p class="d">${esc(l.fact.big)}</p><p>${esc(l.fact.text)}</p><p class="s soft" style="margin-top:8px">${cite(l.fact.src)}</p></section>
+  ${stories.length?`<section><div class="sh"><h2 class="d">In the news</h2></div>${stories.map(([x,i])=>`<button class="fresh press" data-story="${i}"><span><b>${esc(x.title)}</b><span class="s soft">${day(x.date,false)}, ${outlets(x)}</span></span>${I.next}</button>`).join('')}</section>`:''}
+  <p class="s soft foot-note">Education only. Not advice to buy or sell.<br>Logos belong to their owners. Not affiliated or endorsed.</p>`;
+}
+
+// ---- mineral page behaviour
+let now=null;
+function step(i){
+  const m=min(now);$$('.node').forEach((n,k)=>n.setAttribute('aria-pressed',k===i));
+  $('#panel').innerHTML=i===3?ordered(now).map(c=>coRow(c)).join('')+'<p class="s soft">Exposure, high to low. Ratings are analysis.</p>':`<p>${esc(m.chain[i])}</p>`;
+}
+let playing=0;
+async function shift(){
+  const m=min(now),[,a]=m.mine[0]||[0,0],[,b]=m.refine[0],g=$('#ghost'),r=$('#refined'),num=$('#rn');
+  if(still)return;
+  const me=++playing,dy=$('#mined').getBoundingClientRect().top-r.getBoundingClientRect().top;
+  const from=`inset(0 ${100-a}% 0 0)`;
+  const set=k=>{ // one clock moves the bar, the flag and the number together
+    const e=k<.5?4*k**3:1-(-2*k+2)**3/2,y=`translateY(${dy*(1-e)}px)`,c=`inset(0 ${100-(a+(b-a)*e)}% 0 0)`;
+    for(const x of[g,r]){x.style.transform=y;x.style.clipPath=c}
+    r.style.opacity=k?1:0;g.style.opacity=Math.min(1,Math.max(0,1-(e-.2)/.45));$('#mined').style.opacity=k&&k<1?.35:1;
+    $('#rl').style.opacity=e;num.textContent=Math.round(a+(b-a)*e)+'%';
+  };
+  set(0);go('#mined',{clipPath:['inset(0 100% 0 0)',from]},{duration:.4,ease:'easeOut'});g.style.opacity=0;
+  await new Promise(y=>setTimeout(y,650));if(me!==playing||!g.isConnected)return;
+  const t0=performance.now();(function tick(t){if(me!==playing||!g.isConnected)return;const k=Math.min(1,Math.max(0,(t-t0)/1500));set(k);if(k<1)requestAnimationFrame(tick)})(t0);
+}
+function count(el,a,b,ms,f){const t0=performance.now();(function tick(t){const k=Math.min(1,Math.max(0,(t-t0)/ms)),e=1-(1-k)**3;if(!el.isConnected)return;el.textContent=f(a+(b-a)*e);if(k<1)requestAnimationFrame(tick)})(t0)}
+function cut(btn){
+  const on=btn.getAttribute('aria-pressed')!=='true';btn.setAttribute('aria-pressed',on);btn.textContent=on?'Reconnect it':'What if it gets cut off?';
+  const L=$$('.link')[1],[x,y]=L.children,late=[...$$('.node').slice(2),$$('.link')[2]],o={duration:.28,ease:'easeOut'};
+  x.style.transform=on?'rotate(38deg)':'';y.style.transform=on?'rotate(38deg) translateY(2px)':'';late.forEach(e=>{e.style.filter=on?'grayscale(1)':'';e.style.opacity=on?.45:''});
+  if(on){go(x,{transform:['rotate(0deg)','rotate(38deg)']},o);go(y,{transform:['rotate(0deg)','rotate(38deg) translateY(2px)']},o);late.forEach((e,i)=>go(e,{opacity:[1,.45]},{...o,delay:.1+i*.05}));
+    $$('.node').forEach(n=>n.setAttribute('aria-pressed',false));
+    $('#panel').innerHTML=`<p class="d" style="font-size:19px">Who gets hit first</p>${ordered(now).map(c=>coRow(c,firstStop(c.shock))).join('')}<p class="s" style="font-weight:700">Analysis, not a prediction.</p>`;
+    $$('.co').forEach((e,i)=>go(e,{opacity:[0,1],transform:['translateX(14px)','none']},{duration:.22,delay:.15+i*.09}));
+  }else step(3);
+}
+function tilt(){
+  const s=$('.stage'),r=$('.big');let x0=0,y0=0,on=false;
+  r.onpointerdown=e=>{on=true;x0=e.clientX;y0=e.clientY;r.setPointerCapture(e.pointerId);r.style.transition='none'};
+  r.onpointermove=e=>{if(!on)return;const c=v=>Math.max(-26,Math.min(26,v/4));if(!still)r.style.transform=`rotateY(${c(e.clientX-x0)}deg) rotateX(${c(y0-e.clientY)}deg)`};
+  r.onpointerup=r.onpointercancel=()=>{on=false;r.style.transition='transform .25s ease-out';r.style.transform=''};
+}
+let sx=0,sy=0;
+view.addEventListener('touchstart',e=>{const t=e.touches[0];sx=e.target.closest('.big,.chain')?null:t.clientX;sy=t.clientY},{passive:true});
+view.addEventListener('touchend',e=>{if(!now||sx===null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))$(dx<0?'.side.r':'.side.l').click()},{passive:true});
+
+// ---- sheets
+const S=$('#sheet');
+function open(title,body,id){S.style.cssText=id?hue(id):'';S.innerHTML=`<div class="sheet"><div class="sh"><h2 class="d">${title}</h2><button class="ib" data-close aria-label="Close">${I.x}</button></div>${body}</div>`;S.showModal();go(S,{transform:['translateY(40px)','none'],opacity:[0,1]},{duration:.2,ease:'easeOut'})}
+S.addEventListener('click',e=>{if(e.target===S||e.target.closest('[data-close]'))S.close()});
+async function sources(id){
+  await load('sources');const p=item(id),m=min(id),row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`,pr=x=>`<b>${own(x)}</b><br>${esc(x.label)}. Quoted ${day(x.date)}.<br>${cite(x.src)}`;
+  const ch=(c,n,s)=>c?`${pct(c)}${c.calc?`, estimate. ${esc(c.calc[0].toUpperCase()+c.calc.slice(1))}`:''}<br>${cite(c.src)}`:`${esc(n||'Not found')}${s?'<br>'+cite(s):''}`;
+  open(`${look(id).name} sources`,`<dl>${row('Price',pr(p.main))}${p.ex?row('Outside China',pr(p.ex)+(p.premiumNote?`<br>Note: ${esc(p.premiumNote)}.`:'')):''}${p.fob?row('Licensed export',pr(p.fob)):''}${p.cn?row('Inside China',pr(p.cn)):''}${p.alt?row('Raw flake',pr(p.alt)):''}${row('30 days',ch(p.d30,p.d30note))}${row('1 year',ch(p.y1,p.y1note,p.y1src))}${row('Mined',cite(m.mineSrc)+(m.mineP?`, p. ${m.mineP}`:''))}${row('Refined',cite(m.refSrc)+(m.refP?`, p. ${m.refP}`:''))}${m.dispute?row('Disputed',`${esc(m.dispute)}<br>${cite(m.dispSrc)}`):''}${row('Rock',`${esc(look(id).shown)}. Original drawing.`)}${row('Tag','Our reading: higher prices help sellers and cost buyers.')}</dl>${p.main.unit.startsWith('CNY')?`<p class="s soft" style="margin-top:14px">≈ means converted from yuan. ${esc(D.prices.note)}</p>`:''}`,id);
+}
+async function dateSheet(p,all){await load('sources');const n=daysTo(p.date);open(`${n<0?'Passed':inDays(n)}: ${day(p.date)}`,`<p><b>${esc(p.title)}</b></p><p><b>Now.</b> ${esc(p.status)}</p><p><b>${p.flag?'If it lapses.':'What it means.'}</b> ${esc(p.lapse)}</p><p class="s soft">${p.src.map(cite).join('<br>')}</p>${all?`<a class="big-btn d press" data-close href="#dates" style="display:grid;place-items:center;text-decoration:none">See all ${D.policy.items.length} dates</a>`:''}`)}
+function company(n){
+  const L=D.companies.filter(x=>x.co===n&&(!now||x.m===now)).sort((a,b)=>LV[a.lvl]-LV[b.lvl]);
+  open(esc(n),L.map(c=>`<div style="${hue(c.m)};margin-bottom:22px"><div class="row" style="gap:10px;font-weight:700">${`<img src="rocks/${c.m}.svg" alt="" width="44" height="44">`}${look(c.m).name}</div><p style="margin-top:6px">${esc(c.comp)}</p><dl><dt>Exposure</dt><dd><b>${esc(c.lvl)}</b></dd><dt>One source?</dt><dd>${esc(c.single)}</dd><dt>Stockpile</dt><dd>${esc(c.stock)}</dd><dt>Substitute</dt><dd>${esc(c.sub)}</dd><dt>If cut off</dt><dd>${esc(c.shock)}</dd><dt>Sources</dt><dd>${c.src.map(cite).join('<br>')}</dd></dl></div>`).join('')+'<p class="s soft">Exposure and cut-off readings are analysis, not predictions. Not advice to buy or sell.</p>',L[0].m)}
+
+// ---- other tabs
+const FOOT='<p class="s soft foot-note">Education only. Not advice to buy or sell.<br>Logos belong to their owners. Not affiliated or endorsed.</p>';
+const head=(t,s,x='')=>`<header class="top"><h1 class="d">${t}</h1><span class="s soft">${s}</span>${x||'<span style="width:10px"></span>'}</header>`;
+const outlets=x=>x.outlets.length===1?'1 outlet':`${x.outlets.length} outlets`;
+const TYPES={major:'Major outlet',specialist:'Trade press',independent:'Independent',government:'Official or state'};
+const trio=ids=>`<div class="rocks n${ids.length}">${ids.map(i=>rock(i)).join('')}</div>`;
+
+let mapM=null,mapK='refine';
+const firsts=k=>{const o={};D.minerals.forEach(m=>{const t=m[k][0];if(t)(o[t[0]]??=[]).push(m.id)});return Object.entries(o).sort((a,b)=>b[1].length-a[1].length)};
+function mapPage(){
+  const W=D.map,[,,w,h]=W.box.split(' ').map(Number);
+  return`${head('Map',`Data ${day(D.prices.asOf,false)}`,`<button class="ib" data-map-src aria-label="Sources">${I.info}</button>`)}
+  <h2 class="d h1" id="mh" aria-live="polite" style="min-height:66px"></h2>
+  <div class="seg" role="group" aria-label="Show"><button data-k="mine">Mined</button><button data-k="refine">Refined</button></div>
+  <div class="world" data-w="${w}" data-h="${h}"><svg viewBox="${W.box}" aria-hidden="true"><path class="land" d="${W.land}"/>${Object.entries(W.at).map(([n,c])=>`<path class="c" data-c="${esc(n)}" style="--p:0%" d="${c.d}"/>`).join('')}<g id="stems"></g></svg><div id="pins"></div></div>
+  <div class="pick" role="group" aria-label="Pick a mineral">${D.minerals.map(m=>`<button class="press" style="${hue(m.id)}" data-pick="${m.id}" aria-label="${look(m.id).name}">${rock(m.id)}${esc(m.sym)}</button>`).join('')}</div>
+  <div id="places" style="margin-top:14px"></div>
+  <p class="s soft" style="margin-top:12px">Leading countries only, from the same shares as each mineral page. Outline: Natural Earth, simplified. Not a statement on borders.</p>${FOOT}`;
+}
+function drawMap(){
+  const m=mapM&&min(mapM),verb=mapK==='mine'?'mines':'refines',tot=D.minerals.filter(x=>x[mapK].length).length;
+  const rows=m?m[mapK].map(([c,s])=>[c,s+'%',s]):firsts(mapK).map(([c,l])=>[c,String(l.length),100*l.length/tot,l]);
+  view.style.cssText=m?hue(m.id):'';
+  $$('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===mapK));$$('[data-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pick===mapM));
+  const what=mapK==='mine'&&m&&look(m.id).mined?look(m.id).mined.replace(/ mined$/,'').toLowerCase():m&&look(m.id).name.toLowerCase();
+  $('#mh').textContent=!rows.length?`No country split published for ${what} mining`:m?`${rows[0][0]} ${verb} ${rows[0][2]}% of ${what}`:`${rows[0][0]} ${mapK==='mine'?'is the top miner':'is the top refiner'} of ${rows[0][1]} of ${tot} minerals`;
+  $$('.world .c').forEach(p=>{const r=rows.find(x=>x[0]===p.dataset.c);p.style.setProperty('--p',r?35+.65*r[2]+'%':'0%')});
+  const[bx,by,bw]=D.map.box.split(' ').map(Number),box=$('.world'),k=box.clientWidth/bw,H=box.clientHeight,at=rows.filter(r=>D.map.at[r[0]]).map(r=>{const c=D.map.at[r[0]];return{r,c,x:(c.x-bx)*k,y:(c.y-by)*k-30}}),half=m?37:27;
+  // Pins never cover each other: a pin that would is moved up or down until it is clear.
+  at.sort((a,b)=>a.y-b.y).forEach((p,i)=>{p.x=Math.max(half,Math.min(box.clientWidth-half,p.x));p.y=Math.max(13,p.y);const hit=y=>at.slice(0,i).some(o=>Math.abs(o.x-p.x)<2*half+2&&Math.abs(o.y-y)<27);
+    for(let d=0;hit(p.y)&&d<9;d++){const o=at.slice(0,i).filter(o=>Math.abs(o.x-p.x)<2*half+2&&Math.abs(o.y-p.y)<27).at(-1);p.y=o.y+27}p.y=Math.min(H-13,p.y)});
+  $('#stems').innerHTML=at.map(({c,x,y})=>`<path class="stem" d="M${c.x} ${c.y}L${x/k+bx} ${y/k+by}"/><circle class="dot" cx="${c.x}" cy="${c.y}" r="4"/>`).join('');
+  $('#pins').innerHTML=at.map(({r,x,y})=>`<span class="pin d" style="left:${x}px;top:${y}px">${flag(r[0])}${r[1]}</span>`).join('');
+  $('#places').innerHTML=rows.map(([c,n,,l])=>`<button class="fresh press" data-place="${esc(c)}">${flag(c)}<span><b>${esc(c)}</b>${l?`<span class="s soft">Top ${mapK==='mine'?'miner':'refiner'} of ${l.length}</span>`:''}</span>${l?`<span class="minis" style="margin-left:auto">${l.slice(0,5).map(i=>rock(i)).join('')}${l.length>5?`<b class="s" style="align-self:center;margin-left:8px">+${l.length-5}</b>`:''}</span>`:`<b class="d" style="margin-left:auto;font-size:21px">${n}</b>`}${I.next.replace('<svg','<svg style="margin-left:4px"')}</button>`).join('');
+}
+function place(c){
+  const part=(k,t)=>{const l=D.minerals.flatMap(m=>m[k].filter(x=>x[0]===c).map(x=>[m,x[1]])).sort((a,b)=>b[1]-a[1]);return l.length?`<h3 class="d" style="font-size:19px;margin:14px 0 2px">${t}</h3>${l.map(([m,s])=>`<div class="mv"><img src="rocks/${m.id}.svg" alt=""><span>${look(m.id).name}${k==='mine'&&look(m.id).mined?`<br><span class="s soft">${esc(look(m.id).mined)}</span>`:''}</span><b class="d" style="margin-left:auto">${s}%</b></div>`).join('')}`:''};
+  open(`<span class="row" style="gap:10px">${flag(c)}${esc(c)}</span>`,part('mine','Share of mining')+part('refine','Share of refining')+'<p class="s soft" style="margin-top:12px">Only minerals where it ranks among the top three we hold.</p>');
+}
+function mapSources(){if(mapM)return sources(mapM);open('Map sources',`<p>${[...new Set(D.minerals.flatMap(m=>[m.mineSrc,m.refSrc]))].map(cite).join('<br>')}</p><p class="s soft">Pick a mineral, then tap the i again for its page numbers and any dispute.</p>`)}
+
+let coT='all';
+function companies(){
+  const by={};D.companies.filter(c=>coT==='all'||c.t===coT).forEach(c=>(by[c.co]??=[]).push(c));
+  const L=Object.entries(by).map(([n,l])=>({n,l:l.sort((a,b)=>LV[a.lvl]-LV[b.lvl])})).sort((a,b)=>b.l.length-a.l.length||a.n.localeCompare(b.n));
+  return`${head('Companies',`${L.length} shown`)}<div class="seg" role="group" aria-label="Company size">${[['all','All'],['big','Big'],['startup','Small']].map(([k,t])=>`<button data-t="${k}" aria-pressed="${coT===k}">${t}</button>`).join('')}</div>
+  <p class="s soft">Grouped by exposure, which is our analysis. Tap for sources.</p>
+  ${Object.keys(LV).map(v=>{const g=L.filter(x=>x.l[0].lvl===v);return g.length?`<section><h2 class="d" style="margin-bottom:8px">${v} exposure</h2>${g.map(x=>`<button class="fresh press" data-co="${esc(x.n)}">${tile(x.n)}<span><b>${esc(x.n)}</b><span class="s soft">${x.l.map(c=>look(c.m).name).join(', ')}</span></span><span class="minis" style="margin-left:auto">${x.l.slice(0,3).map(c=>rock(c.m)).join('')}</span></button>`).join('')}</section>`:''}).join('')}${FOOT}`;
+}
+
+const country=t=>D.look.places.map(([re,c])=>[t.search(new RegExp(`\\b(${re})\\b`)),c]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0])[0]?.[1];
+const shown=x=>x.m.includes('all')?['co','li','cu']:x.m.slice(0,3);
+let newsT='latest';
+const ago=s=>{const m=Math.max(0,Math.round((Date.now()-new Date(s))/6e4));return m<60?`${m} min ago`:m<1440?`${Math.round(m/60)} hr ago`:`${Math.round(m/1440)} day${m<2160?'':'s'} ago`};
+function news(){
+  const L=D.news.stories,H=D.headlines.items,tabs=`<div class="seg" role="group" aria-label="Show">${[['latest','Latest'],['deep','Compared']].map(([k,t])=>`<button data-n="${k}" aria-pressed="${newsT===k}">${t}</button>`).join('')}</div>`;
+  if(newsT==='latest')return`${head('News',D.status?.headlinesAt?clock(D.status.headlinesAt):'')}${tabs}<p class="s soft">Straight from the feeds, picked by keyword. Nobody has checked these.</p>
+  ${H.map(x=>`<a class="fresh press" style="text-decoration:none" target="_blank" rel="noopener" href="${url(x.u)}"><span><b>${esc(x.t)}</b><span class="s soft">${esc(x.n)}. ${TYPES[x.type]||'Outlet'}. ${ago(x.d)}</span></span>${x.m.length?`<span class="minis" style="margin-left:auto">${x.m.slice(0,1).map(i=>rock(i)).join('')}</span>`:''}</a>`).join('')}${FOOT}`;
+  return`${head('News',`Written ${day(D.news.asOf,false)}`)}${tabs}
+  <div class="reel" tabindex="0" aria-label="Stories">${L.map((x,i)=>{const c=country(x.title),o=x.outlets[0],m=shown(x);return`<article class="story-card cut" style="${hue(m[0])}">
+    <div class="row" style="justify-content:space-between"><span class="row s" style="font-weight:700">${c?flag(c)+esc(c):''}</span><span class="tag">${TYPES[o.type]||'Outlet'}</span></div>
+    ${trio(m)}<h2 class="d">${esc(x.title)}</h2><p class="s soft" style="margin-top:8px">${x.m.includes('all')?'All minerals':x.m.map(j=>look(j)?.name).filter(Boolean).join(', ')}. ${day(x.date)}</p>
+    <div class="end"><a class="txt" href="${url(o.u)}">Read it at ${esc(o.n)}</a><button class="big-btn d press" data-story="${i}">${x.outlets.length>1?`Compare ${outlets(x)}`:'About the source'}</button></div></article>`}).join('')}</div>
+  <div class="pager"><button class="ib" data-turn="-1" aria-label="Previous story">${I.back}</button><span id="at">1 of ${L.length}</span><button class="ib" data-turn="1" aria-label="Next story">${I.next}</button></div>
+  <p class="s soft" style="text-align:center">Badge shows the type of the first outlet listed.</p>`;
+}
+function story(i){const x=D.news.stories[i];open(esc(x.title),`<p class="s soft">${day(x.date)}</p>${x.diff?`<p><b>How coverage differs.</b> ${esc(x.diff)}</p>`:''}${x.outlets.map(o=>`<div style="padding:10px 0;border-top:1px solid var(--lift)"><a href="${url(o.u)}" style="font-weight:700">${esc(o.t)}</a><div class="s soft">${esc(o.n)}. ${TYPES[o.type]||'Outlet'}. ${day(o.d)}</div></div>`).join('')}`,x.m.includes('all')?null:x.m[0])}
+
+let bi=0;
+const NAMED=[[/^why/i,'Why'],[/benefit|wins/i,'Who wins'],[/squeez/i,'Who gets squeezed'],[/watch/i,'Watch next'],[/^so what/i,'So what for AI hardware costs']];
+function tales(){const b=D.brief,rank=t=>{const i=NAMED.findIndex(([r])=>r.test(t));return i<0?3.5:i};
+  return[{h:'What moved'},...b.points.map(([k,t])=>({k:rank(k),h:NAMED.find(([r])=>r.test(k))?.[1]||k,t})).sort((a,b)=>a.k-b.k)]}
+const named=t=>D.minerals.filter(m=>new RegExp(look(m.id).name,'i').test(t)).map(m=>m.id).slice(0,3);
+function brief(){
+  const b=D.brief,T=tales(),c=T[bi=Math.min(bi,T.length-1)],ids=c.t?(named(c.t).length?named(c.t):[b.moved[0][3]]):[b.moved[0][3]],next=T[bi+1];
+  const body=c.t?`${trio(ids)}<h2 class="d">${esc(c.h)}</h2><p class="say">${esc(c.t)}</p>`:`<h2 class="d">${esc(c.h)}</h2><p style="font-weight:700;margin:8px 0 14px">${esc(b.title)}</p>${b.moved.map(([n,p,per,id])=>{const v=parseFloat(p.replace(/[−–]/,'-').replace(/[+,%]/g,''));return`<div class="mv"><img src="rocks/${id}.svg" alt=""><span><b>${esc(n)}</b><br><span class="s soft">past ${esc(per)}</span></span>${chg({p:v}).replace(/>[+−]?[\d.]+%</,`>${esc(p.replace('-','−'))}<`)}</div>`}).join('')}`;
+  return`${head('Brief',day(b.date),`<button class="ib" data-brief-src aria-label="Sources">${I.info}</button>`)}
+  <div class="bars" role="img" aria-label="Card ${bi+1} of ${T.length}">${T.map((_,i)=>`<i class="${i<=bi?'on':''}"></i>`).join('')}</div>
+  <article class="tale cut" tabindex="-1" style="${hue(ids[0])}">${body}${bi?'<button class="zone a" data-tale="-1" tabindex="-1" aria-hidden="true"></button>':''}${next?'<button class="zone b" data-tale="1" tabindex="-1" aria-hidden="true"></button>':''}
+  <div class="end">${c.h==='Watch next'?'<a class="txt" href="#dates">See all dates</a>':''}${next?`<button class="big-btn d press" data-tale="1">Next: ${esc(next.h.replace(/^So what.*/,'So what?'))}</button>`:'<button class="big-btn d press" data-brief-src>How we worked it out</button>'}${bi?'<button class="txt" data-tale="-1" style="width:100%;justify-content:center">Back</button>':''}</div></article>
+  <p class="s soft foot-note">${D.prices.asOf>b.date?`Written ${day(b.date,false)}. Prices may have moved since. `:''}Analysis for education. Not advice to buy or sell.</p>`;
+}
+const briefSheet=()=>open('Behind the brief',`${D.brief.behind.map(t=>`<p>${esc(t)}</p>`).join('')}<h3 class="d" style="font-size:19px;margin-bottom:6px">Sources</h3><p>${D.brief.src.map(cite).join('<br>')}</p>`);
+
+function dates(){const P=D.policy;return`<header class="top" style="margin-left:-12px"><button class="ib" data-back aria-label="Go back">${I.back}</button><span class="s soft">Data ${day(D.prices.asOf,false)}</span></header><h1 class="d h1">${esc(P.title)}</h1><p style="margin:10px 0 18px">${esc(P.lede)}</p>${P.items.map((p,i)=>{const n=daysTo(p.date);return`<button class="when press" data-when="${i}"><span class="d">${n<0?'Passed':inDays(n)}</span><span><b>${esc(p.title)}</b><span class="s soft">${day(p.date)}. ${esc(p.min)}</span></span>${I.next}</button>`}).join('')}${FOOT}`}
+
+// ---- share image
+const pic=s=>new Promise((y,n)=>{const i=new Image;i.onload=()=>y(i);i.onerror=n;i.src=s});
+async function share(id){
+  await load('sources');await Promise.all([document.fonts.load('800 60px Oxanium'),document.fonts.load('700 34px Figtree')]);
+  const l=look(id),m=min(id),p=item(id),[c,s]=m.refine[0],[r,f]=await Promise.all([pic(`rocks/${id}.svg`),pic(`flags/${D.look.flags[c].f}.svg`)]);
+  const k=document.createElement('canvas');k.width=1080;k.height=1350;const x=k.getContext('2d'),t=(s,a,b,font,col='#fff',al='left')=>{x.font=font;x.fillStyle=col;x.textAlign=al;x.fillText(s,a,b,900)};
+  const O=n=>`800 ${n}px Oxanium`,B=n=>`700 ${n}px Figtree`;
+  x.fillStyle='#050508';x.fillRect(0,0,1080,1350);x.beginPath();x.moveTo(110,50);x.lineTo(1030,50);x.lineTo(1030,1300);x.lineTo(50,1300);x.lineTo(50,110);x.closePath();x.save();x.clip();
+  x.fillStyle='#0b0c11';x.fillRect(0,0,1080,1350);x.globalAlpha=.14;x.fillStyle=l.dark;x.fillRect(0,0,1080,1350);x.globalAlpha=1;
+  const g=x.createRadialGradient(540,400,20,540,400,470);g.addColorStop(0,l.dark+'88');g.addColorStop(1,l.dark+'00');x.fillStyle=g;x.fillRect(0,0,1080,1350);x.restore();
+  x.drawImage(r,220,90,640,640);
+  t(l.name,100,850,O(110));t(m.sym,980,850,O(76),l.dark,'right');t(put(price(p.main)),100,950,O(72));
+  const w=way(p.d30),col={up:'#3be584',down:'#ff7a70',flat:'#c5cad6'}[w];t(`${{up:'▲',down:'▼',flat:'–'}[w]} ${pct(p.d30)}`,100,1040,O(64),col);x.font=O(64);
+  t(p.d30?`30 days${est(p.d30)}`:'',120+x.measureText(`${{up:'▲',down:'▼',flat:'–'}[w]} ${pct(p.d30)}`).width,1036,B(34),'#c5cad6');
+  x.drawImage(f,100,1086,80,60);t(`${c} refines ${s}%`,200,1132,B(44));
+  t(`Price: ${D.sources[p.main.src].n}, ${day(p.main.date)}`,100,1206,B(28),'#c5cad6');t(`Refining: ${D.sources[m.refSrc].n}, ${day(D.sources[m.refSrc].d)}`,100,1246,B(28),'#c5cad6');
+  const blob=await new Promise(y=>k.toBlob(y,'image/png')),file=new File([blob],`${id}-mineral-watch.png`,{type:'image/png'}),can=navigator.canShare?.({files:[file]});
+  open('Share this rock',`<img class="shot" alt="${l.name} card with price, source and date" src="${k.toDataURL('image/png')}"><p class="s" style="text-align:center">${can?'':'Press and hold the image to save or send it.'}</p>${can?'<button class="big-btn d press" data-send>Share image</button>':''}`,id);
+  if(can)$('[data-send]').onclick=()=>navigator.share({files:[file]}).catch(()=>{});
+}
+
+view.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+  if(b=q('[data-src]'))sources(b.dataset.src);else if(q('[data-pause]'))dateSheet(nextPause(),true);else if(b=q('[data-when]'))dateSheet(D.policy.items[b.dataset.when]);else if(q('[data-back]'))(first2?history.back():location.hash='rocks');else if(b=q('[data-share]'))share(b.dataset.share);
+  else if(b=q('[data-to]'))location.hash='m-'+b.dataset.to;else if(q('[data-replay]'))shift();else if(b=q('[data-cut]'))cut(b);
+  else if(b=q('[data-co]'))company(b.dataset.co);else if(b=q('[data-story]'))story(b.dataset.story);
+  else if(b=q('[data-k]')){mapK=b.dataset.k;drawMap()}else if(b=q('[data-pick]')){mapM=mapM===b.dataset.pick?null:b.dataset.pick;drawMap()}else if(b=q('[data-place]'))place(b.dataset.place);else if(q('[data-map-src]'))mapSources();
+  else if(b=q('[data-t]')){coT=b.dataset.t;view.innerHTML=companies();$(`[data-t=${coT}]`).focus()}
+  else if(b=q('[data-turn]')){const r=$('.reel');r.scrollBy({left:b.dataset.turn*(r.firstElementChild.offsetWidth+10),behavior:still?'auto':'smooth'})}
+  else if(b=q('[data-tale]')){const v=+b.dataset.tale;bi+=v;view.innerHTML=brief();$('#main').scrollTop=0;$('.tale').focus({preventScroll:true});go('.tale',{transform:[`translateX(${v*24}px)`,'none'],opacity:[0,1]},{duration:.18,ease:'easeOut'})}
+  else if(q('[data-brief-src]'))briefSheet();else if(q('[data-retry]'))start();else if(b=q('[data-step]')){const c=$('[data-cut]');if(c.getAttribute('aria-pressed')==='true')cut(c);step(+b.dataset.step)}
+  else if(q('[data-status]'))statusSheet();else if(q('[data-renew]'))renew(true);else if(b=q('[data-n]')){newsT=b.dataset.n;start().then(()=>$(`[data-n=${newsT}]`)?.focus({preventScroll:true}))}
+  else if(q('[data-look-btn]')){const r=document.documentElement,v=r.dataset.look==='dark'?'light':'dark';r.dataset.look=v;try{localStorage.setItem('mw-look',v)}catch{}}});
+
+const PAGES={rocks:[home],map:[mapPage,'map','sources'],companies:[companies,'companies','sources'],news:[news,'news','headlines'],brief:[brief,'brief','sources'],dates:[dates,'sources']};
+let first=true,first2=false,seen=new Set;
+const logos=async()=>{if(D.logos)return;const o={};await Promise.all(Object.entries(D.look.logos).map(async([n,f])=>{o[n]=(await(await get(`logos/${f}.svg`)).text()).replace(/<svg/,'<svg class="logo" aria-hidden="true"').replace(/<title>.*?<\/title>/,'')}));D.logos=o};
+let turn=0;
+async function route(){
+  const me=++turn;let h=location.hash.slice(1)||'rocks';
+  await load('look','prices','minerals','policy','status','brief');
+  let id=h.startsWith('m-')&&look(h.slice(2))?h.slice(2):null;if(!id&&!PAGES[h])h='rocks';
+  await load(...(id?['companies','sources','news']:PAGES[h].slice(1)));if(id||h==='companies')await logos();
+  if(me!==turn)return; // a newer tap won
+  now=id;if(S.open)S.close();document.body.style.cssText=now?hue(now):'';view.style.cssText='';
+  view.innerHTML=now?mineral(now):PAGES[h][0]();
+  $$('nav a').forEach(a=>a.hash==='#'+(now?'rocks':h==='dates'?'brief':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('#main').scrollTop=0;
+  if(!first){go(view,{transform:[`translateX(${now?28:-28}px)`,'none'],opacity:[0,1]},{duration:.2,ease:'easeOut'});$('#main').focus({preventScroll:true});first2=true}
+  $$('[data-count]').forEach(e=>{const i=e.dataset.count;if(still||seen.has(i))return;seen.add(i);const p=price(item(i).main);count(e,p.v*.9,p.v,280,v=>put(p,v))});
+  if(h==='map')drawMap();
+  if(h==='news'&&$('.reel')){const r=$('.reel');r.onscroll=()=>{$('#at').textContent=`${Math.round(r.scrollLeft/(r.firstElementChild.offsetWidth+10))+1} of ${r.children.length}`}}
+  if(now){step(3);tilt();const o=new IntersectionObserver(([x])=>{if(x.isIntersecting){o.disconnect();shift()}},{root:$('#main'),threshold:.6});o.observe($('#control .pair'))}
+  first=false;
+}
+addEventListener('resize',()=>{if($('.world'))drawMap()});
+const start=()=>route().catch(e=>{view.innerHTML='<div class="soon"><h1 class="d h1">This page did not load</h1><p style="margin-top:10px">Check your connection, then try again.</p><button class="big-btn d press" data-retry>Try again</button></div>';console.error(e)});
+// Fetch the newest files when asked, when the app comes back into view, and every 10 minutes while open.
+const LIVE=['prices','sources','headlines','news','policy','brief','companies','minerals'];let busy=false;
+async function renew(tap){
+  if(busy||(!tap&&(document.hidden||S.open)))return;busy=true;const b=$('[data-renew]');if(tap&&b&&!still)b.animate([{transform:'rotate(0)'},{transform:'rotate(360deg)'}],600);
+  try{const s=await(await get(DATA+'status.json')).json();
+    if(s.checked!==D.status?.checked){const N={status:s};await Promise.all(LIVE.filter(k=>D[k]).map(async k=>{N[k]=await(await get(`${DATA}${k}.json`)).json()}));
+      const y=$('#main').scrollTop,x=$('.reel')?.scrollLeft;if(!tap&&S.open)return;Object.assign(D,N);first=true;await start();$('#main').scrollTop=y;if(x&&$('.reel'))$('.reel').scrollLeft=x}
+    if(tap&&$('[data-status]'))$('[data-status]').textContent=fresh()+(s.checked===D.status.checked?'. This is the newest':'')
+  }catch(e){if(tap&&$('[data-status]'))$('[data-status]').textContent='Could not reach the site. Showing the last data.'}finally{busy=false}
+}
+document.addEventListener('visibilitychange',()=>renew());setInterval(renew,6e5);
+addEventListener('hashchange',start);start();
+</script>
+</body>
+</html>

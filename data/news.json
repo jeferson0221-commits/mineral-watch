@@ -1,0 +1,682 @@
+{
+ "asOf": "2026-12-30",
+ "stories": [
+  {
+   "date": "2026-12-30",
+   "title": "Trump lets chip export limits become law without signing",
+   "m": [
+    "ga",
+    "nd",
+    "dy",
+    "tb",
+    "ge"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Trump will not sign China AI chip bill but will let it become law",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "n": "AP",
+     "type": "major",
+     "t": "Trump says he won’t sign chips export control bill but it will become law without him",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "n": "BBC",
+     "type": "major",
+     "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "Financial Times",
+     "type": "major",
+     "t": "Donald Trump says China export controls bill will become law without his signature",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "n": "CNBC",
+     "type": "major",
+     "t": "Trump says he will let export control bill become law without his signature",
+     "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "Hogan Lovells",
+     "type": "specialist",
+     "t": "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVk2cllLSHFGVXp2eDVHeFFYSTk2cjJBeTV6TDFFWGo2ODNQMDVwSk01OFRtNUJpU0xRV1NMNl9kYXNleXNVWWJWSkRpOHN6OVhwTHg0d3NBbGltLVduOWZXSzZzc0JaUy1aWHM4a2l3YXRpcjNKNnRaUjlydHg1SjF4YVQwcXRobjBFcFJmS1dTX2V4dWUybE1SNkdnVnhieVE?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "AP",
+     "type": "major",
+     "t": "What to know about how new US chip export curbs would impact China and the world",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "CNBC",
+     "type": "major",
+     "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "CBS News",
+     "type": "major",
+     "t": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+     "u": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "CSIS",
+     "type": "independent",
+     "t": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0s2V2RLWW1vQksxT1gySkxjZzF2ZUxsbXAxbUlRSXlFOE5IRjVQN0Y2dTM4TjFrdTNlaXFLaG5QLTJ3Y0QwS2FqbHY4TDVTSWtDWHYwWTBxNFdYY01IZlpSSmpnbTFOdUdpTHozczFLU3k2dWdFZnM0dkZFVVZWOGVSd1VwSVQ4M1EtSA?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Quartz",
+     "type": "independent",
+     "t": "China is likely to start small in retaliation over U.S. chip curbs",
+     "u": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+     "d": "2026-12-30"
+    }
+   ],
+   "diff": "Outlets differ on the start. CBS says it becomes law on Jan 1, Bloomberg says Jan 2. On Dec 24, Reuters sources said Beijing was weighing a full rare earth ban. On Dec 30, advisers told Bloomberg to expect small first steps, with bigger ones held back. Parts of the law take months to start. For CSIS we saw only the headline. Quartz retells the Bloomberg report. It adds that one Chinese academic listed curbs on materials such as yttrium among the smaller options."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "US strikes on Cuba put its idle cobalt mine in focus",
+   "m": [
+    "co",
+    "ni"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Key mineral exports from Cuba",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTdYM3hPbThqV242eENrRENZVGNFRHMydldrMU5YaGFCQWlRRmt0bU1VV2h3QzBXRXlFN3lwSUYtOFlQcFRoLVh6b25LM2d3LUdsaERqMHdVazVkX3NtQTdQa2VlY1BjbExaMDltaEtydEJIM2ZVSENzdm1pOXl1bVBlcGxMamM?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Sherritt shares nearly double after US strikes Cuba",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVndSc254WHJFTlZ6Y1dZbV9iZ05FdXJ2QWVOc0RsQ1BwMTQ3TzFGaS1nSFlKbXpBb0hKNVlWajhBcVNBZ2E1cWljUklVQUZpYUFoSjVFTXZlNVpHbnQtOXQzeHB6OEVGSkprU3B1bF9tRkhkSEUxZ2xBajV2YnpPQw?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "US strikes on Cuba raise questions over who controls 500,000 tonnes of cobalt reserves",
+     "u": "https://theoregongroup.com/latest-news/us-strikes-cuba-sherritt-shares-nickel-cobalt/",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Trend & Ticker",
+     "type": "independent",
+     "t": "Cuba cobalt reserves and why the Moa mine is idle",
+     "u": "https://trendandticker.com/news/markets/materials/2026-12-28/cuba-cobalt-reserves-moa-mine-idle-sanctions",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Northern Miner",
+     "type": "specialist",
+     "t": "Sherritt jumps 60% after US strikes on Cuba",
+     "u": "https://www.northernminer.com/news/sherritt-jumps-60-after-us-strikes-on-cuba/1003903916/",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "FT",
+     "type": "major",
+     "t": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVldad3o3RjdmVFMxa0s5ek00dmV3T3E4TTdxT0ZuTmxaZFZqTnp4Q0RDY2dmR3JJU2MzQ3lIYUZQZG1iT29LRElxZjhuTTl1ZnNsYWttVW1kUEsyS0p0S25QQlBTM2ZVV19tdERkQ05mY0R0VDBfeDFxbVJvV2c5clNWNFY?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Benchmark",
+     "type": "specialist",
+     "t": "Could US strikes affect Cuba’s nickel and cobalt supply?",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkRjQnMyQ21TUmJUNTQ3OHlrMmdBcEVKSm4waEFkTk80Qjk2ZVJ3cFNmVGEtN0pOZEpZUkdFMEM4ZFRib0VlUlE3b1pDT3RyUkVGMEdaRWRNbHpraURHdlF2a3h5VTJRYmFVZGlUbVBRQW1GNVpTSW41cXh2czBIWUhnUm1iNnJPVmIzVjVmUFpGU3p1OVVIQU1rOVNTUG9oWjk0?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "diff": "Sherritt's jump is reported as nearly double by Mining.com and 60% by the Northern Miner. The Oregon Group's figure is for US over-the-counter trading. Reuters and the FT now lead with its hope of a restart. The Oregon Group notes Moa stopped in June and would need over C$500 million and US licenses. Cuba mined about 0.6% of world cobalt in 2025."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Chile keeps the Los Bronces copper mine shut",
+   "m": [
+    "cu"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "n": "WSJ",
+     "type": "major",
+     "t": "Anglo American Extends Los Bronces Operations Halt Indefinitely",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUtvQzN4NmNKRWhRbTF3NjNENHEyQjdQbVVPN3YydWZLMkF6RFlMTXBQcjlfdE12MUJMSDZ0ZURLSzFPakVIYXRMR3JndjU3VS1xV012TTB5cXk1LUhnVzlmTlhTSWpIRHhaMVBqcjNmRFNPODFUbjFjNFJrVGRNdktrbHpjSkpNdWw4SDA0bDcydnA5dDhYcENTYUREcDJEZVhz?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "AP",
+     "type": "major",
+     "t": "British copper mine in Chile behind major toxic spill will remain closed for 3 more weeks",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcERNLThQaHh4ZVhvX3lIQzlYTVBvOUZjakR1cXdMYk1ycnNydXBkYjRKckh6Z2tOV3k4R3ZlNkx5b0FJNE1CRXlUUUdkZE92c2gwSEY4TVJvZ0NhalgyVlZaZmVXTWQwd3VOaVV2WEtUbDdlVkNodHlVeUp4MkROU1J6M2lvSU5vaHp2a3o4UWRDRm1fNDlULUZudjdwVl9rS1E?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Northern Miner",
+     "type": "specialist",
+     "t": "Anglo extends Los Bronces halt for 15 business days",
+     "u": "https://www.northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895/",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "SMM",
+     "type": "specialist",
+     "t": "Los Bronces Mine Ordered to Continue Production Halt \"Supporting\" Copper Prices: What Is the Actual Impact? [SMM Commentary]",
+     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVBaWkthRjVsZE9ubHE5SmRtbC1wUVB4SlR0Y2tCc29sNHFCS21CQVYybWpmQ0c0X2JwelctREZRTnNFSFNqdmFfUUdFVzN6b1QwYjRicWM3LVdwVUVEUS1CVzg3b0xLOEVZV3hCUmZJVTdXZEsxY0toWF9FR0hkamk0d2VSOFBDUVVDa2NBNHBVT3d6VEhWbGlUTS1oVVlpN1JRSmw3TW0wS053Q1RwMzFJckd6VkR1SmV6c2VVSVU5Q19ZeTJNV3pqWEtCYmVwVWFWNVI0QjRVQ1JUUkQ4XzBpenI5YVRyM2tnOWVTdl9CblNjazNTSmZsT09MUi01enBrUGl2c2xlRFJabzFSQm9HakJjdENGYTY3UDNR?oc=5",
+     "d": "2026-12-25"
+    },
+    {
+     "n": "Longbridge",
+     "type": "independent",
+     "t": "A few weeks without Los Bronces won't change much for copper.",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6NlFXbzRjd1o5T2F1Z19lY3VIdy1HMENLd3ltaWNfaVVtNVk3UnRvYTRIRElIS1hyRGtxRFIzbjFtUkRhNDUxT3lHeHVYbzNHaDMwbUZXVmQ?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Anglo Sets Up $100 Million Fund for Chile Mine Spill Victims",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlFjWmwxcmI3WTJNZ1I0WWI0ZW9XUm9hcHBYZGIwbjZoX2JheE5aM0I2UXhYYXQ4d2tDb2diempNUnViaEp0TGViSnl3aVh1WFJ0YmxyQnJuWi10LWtPYjY0SWNFSllHaXhLZWgtRTltU3E3a2JtWVpfNzhEUzI1R2EtNnI1US1sRUU4TlFDR3VBcTNBT1BIVEx5NUUtRGNTSk1ndzNYa256U0xjT1pV?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Northern Miner",
+     "type": "specialist",
+     "t": "Anglo pledges $100M in Chile copper spill relief",
+     "u": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Chile orders Anglo American to clear spill residue at halted Los Bronces mine",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmMxaF82MjdJbEtZSkY0VWpQV1A0d1ZOV0lVNWRHeTVrWjFwOTRaRVpZMUg2ajMxd2IyUF9zLUZvMFJuRWRxUW5MTDhSVjR6NVFIQ05kYTkyMEVFSmRoODZaUjVqSi1TZGEwXzNzNzFCbjNxUkVzXzVtbXdlZllzZWE4aVduZHJwRTlYbnFZRVd1Qk9mZ2p1WE5VX1d5XzZmc2dXalpBRG4?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Anglo American to provide $100 million relief funding after Chile mine discharges",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEVZZVMybUUxekJWd2dZZ2g0ZU9fT1J5SUp6QjV1eS1QQUEySmNDZXcwOGE0MWVoYmpXQlB3aFRmWVBqWGVPdWtwaVlIeW1XMmJRM254Wi1BMUlVVlZ3NE1XSWRCYktCU0FXdjRwSUQ2dzBhRXJOOXpPaXMwTUJQWFJHb3ZrNWxHQ0h2Y1pqcjl3SzVfUDFZWW5lV21Vd21WUi1mU0dMcXpNNGVyWmNIV3ZyNzkydTRSalpSX1h5cTVCZ2I2VkxhZlNsLXowdmc?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "diff": "How long? The WSJ says indefinitely, AP says three more weeks. Both fit: the court order runs to Jan 15, and Anglo says it will stay shut until repairs satisfy Chile. Bloomberg leads with the $100 million fund for victims. The Northern Miner adds the criminal investigation. Longbridge says a few weeks will not change much for copper. SMM says it supports prices."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Thailand cuts off mining chemicals to Myanmar",
+   "m": [
+    "dy",
+    "tb"
+   ],
+   "outlets": [
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Thailand hands Myanmar report on 33 sites tied to river pollution",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2hvcUo2NDhOUE03TF92c2VTb0tHTV9aMTdrS2JjSXB4UzNHNnp3VmZFMTFrbjZQdWZudWI2WmhrUFRteS1TdGdzeUhRMnJMdk9GQ0F4eXlvLWFfb25LV21PR2pDTjR3THlraU1Ta3dhUUM3c05NbmVSOTVwTWY3blpXZVdBUkVjeHA3WmFqQ29iOFVZeHNVdQ?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "AP",
+     "type": "major",
+     "t": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+     "u": "https://abcnews.com/International/wireStory/thailand-acts-curb-toxic-runoff-rare-earth-mines-139161750",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "Thai chemical curbs reportedly halt Myanmar rare earth mines that feed China",
+     "u": "https://theoregongroup.com/latest-news/thai-chemical-curbs-reportedly-halt-myanmar-rare-earth-mines-that-feed-china/",
+     "d": "2026-12-11"
+    }
+   ],
+   "diff": "AP centers on polluted rivers and doubts the runoff will stop, because governments control little of the mining area. The Oregon Group relayed reports on Dec 11 that Thai curbs had halted mines, but could not confirm it. Mining.com's Dec 30 headline says Thailand gave Myanmar a report on 33 sites. We saw only the headline."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China's Lygend seeks a big Tanzanian nickel project",
+   "m": [
+    "ni"
+   ],
+   "outlets": [
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Lifezone to exit Tanzania nickel project in $831 million sale to China’s Lygend",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWZvY2xmbGlMUjIwNktxR3RYQVRxTTNsMnZZOUJHcXZUSTJ4d19DQm9GR0NBd21uVC1oTnYzOW5YSnpOUk4zaGNqRTZ3MzBQOXdqWmlpSzRScW5wOWFwTkRqellDYk1CWktoaUlmRTladloxa1lCVlZTOVItMEpSUUdibTU5R0VFQ1AzZEVzX0UyZmpSVVNUR1h5Umh6b1Baai1ITXNrOVg?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Lifezone release, via FT",
+     "type": "independent",
+     "t": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGkxMklnRE9qLVJEQ3pIbzZHZFJIc25TM0RlSmZlaDdEZGNhNWpmWGhNcmVXbGRTV1FGZkVoNkJobUtSWENIa1A3Zkw1WTVzd3NhRU1lbXRvbmo1SGVQQ3lLdEczczBlTHlCa2dSWklTYktXTG9rYlFBakVFSTZabmh4ZzMySzViYmxDbWxiSlBzUmFmRDBTX3pUMlkzWEp0dkNSS2JB?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "China’s Lygend in exclusive talks for $831 million Kabanga nickel stake as Chinese mine buying abroad hits multi-year high",
+     "u": "https://theoregongroup.com/latest-news/lygend-exclusive-talks-lifezone-kabanga-nickel-stake/",
+     "d": "2026-12-30"
+    }
+   ],
+   "diff": "Mining.com's headline calls it a sale. The Oregon Group stresses that nothing is sold yet: the two sides have 60 days of exclusive talks on an $831 million price for 84% of Kabanga. The FT item is the company's own press release."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China's rare earth exports to Japan fall 45%",
+   "m": [
+    "nd",
+    "dy",
+    "tb",
+    "w"
+   ],
+   "outlets": [
+    {
+     "n": "SMM",
+     "type": "specialist",
+     "t": "China Rare Earth Exports to Japan Fall 45% YoY, Supply Unstable",
+     "u": "https://news.metal.com/newscontent/7GKYZ36SK6F2TGMJ352GL622PFCHDUXN62E73KI-china-rare-earth-exports-to-japan-fall-45-yoy-supply-unstable",
+     "d": "2026-12-30"
+    }
+   ],
+   "diff": "One source: SMM, relaying a Nikkei study of customs data. The 45% drop covers seven rare earth groups from January to November. Terbium shipments were almost zero, and tungsten fell about 70%. China has restricted dual-use exports to Japan since January 6."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China weighs a broader rare earth export ban",
+   "m": [
+    "nd",
+    "dy",
+    "tb"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "China reportedly weighs rare earth export ban over US chip curbs",
+     "u": "https://theoregongroup.com/latest-news/china-reportedly-weighs-rare-earth-export-ban-over-us-chip-curbs/",
+     "d": "2026-12-23"
+    },
+    {
+     "n": "OilPrice",
+     "type": "specialist",
+     "t": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2dZM2tMMm1xdHdHOWhodnFTZ00zU050ZVZBV21lejJVTGxvUDVpb3hwbnBHVG5adi04VkVZeXphejc1X1Y3MnRCOWdyelVVWlltV2VyRTFPX0lpdGM5WE9UT3EyOGlybmJJcVZRb08ydU9YSVBtMS1vZUFsV0FZeURmbTl5b09YMDdJbDQwWkNxZHJXU1RxYkttcVUwSE9fb0RIUmNfSEFOdEZXZHZfTWVxb3nSAboBQVVfeXFMTWdiY3VoeVlydUZKUHQ3U2twcmU1TG1CWmZ1cFpMX2dPRklWYjdfSE54bm51LTM5QzFwRDVSeUJVdWd2TDdpRGRaWng2ano3a2hyMXpRbjNFZFk4RjlDXzhFRWp0eXA4akdKMXNGS3haMWREbFZWeDhKMl9jUnNlVXhOWnRUdEVZSldSejd1OGJxeTFrWHBaSVhGZjN1REp0RVR6UjYwcl94NFlpZmlfVmtBbFoxLVpUQTd3?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "US-China Rare Earth Feud Risks ‘Domino Effect,’ Mining CEO Says",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0tiRXNPdW16TWk2LWpVZkg1QWl5SW1ldTk2Q3RvOXQzXzJiY1pJUTZYZ0RwLTkxeS1uREY0SFFWbTFhaUFMRjlUNnJ3WW8xOWlFLWY0dFdyX2dOTUttOVY3c0UteGViT3R0WXU5Q0lDZ1dpd2N3OTFTQk9MNVZPTW1YUXNHc0xIeGNsNlBnNTM4Vy1ZNy02a1RiSVc4UktvTFVrNkFvQTN6cS10M3ROVg?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "diff": "Many headlines, one origin. The Bloomberg and Oregon Group pieces both rest on a Reuters report citing two people familiar with the matter. Reuters could not tell whether Beijing had decided. On Dec 30 Bloomberg ran a mining chief's warning of a domino effect. We saw only the headline."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Codelco's copper output drops 21% in November",
+   "m": [
+    "cu"
+   ],
+   "outlets": [
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG1EVXkzMWFJYVVLbWdpbF94bnN3WXFpWTlxQXI0b2oyc1RNOUthd25TMEVSaEdtemh2QzYwUC1paGlkSy14YTBpb3RhMzZGcTlBMGRkN0h4OHZCTGt0T0ZtNnpOSDh3elBwaVdBZ0JxUV9Ja0F6REpjOXFMOVNib0plT2trbFJfcXpxRXZCRV9vaVdoYnVMQjhNWDRaVTV0WF9RRkZWZ0xCMTdNMUJQWmEzTnZXZw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Codelco’s latest output drop puts reduced copper target in doubt",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Mining.com.au",
+     "type": "specialist",
+     "t": "Codelco risks missing already lowered copper production target",
+     "u": "https://mining.com.au/codelco-risks-missing-lowered-copper-production-target/",
+     "d": "2026-12-31"
+    }
+   ],
+   "diff": "All three stress the same risk. Mining.com.au gives the numbers: 96,930 tonnes in November, so Codelco needs about 154,000 tonnes in December to reach its lowered target of about 1.2 million. For Bloomberg and Mining.com we saw only the headlines."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Aclara delays its rare earth projects to 2029",
+   "m": [
+    "dy",
+    "tb"
+   ],
+   "outlets": [
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExMZkJpak5MOFZCZkNwaXBEVjUzSE1ZazFnYUdRY0NPWkhCRjZmUUxZUTZTU0ZWSzFxSWZZaDNDelppWk11T0NEZ09tTXJHSGhkVUtLaEo3bV90SGI0cUJfQ21lSGVjTXJRNURhVzJyN2tMSXZiU0w5ekMwbUlsWVRzUDgzUnZzc2NnaS1wTTdTTm9wa1c1aURUdXJQTnJaM19mQk9VU0xqbVFhX3B0ZXlnX2Q?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Reuters, via Mining.com.au",
+     "type": "major",
+     "t": "Aclara delays US, Chile rare earths projects to 2029",
+     "u": "https://mining.com.au/aclara-delays-us-chile-rare-earths-projects-to-2029/",
+     "d": "2026-12-31"
+    }
+   ],
+   "diff": "No conflict. Reuters quotes the chief executive saying financing is the bottleneck. Start-up in the US and Chile moves from late 2028 to 2029. Bloomberg's headline also blames funding. We saw only its headline."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SMM reviews a split year for tungsten",
+   "m": [
+    "w"
+   ],
+   "outlets": [
+    {
+     "n": "SMM",
+     "type": "specialist",
+     "t": "SMM 2026 Tungsten | From Record Highs to a Sharp Correction in China — Will Europe APT Premium Narrow in 2027?",
+     "u": "https://news.metal.com/newscontent/3WJ5NXPH3ECS7A572B753DQV4P4DSJHFAAMZWDY-smm-2026-tungsten-from-record-highs-to-a-sharp-correction-in-china-will-europe-apt-premium-narrow-in-2027",
+     "d": "2026-12-30"
+    },
+    {
+     "n": "Fastmarkets",
+     "type": "specialist",
+     "t": "Tungsten markets navigate challenging times as 2026 ends; headwinds, tailwinds on the horizon: 2027 preview",
+     "u": "https://www.fastmarkets.com/insights/tungsten-markets-navigate-challenging-times-as-2026-ends-headwinds-tailwinds-on-the-horizon-2027-preview/",
+     "d": "2026-12-11"
+    }
+   ],
+   "diff": "The two price reporters differ on Europe. SMM put APT at $2,900 on Dec 3. Fastmarkets had $2,600 to $2,930 on Dec 4. Both name refining, not mining, as the bottleneck outside China."
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Indonesia sets a 60% state take from some mines",
+   "m": [
+    "ni"
+   ],
+   "outlets": [
+    {
+     "n": "FT",
+     "type": "major",
+     "t": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVN6T29RQWxuX1RLX3dYTXNnRXp6V1dTcGhMdWRxZE1XTlpNMkVhYVFCMWZGNWp3ZGtBWWE4V1Y1VlVQaFM0eDBVM3RBbm1qZl9TMDJsZUhwaV92M3drLXF1Tm9WZnVVOEVjZjFmVkh2cjdIMzBybXJFdXdkTTd6S2tJZFI?oc=5",
+     "d": "2026-12-31"
+    },
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Indonesian mining shares drop after new 60% government levy ruling",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Indonesia to Take 60% of the Benefits From Mines in New Rule",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHFLQ21nU05wLXpINVluWHZtcUFWM1NBcGxBNlBKaUVwVk1vQV9nem9FZ2o0NHVHTU9odEtFaGpYQ2s3Q29xMTdmWC0zeUtSSnVTVU41SVBTTDNHcFFZdFdVVlc1ZU0ySlhGS0V2U2pYWno5a1NmWWlzYnJBaHhobWszS3VFNnp2S1JGaWVUcmFfcTd5MEhaRVJSVUFMQnVUcDN0OEY4SFJFRXNSeXlj?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "FT",
+     "type": "major",
+     "t": "Indonesia levy on miners’ profits hits shares",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdndlNC1fVkZ2QlNBdU9TSjhPYlBMU1JKMGE1WGRZWjdFTEFqdHVYV00xZDdZQU1NMXViVzhHWUg0X3JOZHVOTmdnWExqa3ZRRk83Ujk3cWMweV9wdWxoUDVjQWtZY0JMQksyRmpNcVNoM2oyVGhUYlpWRXpod21mbTh2MHY?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "SMM",
+     "type": "specialist",
+     "t": "SMM Flash | Indonesia Sets Minimum 60% Government Share of Mining Economic Benefits",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcU03RU9XT0dReUw0ZEpvc25Td1U5SzhXS2QwOFVCOHA5ZXotQzlsNXdVM2U4S3h3QjZVVVltdFV0NGoxaWVzXzF0OHhyWFpHWkpEWGRIdVN1bUUzNVdPTmw3QkVqVXpoYXVSd1Mzdmw5cndVemQxLWMzaVJjT19EVjlZU3NtS2diSXJOY3ZfNFM1MlBuNzIwM2lxLVo5YnBfalpNLXBrTlZHU3dhTnVjMFpTNVZvZDlkVGhXVXEzUEw3Rk9Rak1BQ2xJbHYzTW8xT0FuVjJmVGQ5MWRIWlFvMGJrX2hGQWh6OE5J?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "n": "The Deep Dive",
+     "type": "independent",
+     "t": "Indonesian Nickel Miners Warn New 60% Levy Could Erase Mine Profits",
+     "u": "https://thedeepdive.ca/indonesian-nickel-miners-warn-new-60-levy-could-erase-mine-profits/",
+     "d": "2026-12-29"
+    }
+   ],
+   "diff": "Reuters calls it a levy, SMM a minimum state share. Both fit: miners top up what they already pay until the state has 60%. The Deep Dive carries the nickel miners' own estimate that it could exceed a mine's profit. The government has not said who must pay. The FT's Dec 31 headline says Indonesia faces a hard choice over nickel output curbs. We saw only that headline."
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Congo blocks cobalt exports again",
+   "m": [
+    "co"
+   ],
+   "outlets": [
+    {
+     "n": "Northern Miner",
+     "type": "specialist",
+     "t": "Virtus lines up $475M as Congo bars cobalt exports",
+     "u": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "MiningMX",
+     "type": "specialist",
+     "t": "Glencore weighs cobalt metal plant in DRC to counter export curbs",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkFrSE5DOFlWMWVsLVpjYUVxUXdHbzNCaFpidTdUYlBFc2RsV1FBQXRQUnpjZ2pmN001NG9Rb0x1N0VUeTdPczk5dUxiTE92LXBzcjhsYkh4bU4ycUJ0RncwWVRORFFpWVVmLVNHRE5KdGN2eS1MYUtEZVdDVm54bUZVd3ZZZFNZTld5SUhMR3YtRUIzUTdDcg?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "n": "ORF",
+     "type": "independent",
+     "t": "Congo’s Cobalt Ban: The Limits of Export Leverage",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Devex",
+     "type": "independent",
+     "t": "The DRC won a better cobalt price. Now follow the money",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREtLWDdudFlRZVZwSklpbWpaYkRtWE9rZmRCNFFGVDh2dEp0MXU3eW1LZFdJOTVBS3IwZFlCR0dDYUNfUXpCRm55WDFxd1FiU01KRWd6RUFOeWx3SXRoZV83a2p0Y0lLT1pIOEhlSkhXV2I3ZG1uYURCVnBfQXBTVmxjOC1ZQjNOZFpzM1JSWGlzQQ?oc=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": "bne IntelliNews",
+     "type": "independent",
+     "t": "Congo's cobalt ban leads Africa's turn to China-style export controls on minerals",
+     "u": "https://finance.yahoo.com/energy/articles/congos-cobalt-ban-leads-africas-145121828.html",
+     "d": "2026-11-26"
+    }
+   ],
+   "diff": "Benchmark reports a four-month ban. Investing News says until further notice. bne IntelliNews squares the two: a review comes after four months, but it will not reopen exports by itself. ORF, an Indian think tank, stresses the limits of export leverage."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Japan backs $2.3 billion of deep-sea rare earth mining",
+   "m": [
+    "dy",
+    "tb",
+    "nd"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
+     "d": "2026-12-25"
+    },
+    {
+     "n": "Mining Technology",
+     "type": "specialist",
+     "t": "Japan to invest $2.3bn in rare earth extraction off Minamitori Island",
+     "u": "https://www.mining-technology.com/news/japan-invest-2-3bn-rare-earth-extraction/",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "Japan approves $2.3 billion seabed rare earths plan, targeting production in fiscal 2031",
+     "u": "https://theoregongroup.com/latest-news/japan-approves-2-3-billion-seabed-rare-earths-plan-minamitorishima-2031/",
+     "d": "2026-12-28"
+    }
+   ],
+   "diff": "No real conflict. Production is targeted for fiscal 2031, so it does nothing for the 2027 deadlines."
+  },
+  {
+   "date": "2026-12-24",
+   "title": "US and China extend the trade truce to July 10, 2027",
+   "m": [
+    "nd",
+    "dy",
+    "tb"
+   ],
+   "outlets": [
+    {
+     "n": "Reuters",
+     "type": "major",
+     "t": "US, China agree to extend trade truce for six months despite chip tensions",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Asia Times",
+     "type": "independent",
+     "t": "US-China trade truce extension dispels fears of rare earth ban",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWlkQzNZMGRVOURaVHlmbGhOYkVPd0xBcjZpV1hpQmdYZW82dWFjMVZqTGVMbGZPdEN2QnZDVmR2TklpZDNzc01EcF9XeTVKd3V6cWg1ZVFkRE1sa1hVQXBBLXRydWxLcF8zNk5MM0RONFBsVF9yQWNscUMtSUV6U1k1LW96Si1VUjZzbzBnbmZyV0lsa2JzdA?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "The Oregon Group",
+     "type": "independent",
+     "t": "US and China extend trade truce to July 10, 2027, keeping toughest rare earth curbs paused",
+     "u": "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "investingLive",
+     "type": "independent",
+     "t": "China vows chip-law retaliation, but January 10 is the first real rare earth test",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmVBMktsd1JTV2VUcW1CR3FncXpUeVczTUQtd2hya2VYTUVsMlp2QnFMMzM3cU4xSjJpWUdUN2FJbE11YkpRWlEzMTk5WmVHak5vYlZqWGlueS1ZOEd3c09nSERPb2lTQU03R2JMUVgxX0d5bHlGNXRlRUNhMnN0S2V2V1RwSGFITEU5ZnJ5blpUQWhvZkx3Z2N4cDV0WXJwTkItQVZuRTVzeTB5Z2RJRTVhTW8?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "n": "Crux Investor",
+     "type": "independent",
+     "t": "US-China Truce Extension Leaves Rare Earth Supply Tied to Chinese Licenses",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHJNQlRfc1BVM0tTQjZDcm15NEZhRTIySEhHd1lzb3lfZ1ZNOVpHbnNDdzhuV212bnVNYU5UX2ZBWGF4VFJYQlFKSWdoRk1zLVhtaXFRUFR4Zm95ZmhFZW40dk1SU1RUNmxUcUtiN3hBOTdiclIxeEV5aUEtYUtQV2hTRm5ZUmFTdEs5Y2l2Ry1ONUZuVlY4d0NuQ3ZTSXlmdU00QjRIWFlzLWVXUnc?oc=5",
+     "d": "2026-12-26"
+    }
+   ],
+   "diff": "Asia Times says the deal dispels fears of a rare earth ban. investingLive says the published pause still ends Jan 10, so the test is ahead. Crux points out that supply still hangs on Chinese licenses either way."
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Zimbabwe may delay its lithium export ban",
+   "m": [
+    "li"
+   ],
+   "outlets": [
+    {
+     "n": "Mining.com",
+     "type": "specialist",
+     "t": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUxIQlFKQXM3SEFqZGp5cTdiTmdIYWlpdUxqQlhsSjh0a1RLTWs1ZGs1TjVlRE5ZTnNYeUl2YzdYSTRQX0kxQTcyY0ItWTZKMDZVSVBXdnBVRzJCc1NRTjI0d3J0V0l1MWs4bnZSbGNkOWhQRGlSM043TS04cUNnVE80cm1sa2FzRXRXZ01MSXVzMmdx?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "Benchmark",
+     "type": "specialist",
+     "t": "Zimbabwe to assess lithium mines’ processing plant progress ahead of concentrate export ban",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOczN4a2w5Yngxcjd2U2VxMXFPZEtuZmpzN2VrbE84QmtyUXdTbDJPRmRZeHdyS3NJaEVBa2xMNFhKQjRQLWJ4Z3hZdWpaRFpHcXdBN2xEaVFhRnU0cklSREJscHFTTVVESHVXLUJwT19lS0tCMjZ0aUY0MnAtdElwOENudGlxTXktUjhLNWxxNURITzVWdENEX1BEbE9HbjhLM1Q5c1Q4VExiSjVWZzFQVm42dFk2aXBPNGVuX28tWlpIdVZ3YTU5ZjYwZTdNTF9W?oc=5",
+     "d": "2026-12-21"
+    },
+    {
+     "n": "Bloomberg",
+     "type": "major",
+     "t": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDZ5Q1ZsVGJqSE03bnJScGVDUGg0TjQxQm1hSXNjVmt3d0tWVXkwSVZ3ckJSNHUtQ2xhdG9Md3dfUlZsOFFXMXZsT2NpMHE5endyUlVPVVZDY2RTRmhRTFdXbFZiNkVWdm9TOFFTNFBsTF8xV09laWtwYkFYbURQM01NeFRpSkNNRzgxOGFvczgtYVcyWkdPTV9pV25MalFvbnBDSW5pUmhGZUpXLUgxXw?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "n": "NewsGhana",
+     "type": "independent",
+     "t": "Zimbabwe keeps 1 January lithium concentrate export ban",
+     "u": "https://newsghana.com.gh/zimbabwe-lithium-concentrate-export-ban-january/",
+     "d": "2026-12-17"
+    }
+   ],
+   "diff": "NewsGhana quotes the government on Dec 16 saying the ban starts as scheduled. By Dec 24, Mining.com and Bloomberg reported that some miners may still get export quotas. No final decision found."
+  }
+ ]
+}

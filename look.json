@@ -1,0 +1,486 @@
+{
+ "note": "Looks, labels and facts only. Prices, shares, dates and sources stay in data/.",
+ "minerals": {
+  "ga": {
+   "name": "Gallium",
+   "dark": "#c4d6ee",
+   "light": "#33485f",
+   "shown": "Liquid metal, mid-melt",
+   "maker": "Refiners",
+   "buyer": "Chipmakers",
+   "steps": [
+    "Gallium",
+    "Refined",
+    "Power chip",
+    "Nvidia"
+   ],
+   "icon": "chip",
+   "mined": "Bauxite mined",
+   "fact": {
+    "big": "It melts in your hand.",
+    "text": "Gallium turns liquid at 29.8°C, or 85.6°F. Your palm is warmer than that.",
+    "src": {
+     "n": "USGS Professional Paper 1802-H",
+     "u": "https://pubs.usgs.gov/publication/pp1802H",
+     "d": "2017"
+    }
+   }
+  },
+  "ge": {
+   "name": "Germanium",
+   "dark": "#9fb8d6",
+   "light": "#2c4560",
+   "shown": "Glassy metal shard",
+   "maker": "Refiners",
+   "buyer": "Fiber makers",
+   "steps": [
+    "Germanium",
+    "Refined",
+    "Fiber core",
+    "Corning"
+   ],
+   "icon": "fiber",
+   "fact": {
+    "big": "It looks like metal, but heat passes through.",
+    "text": "Infrared light goes straight through germanium. That is why night vision lenses use it.",
+    "src": {
+     "n": "USGS Professional Paper 1802-I",
+     "u": "https://pubs.usgs.gov/publication/pp1802I",
+     "d": "2017"
+    }
+   }
+  },
+  "nd": {
+   "name": "Neodymium",
+   "dark": "#bfa3ff",
+   "light": "#5a2fb0",
+   "shown": "Lilac, like its glass and salts",
+   "maker": "Miners",
+   "buyer": "Magnet makers",
+   "steps": [
+    "Neodymium",
+    "Refined",
+    "Magnet",
+    "Tesla"
+   ],
+   "icon": "magnet",
+   "fact": {
+    "big": "The strongest magnets known.",
+    "text": "Neodymium, iron and boron make the strongest permanent magnets known. They go where space and weight are tight.",
+    "src": {
+     "n": "USGS Professional Paper 1802-O",
+     "u": "https://pubs.usgs.gov/publication/pp1802O",
+     "d": "2017"
+    }
+   },
+   "mined": "Magnet rare earths mined"
+  },
+  "dy": {
+   "name": "Dysprosium",
+   "dark": "#f3e58a",
+   "light": "#665200",
+   "shown": "Pale yellow, like its salts",
+   "maker": "Miners",
+   "buyer": "Magnet makers",
+   "steps": [
+    "Dysprosium",
+    "Refined",
+    "Hot magnet",
+    "Ford"
+   ],
+   "icon": "magnet",
+   "fact": {
+    "big": "Its name means hard to get.",
+    "text": "The Greek root is dysprositos. Chemists found it very hard to separate from its ore.",
+    "src": {
+     "n": "IEEE Technology Navigator",
+     "u": "https://technav.ieee.org/topic/dysprosium/",
+     "d": "2026-12-29",
+     "read": 1
+    }
+   },
+   "mined": "Heavy rare earths mined",
+   "yr": "Refining share is from 2024"
+  },
+  "tb": {
+   "name": "Terbium",
+   "dark": "#3dff8b",
+   "light": "#006b2c",
+   "shown": "Green phosphor glow",
+   "maker": "Miners",
+   "buyer": "Magnet makers",
+   "steps": [
+    "Terbium",
+    "Refined",
+    "Hot magnet",
+    "General Motors"
+   ],
+   "icon": "magnet",
+   "fact": {
+    "big": "It can make metal stretch.",
+    "text": "An alloy of terbium, iron and dysprosium changes length in a magnetic field. The US Navy lab that made it wanted it for sonar.",
+    "src": {
+     "n": "US Department of Energy, OSTI",
+     "u": "https://www.osti.gov/biblio/367902",
+     "d": "2026-12-29",
+     "read": 1
+    }
+   },
+   "mined": "Heavy rare earths mined",
+   "yr": "Refining share is from 2024"
+  },
+  "li": {
+   "name": "Lithium",
+   "dark": "#ff9fe6",
+   "light": "#97267f",
+   "shown": "Kunzite, a spodumene gem",
+   "maker": "Miners",
+   "buyer": "Battery makers",
+   "steps": [
+    "Lithium",
+    "Refined",
+    "Battery",
+    "Tesla"
+   ],
+   "icon": "battery",
+   "fact": {
+    "big": "It is a metal that floats on oil.",
+    "text": "Lithium is the lightest metal of all. It also reacts with air and water, so it cannot be stored in either.",
+    "src": {
+     "n": "USGS Professional Paper 1802-K",
+     "u": "https://pubs.usgs.gov/publication/pp1802K",
+     "d": "2017"
+    }
+   }
+  },
+  "co": {
+   "name": "Cobalt",
+   "dark": "#6f93ff",
+   "light": "#0a2fc4",
+   "shown": "Cobalt blue pigment",
+   "maker": "Miners",
+   "buyer": "Battery makers",
+   "steps": [
+    "Cobalt",
+    "Refined",
+    "Battery",
+    "EV makers"
+   ],
+   "icon": "battery",
+   "fact": {
+    "big": "It is named after a goblin.",
+    "text": "German miners blamed a kobold, a mischievous mountain spirit, for ore that spoiled their silver.",
+    "src": {
+     "n": "Science Friday",
+     "u": "https://www.sciencefriday.com/articles/the-origin-of-the-word-cobalt/",
+     "d": "2026-12-29",
+     "read": 1
+    }
+   },
+   "end": "car"
+  },
+  "c": {
+   "name": "Graphite",
+   "dark": "#aab2c0",
+   "light": "#3a3f49",
+   "shown": "Layered flakes",
+   "maker": "Makers",
+   "buyer": "Battery makers",
+   "steps": [
+    "Graphite",
+    "Refined",
+    "Battery anode",
+    "Panasonic"
+   ],
+   "icon": "battery",
+   "fact": {
+    "big": "Pencil lead is not lead.",
+    "text": "It is graphite mixed with clay. Graphite also stores the charge in lithium batteries.",
+    "src": {
+     "n": "USGS Professional Paper 1802-J",
+     "u": "https://pubs.usgs.gov/publication/pp1802J",
+     "d": "2017"
+    }
+   },
+   "mined": "Natural graphite mined"
+  },
+  "cu": {
+   "name": "Copper",
+   "dark": "#ff9a5c",
+   "light": "#9a3c08",
+   "shown": "Native copper with malachite",
+   "maker": "Miners",
+   "buyer": "Data centers",
+   "steps": [
+    "Copper",
+    "Refined",
+    "Power cable",
+    "Microsoft"
+   ],
+   "icon": "cable",
+   "fact": {
+    "big": "One data center: 2,177 tons.",
+    "text": "That is the copper in an older Microsoft site in Chicago, by an industry estimate from 2009.",
+    "src": "ms-cu"
+   }
+  },
+  "ni": {
+   "name": "Nickel",
+   "dark": "#a5e85a",
+   "light": "#386d00",
+   "shown": "Garnierite ore",
+   "maker": "Miners",
+   "buyer": "Battery makers",
+   "steps": [
+    "Nickel",
+    "Refined",
+    "Battery",
+    "Tesla"
+   ],
+   "icon": "battery",
+   "fact": {
+    "big": "It is named after a demon.",
+    "text": "Miners called the ore Kupfernickel. It looked like copper but made them ill, because it held arsenic.",
+    "src": {
+     "n": "Wordorigins.org",
+     "u": "https://wordorigins.org/big-list-entries/nickel",
+     "d": "2026-12-29",
+     "read": 1
+    }
+   }
+  },
+  "sb": {
+   "name": "Antimony",
+   "dark": "#9cc8ee",
+   "light": "#1f5078",
+   "shown": "Stibnite needles",
+   "maker": "Miners",
+   "buyer": "Board makers",
+   "steps": [
+    "Antimony",
+    "Refined",
+    "Backup battery",
+    "Data centers"
+   ],
+   "icon": "battery",
+   "fact": {
+    "big": "Ancient Egyptians wore it.",
+    "text": "They made black eye makeup from its ore as early as about 3100 B.C.",
+    "src": {
+     "n": "USGS Professional Paper 1802-C",
+     "u": "https://pubs.usgs.gov/publication/pp1802C",
+     "d": "2017"
+    }
+   },
+   "end": "server"
+  },
+  "w": {
+   "name": "Tungsten",
+   "dark": "#43b4ff",
+   "light": "#0057a8",
+   "shown": "Scheelite under UV light",
+   "maker": "Miners",
+   "buyer": "Chipmakers",
+   "steps": [
+    "Tungsten",
+    "Refined",
+    "Chip contacts",
+    "TSMC"
+   ],
+   "icon": "wafer",
+   "fact": {
+    "big": "The US has mined none since 2015.",
+    "text": "No American mine has sold tungsten in over a decade. About 60% of what the country uses goes into cutting tools and hard-wearing parts, by USGS estimate.",
+    "src": "usgs"
+   }
+  }
+ },
+ "flags": {
+  "China": {
+   "f": "cn",
+   "fill": "#ee1c25"
+  },
+  "Indonesia": {
+   "f": "id",
+   "fill": "linear-gradient(#e70011 0% 50%,#fff 50% 100%)",
+   "plain": 1
+  },
+  "Guinea": {
+   "f": "gn",
+   "fill": "#009460"
+  },
+  "Myanmar": {
+   "f": "mm",
+   "fill": "linear-gradient(#fecb00 0% 33%,#34b233 33% 67%,#ea2839 67% 100%)"
+  },
+  "Australia": {
+   "f": "au",
+   "fill": "#012169"
+  },
+  "Chile": {
+   "f": "cl",
+   "fill": "linear-gradient(#fff 0% 50%,#d52b1e 50% 100%)"
+  },
+  "DR Congo": {
+   "f": "cd",
+   "fill": "stretch"
+  },
+  "Argentina": {
+   "f": "ar",
+   "fill": "stretch"
+  },
+  "Canada": {
+   "f": "ca",
+   "fill": "stretch"
+  },
+  "Finland": {
+   "f": "fi",
+   "fill": "stretch"
+  },
+  "Japan": {
+   "f": "jp",
+   "fill": "stretch"
+  },
+  "Kazakhstan": {
+   "f": "kz",
+   "fill": "stretch"
+  },
+  "Madagascar": {
+   "f": "mg",
+   "fill": "stretch"
+  },
+  "Malaysia": {
+   "f": "my",
+   "fill": "stretch"
+  },
+  "Mozambique": {
+   "f": "mz",
+   "fill": "stretch"
+  },
+  "Peru": {
+   "f": "pe",
+   "fill": "stretch"
+  },
+  "Philippines": {
+   "f": "ph",
+   "fill": "stretch"
+  },
+  "Russia": {
+   "f": "ru",
+   "fill": "stretch"
+  },
+  "Thailand": {
+   "f": "th",
+   "fill": "stretch"
+  },
+  "Tajikistan": {
+   "f": "tj",
+   "fill": "stretch"
+  },
+  "Vietnam": {
+   "f": "vn",
+   "fill": "stretch"
+  },
+  "Zimbabwe": {
+   "f": "zw",
+   "fill": "stretch"
+  },
+  "United States": {
+   "f": "us",
+   "fill": "stretch"
+  }
+ },
+ "logos": {
+  "Nvidia": "nvidia",
+  "Tesla": "tesla",
+  "Ford": "ford",
+  "General Motors": "generalmotors",
+  "Samsung": "samsung",
+  "Meta": "meta",
+  "Panasonic": "panasonic",
+  "Microsoft": "microsoft",
+  "Amazon": "amazon"
+ },
+ "chips": {
+  "2027-01-10": "rare earth pause ends on paper",
+  "2027-01-27": "gallium ban pause ends"
+ },
+ "places": [
+  [
+   "China|Chinese|Beijing",
+   "China"
+  ],
+  [
+   "US|American|Trump|Pentagon|Washington",
+   "United States"
+  ],
+  [
+   "Congo|DRC",
+   "DR Congo"
+  ],
+  [
+   "Chile|Chilean",
+   "Chile"
+  ],
+  [
+   "Zimbabwe",
+   "Zimbabwe"
+  ],
+  [
+   "Japan|Japanese",
+   "Japan"
+  ],
+  [
+   "Thai|Thailand",
+   "Thailand"
+  ],
+  [
+   "Myanmar",
+   "Myanmar"
+  ],
+  [
+   "Indonesia|Indonesian",
+   "Indonesia"
+  ],
+  [
+   "Australia|Australian",
+   "Australia"
+  ],
+  [
+   "Russia|Russian",
+   "Russia"
+  ],
+  [
+   "Philippines",
+   "Philippines"
+  ],
+  [
+   "Vietnam",
+   "Vietnam"
+  ],
+  [
+   "Kazakhstan",
+   "Kazakhstan"
+  ],
+  [
+   "Canada|Canadian",
+   "Canada"
+  ],
+  [
+   "Peru",
+   "Peru"
+  ],
+  [
+   "Argentina",
+   "Argentina"
+  ],
+  [
+   "Malaysia",
+   "Malaysia"
+  ],
+  [
+   "Guinea",
+   "Guinea"
+  ]
+ ]
+}

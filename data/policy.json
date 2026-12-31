@@ -1,0 +1,115 @@
+{
+ "title": "January 27 is the date the truce does not cover",
+ "lede": "The US-China truce now runs to July 10. Gallium, germanium and antimony sit on a separate clock.",
+ "items": [
+  {
+   "date": "2027-01-01",
+   "title": "US chip export law takes effect",
+   "min": "AI chips",
+   "status": "Becoming law unsigned. CBS says Jan 1, Bloomberg says Jan 2. Some parts take months to start.",
+   "lapse": "This one starts rather than lapses. It tightens licenses on advanced AI chips to China. Beijing has promised countermeasures but named none. Chinese advisers told Bloomberg to expect small steps first, with bigger ones held back.",
+   "src": [
+    "cnbc-bill",
+    "cmr-bill",
+    "cbs-bill",
+    "bbg-retal"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pentagon stops buying Chinese magnets and tungsten",
+   "min": "Nd, Dy, Tb, W",
+   "status": "In force on this date. The Pentagon has reportedly told contractors it will grant waivers in urgent cases.",
+   "lapse": "Defense suppliers must trace metal back to the mine. A waiver needs a dated plan to remove the Chinese material. Non-Chinese material gets scarcer for everyone else, including chip-tool makers.",
+   "src": [
+    "oregon-dod",
+    "matdis",
+    "oregon-waiver"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Zimbabwe bans lithium concentrate exports",
+   "min": "Li",
+   "status": "Unclear. The government said on Dec 16 it starts as scheduled. By Dec 24 officials were weighing quotas for some miners. We found no final decision on Dec 30.",
+   "lapse": "If it proceeds, Chinese refiners lose a source that mined about 9% of world lithium in 2025. If delayed, producers keep quotas.",
+   "src": [
+    "smm-zim",
+    "ng-zim",
+    "iea"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Indonesia starts its commodity export platform",
+   "min": "Ni",
+   "status": "Set for this date. A separate 60% state-take rule for some mines took effect in late December.",
+   "lapse": "This one starts rather than lapses. Nickel miners face extra fees. Indonesia mines about 63% of world nickel, but the market is in surplus, so costs should show up before shortages do.",
+   "src": [
+    "reu-indo",
+    "iea",
+    "te-ni"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "title": "China's October 2025 rare earth rules: pause ends on paper",
+   "min": "Rare earths, graphite, batteries",
+   "status": "On Dec 23 both sides extended the truce to July 10. China confirmed it, but the formal notice moving this date was still pending on Dec 28. We found none on Dec 30.",
+   "lapse": "Without the notice, licenses return for five more rare earths, plus battery and graphite items. Goods made anywhere with 0.1% Chinese rare earth content would need Beijing's approval. The matching US pause on its 50% ownership rule is tied to the same truce.",
+   "src": [
+    "invlive",
+    "asiatimes",
+    "matdis"
+   ],
+   "flag": true
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Court shutdown of Los Bronces copper mine ends",
+   "min": "Cu",
+   "status": "Chile's court order runs to this date. Anglo says it stays shut until repairs satisfy the authorities. On Dec 28 the regulator also ordered it to clear leftover contaminated liquid.",
+   "lapse": "A restart eases concentrate supply. Another extension supports copper.",
+   "src": [
+    "te-cu",
+    "nm-cu"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "title": "China's US ban on gallium, germanium and antimony: pause ends",
+   "min": "Ga, Ge, Sb",
+   "status": "Not covered by the July truce date. Neither side has said it moves.",
+   "lapse": "China would again refuse most sales to the US and check graphite buyers harder. Licenses already apply to every shipment, and US military users are already banned.",
+   "src": [
+    "alloy",
+    "oregon-truce"
+   ],
+   "flag": true
+  },
+  {
+   "date": "2027-03-30",
+   "title": "DR Congo reviews its cobalt export ban",
+   "min": "Co",
+   "est": true,
+   "status": "Estimate: four months from Nov 30. The review does not reopen exports by itself. The ban runs until further notice.",
+   "lapse": "Benchmark expects a return to quotas, with 2027 exports capped at 65,250 tonnes. If it runs longer, refiners in China draw down stock.",
+   "src": [
+    "bench-co",
+    "inn-co",
+    "bne-co"
+   ]
+  },
+  {
+   "date": "2027-07-10",
+   "title": "US-China trade truce expires",
+   "min": "All",
+   "status": "Extended on Dec 23, 2026.",
+   "lapse": "Tariffs, port fees and the paused export rules could all return together.",
+   "src": [
+    "oregon-truce",
+    "asiatimes"
+   ]
+  }
+ ]
+}

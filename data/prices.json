@@ -1,0 +1,291 @@
+{
+ "asOf": "2026-12-30",
+ "usdcny": 6.66,
+ "note": "Yuan prices are converted straight at 6.66 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
+ "items": {
+  "ga": {
+   "main": {
+    "v": 1650.0,
+    "unit": "CNY/kg",
+    "label": "Gallium, China",
+    "date": "2026-12-30",
+    "src": "te-ga"
+   },
+   "d30": {
+    "p": -6.25,
+    "src": "te-ga"
+   },
+   "y1": {
+    "p": 0.0,
+    "src": "te-ga"
+   },
+   "ex": {
+    "v": 3150,
+    "unit": "USD/kg",
+    "label": "Europe, 99.99%",
+    "date": "2026-11-26",
+    "src": "oregon-ga"
+   },
+   "premium": true
+  },
+  "ge": {
+   "main": {
+    "v": 32000.0,
+    "unit": "CNY/kg",
+    "label": "Germanium, China",
+    "date": "2026-12-30",
+    "src": "te-ge"
+   },
+   "d30": {
+    "p": 1.59,
+    "src": "te-ge"
+   },
+   "y1": {
+    "p": 137.04,
+    "src": "te-ge"
+   },
+   "ex": {
+    "v": 11453.0,
+    "unit": "USD/kg",
+    "label": "Western dealer price, small lots",
+    "date": "2026-12-30",
+    "src": "smi"
+   },
+   "premium": true,
+   "premiumNote": "dealer price, so the gap is overstated"
+  },
+  "nd": {
+   "main": {
+    "v": 907500.0,
+    "unit": "CNY/t",
+    "label": "Neodymium, China",
+    "date": "2026-12-30",
+    "src": "te-nd"
+   },
+   "d30": {
+    "p": -1.63,
+    "src": "te-nd"
+   },
+   "y1": {
+    "p": 20.6,
+    "src": "te-nd"
+   },
+   "ex": {
+    "v": 167,
+    "unit": "USD/kg",
+    "label": "Oxide, Rotterdam (midpoint of $162-172)",
+    "date": "2026-12-24",
+    "src": "smm-rex"
+   }
+  },
+  "dy": {
+   "main": {
+    "v": 1405000,
+    "unit": "CNY/t",
+    "label": "Dysprosium oxide, China (midpoint of 1.39-1.42m)",
+    "date": "2026-12-24",
+    "src": "smm-re"
+   },
+   "d30": {
+    "p": -12.7,
+    "calc": "vs midpoint of 1.60-1.62m on Nov 26",
+    "src": "ref-rd"
+   },
+   "y1": null,
+   "y1note": "No like-for-like year-earlier price found. A Western dealer price is up 377% year to date.",
+   "y1src": "smi",
+   "ex": {
+    "v": 3860,
+    "unit": "USD/kg",
+    "label": "Oxide, Rotterdam warehouse average",
+    "date": "2026-12-23",
+    "src": "ref-rd"
+   },
+   "premium": true,
+   "fob": {
+    "v": 302,
+    "unit": "USD/kg",
+    "label": "Oxide, shipped from China with a license (midpoint of $276-328)",
+    "date": "2026-12-24",
+    "src": "smm-rex"
+   },
+   "premiumNote": "metal already in Rotterdam"
+  },
+  "tb": {
+   "main": {
+    "v": 6515000,
+    "unit": "CNY/t",
+    "label": "Terbium oxide, China (midpoint of 6.50-6.53m)",
+    "date": "2026-12-24",
+    "src": "smm-re"
+   },
+   "d30": {
+    "p": -3.8,
+    "calc": "vs midpoint of 6.75-6.80m on Nov 26",
+    "src": "ref-rd"
+   },
+   "y1": null,
+   "y1note": "No like-for-like year-earlier price found. A Western dealer price is up 132% year to date.",
+   "y1src": "smi",
+   "ex": {
+    "v": 7995,
+    "unit": "USD/kg",
+    "label": "Oxide, Rotterdam warehouse average",
+    "date": "2026-12-23",
+    "src": "ref-rd"
+   },
+   "premium": true,
+   "fob": {
+    "v": 1207,
+    "unit": "USD/kg",
+    "label": "Oxide, shipped from China with a license (midpoint of $1,169-1,245)",
+    "date": "2026-12-24",
+    "src": "smm-rex"
+   },
+   "premiumNote": "metal already in Rotterdam"
+  },
+  "li": {
+   "main": {
+    "v": 87450.0,
+    "unit": "CNY/t",
+    "label": "Lithium carbonate 99.5%, China",
+    "date": "2026-12-30",
+    "src": "te-li"
+   },
+   "d30": {
+    "p": 2.52,
+    "src": "te-li"
+   },
+   "y1": {
+    "p": -26.2,
+    "src": "te-li"
+   }
+  },
+  "co": {
+   "main": {
+    "v": 49585.0,
+    "unit": "USD/t",
+    "label": "Cobalt benchmark",
+    "date": "2026-12-29",
+    "src": "te-co"
+   },
+   "d30": {
+    "p": 6.46,
+    "src": "te-co"
+   },
+   "y1": {
+    "p": -6.07,
+    "src": "te-co"
+   }
+  },
+  "c": {
+   "main": {
+    "v": 4564.3,
+    "unit": "USD/t",
+    "label": "Artificial graphite anode, high-end EV grade, China",
+    "date": "2026-12-30",
+    "src": "smm-c"
+   },
+   "d30": null,
+   "d30note": "SMM history needs a login.",
+   "y1": null,
+   "y1note": "SMM history needs a login.",
+   "y1src": "smm-c",
+   "alt": {
+    "v": 357.68,
+    "unit": "USD/t",
+    "label": "Natural flake -195, China, ex VAT. Oldest price on this board",
+    "date": "2026-10-08",
+    "src": "smm-flake"
+   }
+  },
+  "cu": {
+   "main": {
+    "v": 5.46,
+    "unit": "USD/lb",
+    "label": "Copper benchmark",
+    "date": "2026-12-30",
+    "src": "te-cu"
+   },
+   "d30": {
+    "p": -0.82,
+    "src": "te-cu"
+   },
+   "y1": {
+    "p": -4.09,
+    "src": "te-cu"
+   }
+  },
+  "ni": {
+   "main": {
+    "v": 14550.0,
+    "unit": "USD/t",
+    "label": "Nickel benchmark",
+    "date": "2026-12-30",
+    "src": "te-ni"
+   },
+   "d30": {
+    "p": -9.2,
+    "src": "te-ni"
+   },
+   "y1": {
+    "p": -13.13,
+    "src": "te-ni"
+   }
+  },
+  "sb": {
+   "main": {
+    "v": 91500,
+    "unit": "CNY/t",
+    "label": "Antimony ingot 1#, China",
+    "date": "2026-12-28",
+    "src": "smm-sb"
+   },
+   "d30": {
+    "p": 2.8,
+    "calc": "vs 89,000 yuan on Nov 30",
+    "src": "smm-sb1"
+   },
+   "y1": {
+    "p": -41.5,
+    "calc": "from a second tracker of the Chinese ingot price",
+    "src": "melt"
+   },
+   "ex": {
+    "v": 15250,
+    "unit": "USD/t",
+    "label": "Ingot 99.65%, delivered Europe",
+    "date": "2026-12-28",
+    "src": "smm-sb"
+   },
+   "premium": true
+  },
+  "w": {
+   "main": {
+    "v": 2765,
+    "unit": "USD/mtu",
+    "label": "Tungsten APT, Rotterdam (midpoint of 2,600-2,930)",
+    "date": "2026-12-25",
+    "src": "yatech"
+   },
+   "d30": {
+    "p": 0.5,
+    "calc": "vs midpoint of 2,600-2,900 on Nov 20",
+    "src": "cmr-w"
+   },
+   "y1": {
+    "p": 259,
+    "calc": "vs midpoint of 740-800 on Dec 5, 2025",
+    "src": "crux-w"
+   },
+   "cn": {
+    "v": 886.0,
+    "unit": "USD/mtu",
+    "label": "APT, China domestic",
+    "date": "2026-12-30",
+    "src": "yatech"
+   },
+   "premium": true
+  }
+ }
+}

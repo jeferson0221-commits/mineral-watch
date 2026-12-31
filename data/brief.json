@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-30",
+ "title": "Quiet prices, and slow progress outside China",
+ "moved": [
+  [
+   "Cobalt",
+   "+6.5%",
+   "month",
+   "co"
+  ],
+  [
+   "Dysprosium, China",
+   "-12.7%",
+   "month",
+   "dy"
+  ],
+  [
+   "Nickel",
+   "-9.2%",
+   "month",
+   "ni"
+  ],
+  [
+   "Germanium, China",
+   "+137%",
+   "year",
+   "ge"
+  ]
+ ],
+ "points": [
+  [
+   "Why",
+   "Little moved today. Nickel slipped again on a surplus. Cobalt did not move: its monthly gain shrank only because the early jump dropped out of the 30-day window."
+  ],
+  [
+   "Who benefits",
+   "Magnet and chip-material makers inside China. Recyclers and miners outside it, such as Umicore and Almonty."
+  ],
+  [
+   "Who gets squeezed",
+   "Foreign buyers without licenses: dysprosium in Rotterdam costs 18 times the Chinese price. Nickel miners."
+  ],
+  [
+   "So what for AI hardware costs",
+   "Expect delays before price rises. A missing license can hold up fiber, power chips or fab tools. A 10% copper move costs a 100-megawatt site about $2 to $5 million."
+  ],
+  [
+   "What to watch",
+   "Jan 1-2: the US chip law starts. Jan 10: does China extend its rare earth pause in writing? Jan 27: the gallium and germanium pause ends."
+  ]
+ ],
+ "behind": [
+  "Cobalt was quoted at $49,585 on both Dec 24 and Dec 29. Its 30-day gain still fell from 28.7% to 6.5%. That is our calculation from the two readings: the starting point a month ago rose from about $38,500 to $46,600.",
+  "We held back one gallium reading. Our tracker showed 1,650 yuan early on Dec 31, down 6%. On the same page indium fell 37%, and both showed exactly 0% change on the year, which looks like a data error. SMM had gallium slightly up on Dec 30. The board keeps 1,760 yuan.",
+  "Chinese advisers told Bloomberg that Beijing will likely answer the chip law with small steps and hold bigger ones back. Our reading is that slower licenses would fit that better than an outright ban. That is a judgment, not a report.",
+  "New supply outside China is slow. Aclara moved its US and Chile rare earth start-up from late 2028 to 2029 because it still needs financing.",
+  "The license is worth more than the metal. China sells licensed dysprosium oxide abroad at about 1.4 times its home price. The same oxide already in Rotterdam trades at 18 times. These prices date from Dec 23 and 24.",
+  "The copper figure is an estimate: 20 to 40 tonnes per megawatt (SMM) at $5.46 a pound comes to $24 to $48 million for a 100-megawatt site."
+ ],
+ "src": [
+  "te-co",
+  "te-ni",
+  "te-ge",
+  "smm-re",
+  "smm-rex",
+  "ref-rd",
+  "bench-co",
+  "bne-co",
+  "oregon-truce",
+  "invlive",
+  "alloy",
+  "cnbc-bill",
+  "cbs-bill",
+  "bbg-retal",
+  "te-cu",
+  "smm-cu",
+  "te-ga",
+  "smm-ga",
+  "aclara"
+ ]
+}
