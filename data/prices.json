@@ -1,7 +1,7 @@
 {
  "asOf": "2026-12-31",
- "usdcny": 6.668,
- "note": "Yuan prices are converted straight at 6.668 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
+ "usdcny": 6.669,
+ "note": "Yuan prices are converted straight at 6.669 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
  "items": {
   "ga": {
    "main": {
@@ -45,10 +45,10 @@
     "src": "te-ge"
    },
    "ex": {
-    "v": 11453.0,
+    "v": 11383.0,
     "unit": "USD/kg",
     "label": "Western dealer price, small lots",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "src": "smi"
    },
    "premium": true,
@@ -201,35 +201,35 @@
   },
   "cu": {
    "main": {
-    "v": 6.07,
+    "v": 6.03,
     "unit": "USD/lb",
     "label": "Copper benchmark",
     "date": "2026-12-31",
     "src": "te-cu"
    },
    "d30": {
-    "p": 10.27,
+    "p": 9.48,
     "src": "te-cu"
    },
    "y1": {
-    "p": 6.64,
+    "p": 5.88,
     "src": "te-cu"
    }
   },
   "ni": {
    "main": {
-    "v": 14682.25,
+    "v": 14675.0,
     "unit": "USD/t",
     "label": "Nickel benchmark",
     "date": "2026-12-31",
     "src": "te-ni"
    },
    "d30": {
-    "p": -8.38,
+    "p": -8.42,
     "src": "te-ni"
    },
    "y1": {
-    "p": -12.81,
+    "p": -12.86,
     "src": "te-ni"
    }
   },

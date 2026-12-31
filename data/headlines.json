@@ -1,6 +1,140 @@
 {
  "items": [
   {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+   "d": "2026-12-31T21:31+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "WSJ",
+   "type": "major",
+   "t": "Copper Jumps After U.S. Imposes New Tariff",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+   "d": "2026-12-31T20:02+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "CNBC",
+   "type": "major",
+   "t": "Copper surges as White House imposes 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGxBTUgtTjdNWG0zblNhTWVCTXFFNEVLTFdfNXFUVGc2ZFppT2p3MkFoejE3blcxa29VVXNYYUlFNkNVQVF5UHFlYkxRb1hUMjNjeVotNXoyeXlOdVE1NFFwdWotVkpvVnIwMTU2b2Z4bE9ZbjVNMDFoVUxXcjZvdTFleTBKQmktN3llN1VaU2xnVHBxMG1FSC11VVNudw?oc=5",
+   "d": "2026-12-31T19:58+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Trump hits refined copper imports with 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "d": "2026-12-31T18:51+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "CNBC",
+   "type": "major",
+   "t": "Canaccord Genuity's George Gianarikas discusses the race for rare earths",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWdFWHJQZVloTU1WLVRKS3dmR2Y0eHZpUkgzWVNMQUpmRGFJaXdab0l1bnhXdGU4WE02SWY4LTBjSHNsbXVfNmN5bFRHb0JJdndQZ0podEFMNUU5ZTY2QlhrU3hFZ1JkOXZTYUkzR0JzSjVjcVM0aDZCNTQ1WDIycTUyaTdDQXhxQzFpWG8tZGRoTGd1Y3diakpNWjZwdk9vTThoZGZuRlZnekhaV0VSNDdHWk8?oc=5",
+   "d": "2026-12-31T18:30+00:00",
+   "m": [
+    "nd",
+    "dy",
+    "tb"
+   ]
+  },
+  {
+   "n": "Northern Miner",
+   "type": "specialist",
+   "t": "Copper soars in New York as Trump imposes tariff on refined metal",
+   "u": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+   "d": "2026-12-31T18:30+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "Balance of Power: Trump Sets 15% Copper Tariff",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVd2NnkyZkZHUWZ4QTh2aHpMZUZlRXgxOEdraTJfUEo2bDFBa2kyMWNVRml6RTl0eEdPNjNPYjBXc0lZbXJKYUx5Zk1jb1lLcEphNzhGdmpSb3Z5djdzVlRIQ1FoRVc1VTNZc3g0SmFqekJoM2N0UFF6SE5rdmxxRUZSdmhFYTZmMG9hZi1kQjBKNG50cTMwWnFhNC1UNW1Hbnc?oc=5",
+   "d": "2026-12-31T18:28+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "AP",
+   "type": "major",
+   "t": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
+   "d": "2026-12-31T17:51+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "d": "2026-12-31T17:38+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Northern Miner",
+   "type": "specialist",
+   "t": "Energy Fuels’ Australia rare earth project faces delay",
+   "u": "https://www.northernminer.com/news/energy-fuels-australia-rare-earth-project-faces-delay/1003903952/",
+   "d": "2026-12-31T17:31+00:00",
+   "m": [
+    "nd",
+    "dy",
+    "tb"
+   ]
+  },
+  {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "Oil Jumps on Risk of Iran Strike, Trump's Copper Tariff, More",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHA4SEpSMXFmUlV1WXY2Qjlac2ZFdjM5TUM0bHZxMWhFdWVrcFdCcEhiVTVJLWpUZ2l5OFozc1IyMGl1eEdtSlphMnVCbEFBQXpvczRqb19ZN3pEVU1NNXdIeXpvYlJITVhyMGl1QUQ1YV9PcGtCaU9ZZmktUkpQOFg1UzVSSXBHb1ZoWWU2ck1Qa3JoTEJ5UnQtamhUSF9NdXN3UlJOaWNoTDA?oc=5",
+   "d": "2026-12-31T17:21+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "Watch Trump Announces 15% Tariff on Refined Copper",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbndUMWtKSEZNNmdtc0hwaTR5NHZ6U0xWWkNCUlg1VnF5VThPcUV0UG00eVUwamZ4MnRWS0dUQnNIaGV6X3J0TW1FODYtT1dkRVptd3hOc3hCZVRVUzFWNjRpc0s1alo3WmF6dm0yRzZFeU9PUmFVeUhlWXRPbGI5YTVlNU54dHFIeW5HRGRKWWtUX21BZ1paMzZDejdJLTg?oc=5",
+   "d": "2026-12-31T16:47+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Copper miners rise as Trump announces tariffs on refined copper imports",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+   "d": "2026-12-31T15:52+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "Mining.com",
    "type": "specialist",
    "t": "Chile vows to raise concerns with US over Trump’s copper tariffs",
@@ -31,6 +165,16 @@
    ]
   },
   {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
+   "d": "2026-12-31T15:42+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "Mining.com",
    "type": "specialist",
    "t": "Copper price soars in New York as Trump imposes tariff on refined metal",
@@ -41,31 +185,11 @@
    ]
   },
   {
-   "n": "Bloomberg",
-   "type": "major",
-   "t": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-   "d": "2026-12-31T15:35+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "CNBC",
-   "type": "major",
-   "t": "NEC Director Kevin Hassett: Copper tariffs are designed to protect domestic production",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHZGa19UMHRTeW9qZU1EOTVzdVhtd0FVU1lQMU5iYnVwZHZJM1ZVLWFzbzlOOW1FMGxLRFRzanJNQnZ3WDNrQWVxbEViejM1VWtSV05oUWh1eC1UYTFZXzJLV0dmWGdJY0l3YlFFRGd6dVBoZlhOM29NUzNJaXVXXzFJSWg2bHZrakMzRkc2MnBZM1Znb3dURUtJLVZaZkxMQk1RWkQ0NTMyblpjZ0gwQ21saXJ4OVJ5bmlBeHpQQi1MUDRPQXBqY01mbkhHZw?oc=5",
-   "d": "2026-12-31T15:21+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
    "n": "Mining.com",
    "type": "specialist",
    "t": "US-China rare earth feud risks ‘domino effect,’ mining CEO says",
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVplbUgwQmF4NkN2eWRrMVJvN0p4bEhfY1NLNE9YZnBUOVVIQ2pzU0lfdnJPeUljelotU191SHFPMHMxOGNNOHRkcXlkUDZoQnlfWjBsZjI5b0hjc2d5QkxQT09Zbkx5aE11SlFoTW1UbWdNcTB1MmJqa3JpekMzS1NJeHpPZ0Vjck9uaEdid2Y4UQ?oc=5",
-   "d": "2026-12-31T15:05+00:00",
+   "d": "2026-12-31T15:14+00:00",
    "m": [
     "nd",
     "dy",
@@ -73,21 +197,11 @@
    ]
   },
   {
-   "n": "WSJ",
+   "n": "CNBC",
    "type": "major",
-   "t": "Trump Drives Markets With Oil and Copper Jump",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-   "d": "2026-12-31T15:01+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "d": "2026-12-31T14:15+00:00",
+   "t": "NEC Director Kevin Hassett: Copper tariffs are designed to protect domestic production",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHZGa19UMHRTeW9qZU1EOTVzdVhtd0FVU1lQMU5iYnVwZHZJM1ZVLWFzbzlOOW1FMGxLRFRzanJNQnZ3WDNrQWVxbEViejM1VWtSV05oUWh1eC1UYTFZXzJLV0dmWGdJY0l3YlFFRGd6dVBoZlhOM29NUzNJaXVXXzFJSWg2bHZrakMzRkc2MnBZM1Znb3dURUtJLVZaZkxMQk1RWkQ0NTMyblpjZ0gwQ21saXJ4OVJ5bmlBeHpQQi1MUDRPQXBqY01mbkhHZw?oc=5",
+   "d": "2026-12-31T15:12+00:00",
    "m": [
     "cu"
    ]
@@ -103,16 +217,6 @@
    ]
   },
   {
-   "n": "Bloomberg",
-   "type": "major",
-   "t": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-   "d": "2026-12-31T13:45+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
    "n": "CNBC",
    "type": "major",
    "t": "Yorkville Ives' Sam Brandeis: China's rare earth dominance is a 'big problem for the United States'",
@@ -125,29 +229,21 @@
    ]
   },
   {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-   "d": "2026-12-31T13:24+00:00",
+   "n": "Mining.com",
+   "type": "specialist",
+   "t": "Aclara delays US, Chile rare earths projects to 2029",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVk1neEhFcThYdTFCaWRSSFFQZHZWc1R3dS1iVVNzUTVrblQyeFR5Z28yLXdidWsyRUtITjBKZEUybWk3TDMtcDlCQ2kydjVialN2ejFqeXp6ZlFfWWs3UTBXbkNlTDJsZXRBZURTWDduSFU4X0xBZVd2VXBGWEIzbjBXMGx1QQ?oc=5",
+   "d": "2026-12-31T12:57+00:00",
    "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Trump hits refined copper imports with 15% tariff",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "d": "2026-12-31T12:53+00:00",
-   "m": [
-    "cu"
+    "nd",
+    "dy",
+    "tb"
    ]
   },
   {
    "n": "CNBC",
    "type": "major",
-   "t": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "t": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
    "d": "2026-12-31T12:52+00:00",
    "m": [
@@ -165,11 +261,21 @@
    ]
   },
   {
-   "n": "WSJ",
-   "type": "major",
-   "t": "Copper Jumps After U.S. Imposes New Tariff",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-   "d": "2026-12-31T11:15+00:00",
+   "n": "SMM",
+   "type": "specialist",
+   "t": "Will tariffs rewrite copper's yearly chart? COMEX, LME, and SHFE copper all surge on the last trading day.",
+   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNmtPbnJraFN3UkNYTkFtRVNLWVFZUXAySWpsRDNkcUFncy1ueDdjTXRkejJ5SUI1WG1raDllVmV5bU9CS1FTV0E5bVowMGVkaUQteEI0UFJqU1RhdG42amx4b0R2eTJaeFZfdERuc0I5OTdTTjR1Sm5Od3F3SVYxOXNaVE1zUTNzZHFRcFNtYndsZjd2dzVYUWlKMG9nX0Zfall4Y05YcWZOdVVTbm9oOWFrNWFnOFU1RlpGN09OQTF4bzg4MU5RZHVFUm9McjcxdFpDTEgzUlRYYnVUTlY5MzAtZXhVM24zS3BqX1FGT1NnWUlDNk9YN3FFTko4VWRydEt3OXgtMA?oc=5",
+   "d": "2026-12-31T12:19+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "SMM",
+   "type": "specialist",
+   "t": "PV frame rates stable, schedules flat; aluminum dips weakly, copper rebounds on tariff policy.",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWQ3eVBNQWQ0cE5RQmhtLS1FZ2ZvVkJSelp1U3hfaDRobkdqMFRNejJ1aTFDQldqZFNIUFN2UTNGSmJEUkxzV0JDMW9xRGxvQ1ZhZGJzTEhDSFY2RXV5YmY5NWxfNnFaSkplbUl0TVU4TzRHdHduckRCanhNdkFvV25EZHBLNEVNNGhrdHgyZktyeGg2LTZ1M1RISUVDczJzTjR5ZlRUaVNzLUVmN3JvUkNsY1ExS1hKWElQSzRIS2xYY1Q4R1kyN1lYN19wN3NocGU2eGJWMWt4d0JaSFUtNkRXSnVMVkZOR3Y3WUxIWDhEc3E3aWdadA?oc=5",
+   "d": "2026-12-31T11:09+00:00",
    "m": [
     "cu"
    ]
@@ -180,6 +286,26 @@
    "t": "Trump Said to Weigh Iran Strike, US Imposes Copper Tariff, More",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUYxcmU4R1JXS0o4d3N4bDRkdkUtd0ROb2phRHdlUEl2SHctQmVBR2hOTGU1cGlWWWZFLVI2eDNrek9UellCWGZENWlnNEdVbXpMTnJnbWVMaHhrM0tHa2tWT3pSd1dfcEJVVXZidFVnaU1GTnJSb3VQVG94cHZoVXM2M1JSV1JPVWtVT0dNQzg2MGlxdTRlbVhKcnlzcXIzdGxnbkZJempsT0RVOWc?oc=5",
    "d": "2026-12-31T10:38+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "SMM",
+   "type": "specialist",
+   "t": "Cobalt prices stable in final New Year holiday week; downstream awaits post-holiday restocking.",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZnJEb3UyckpmSnBQb3lkTHFDalZ3RHQ5NGs3cDZGYk14NkZkWE9PdmJHRW1kOWJ6X1dnZjFkRmJwcXFVSFg5X192SUFPYnpWQTJMWkNocnZiX1NqNXdxTUhHN3h0Tmt4UTRzMmpWdUhzT1RuaEV5TGJ4NndSQ2I4Y1dXaVJQODhfYm95cmZGYnJJQTFjSzZ3Z2FfT0V0b1Voa0JKZjFDVDFOQkh2UEM4NnJLcEpLdmlvU1pBWEllaEVkVE9Pa1ZQa1Jnel9iYmZ2cVU2ekhnTjVhNlFnQ3o1ZUNTdG5nU0JXQ01oMzlNNG5lbU9Sbl83b3RETm0?oc=5",
+   "d": "2026-12-31T10:29+00:00",
+   "m": [
+    "co"
+   ]
+  },
+  {
+   "n": "SMM",
+   "type": "specialist",
+   "t": "[SMM Analysis] Bare Bright Copper Payable Indicator Breaks Through 100%: Why Is It Hard to Pull Back in the Short Term?",
+   "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNmZQZWdnVkFEb3F1WVpWYzNKZVdVSzZxQ1lka1VrX0VFekVZaTV2UGFvY2NkY3BoX3pxajNWUmg4cWdaUWZwZG4zODZKaTlOa2VNUjNNcFczU2VxSFFxMzZsOFRhMU9tTENxOW56RWVGYktQSVRlZ0RJbXhSbUREeVluMmozZWNJbXc5Nld1VHhvd05MTXlDaTdtTTVjbFFjdTVST3JUWUxIZTd5eXdNX045SXBndEtXRTZFdkdUdUtyZlg2bWJnVWFBZWRKOVY4b2RwREVOcThtbHJ0SWtwLTlRQmxyUF9McWpTaHNEVVhMNVBFbWh6bTdPMm1xYzFRRnZfZFVDcXJ0bnJfNVJUM1JwSzFoM2xU?oc=5",
+   "d": "2026-12-31T10:24+00:00",
    "m": [
     "cu"
    ]
@@ -202,34 +328,6 @@
    "d": "2026-12-31T10:06+00:00",
    "m": [
     "ni"
-   ]
-  },
-  {
-   "n": "Bloomberg",
-   "type": "major",
-   "t": "China Set to Start With Measured Retaliation Over US Chip Curbs",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
-   "d": "2026-12-31T10:05+00:00",
-   "m": []
-  },
-  {
-   "n": "FT",
-   "type": "major",
-   "t": "Copper surges after Trump imposes new tariff",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-   "d": "2026-12-31T09:57+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Bloomberg",
-   "type": "major",
-   "t": "US Imposes Copper Tariffs, Fed Minutes Point to Rate Hikes, More",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnM5cUU5a0dwWVlHS0Z4ZFJXNGtTWVJhRTc5R3NpQ1RPcFhTUkpTMWFZM29kTE01ODgtV1FkZmVKZ2dsQTlzd1dodWtfaU5QS2ZubUhKeHlILUdfbmNpMmNRZHZjQUtqYm1CTnRlQ1ZXY2xidnRnS0pLT1dnWXZxMGdmcFpBUGI0ZXdtNWRhYTA5b2ZMVmNXbXM2aVZ4d1pibTJGeFpsOC1nenI5WVRv?oc=5",
-   "d": "2026-12-31T09:54+00:00",
-   "m": [
-    "cu"
    ]
   },
   {
@@ -273,61 +371,11 @@
    ]
   },
   {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "US copper cathode tariffs take effect, copper prices jump; spot premiums under pressure after the holiday.",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2pZeXhLYVg3Z3dhTFZjSHY3WHNITTFDWml2Y3BaZzlyNV9VS1Y3QTNKRjdUYUkwN2NCU2V1VDJUcmlLMVhHWTZoVFNWRU1UaDVfNjgxQVN2aGJ4RnRkZnpsYzVfdFRzWWcwWTZmZ0V2UExuTVBOd2FQd3E5RFdESFZheDVsWkdDQzd3b1R4UVhQTzBnVjFOWkl3TTlHT0Zvclh3UnlseUJUMThUblQxZG85ZGxnNjU5a0wwVVVVeWQ0YTkzWHl2OXE4VFUtWUZRN21GazdwaVNXVXFhTnZ3YW1GVS01WTF6Slpza2J3UGFpV24zaGp5Y0xZeFQ5NFNLNjdlQ1dSMlctdw?oc=5",
-   "d": "2026-12-31T09:38+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "Futures Surge While Spot Copper Trading Remains Thin [SMM North China Spot Copper]",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQnlMZ2ZzRXowUXdleklZa3BzNUNTLVNQejJBbFZqNXh2dTZHNHBoUXJDZkRSV3FTNm1YcUNNY2lEOElDbGxmcGY4SDRiMS1jcHZyZHN5bHV2M2VMSzdRN2QzVEU4RERNLUpkeFM3eGtxcVpzcnhDSzc1eW5FZGZTYnVjMVRZb0ZRZmF4UjF0Zm5xbTlhN0prSW5EUTdNOXBvazZ0RlNCRGJTRDgxMG9uX2tFc1ZIMXB5eGtYOUZ6b3dkeEx4Z2tXWWQ1V0g0YjJyLTlOUHZadE1qV0dQcU1sSlZWNjc0SDl6MFRB?oc=5",
-   "d": "2026-12-31T09:07+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "[SMM Nickel Sulphate Daily Review] On December 31, Cost Support Weakened, Nickel Sulphate Prices Declined",
-   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbm5uc1ZaNE8yMzVycC1Td0QwN2VoeDhHa0xCZWF5OS1KQ3FFNGFCYkZYNDdJOXNxUGJmOHlFUU5mQU1uVmpHWGc2a1dLT3RkVm50RUNnenVlUG5lZzc1bkhlak5yaWtlSzQzNzllbWNwWlloSzc3R0JXTVNheDI5OHJZZVhweHItc0huQTVDNktKcXJYSmNLUXBUSUw3SHJPemJidWdOQXdUdmZNaFR1akJvbHotZEREQkRXMUlMQW81dDhaN3ZIeFNQMGU5Qm8xTHhIYk1DYWFBLVJSMTZJM0ZCVlI1SVhtTGNVYXlQM2t3OWNXZlVhQ0Z3aE1VS1RzUzVXQTFxRQ?oc=5",
-   "d": "2026-12-31T08:36+00:00",
-   "m": [
-    "ni"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "US copper tariff boost triggers bear short covering; SHFE lead 2702 contract returns above short-term moving averages.",
-   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPS1NBNk94OXU5bGxfVV93VGlEVk5Lb3VLZ3V0T3Q3bkkzWG5RZWlaX09NSU5STUlJc1BqRDJwQTNES1hXZVZCb3lJbVJ4NlBub0JhOWRVdnRzT203NURENFJCVmdOcGlZUy01TUs5Uk5obVVUSG11VHl0Tl84NDhzVW9qNFVUVlNkWk9ZQlNVRFJwb0RINklXZzk4eWNYVEdlZnNwT3dYZ0R0WlgzYXJyX0JFTnNYdFE2aHVWZFdJeWVXQWg3UGpBTTA1R3ZZNVcwTXJzbUZ3MU9mVHduX2QzeHhhUUo1bGJkSGY4N3BobTlURFJYSm04ZW9jUWpGQmJRazhjS3REV29vRkpwek1LUDVNcC1uX3hQS1Nz?oc=5",
-   "d": "2026-12-31T08:33+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
    "n": "Reuters",
    "type": "major",
    "t": "What do Trump's new copper tariffs cover and who supplies the US?",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5",
    "d": "2026-12-31T08:11+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Bloomberg",
-   "type": "major",
-   "t": "Car Ban & Copper Tariffs, NYT Say US Weighing Iran Strikes, More",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXlYODhySFl2YnFQUTFSbGFwWkVsRU1oUHNzcjIzMkJyT2hESkxZWWlQZVAzNWRlVUk4SGdiMHdYbXp0aXdvUXV3MDF3VDdzTW1vcXhFRjE0VlZZNkJ4ZGNlakVCTzZVLVdzX2V4VEJrNzlmLVdZRFh0M2hiS3NmNTIzR0dBT3htbmlUdzBWeksza09JQTZIc25TbHhUeE1ja093M0VFZzVrNXIz?oc=5",
-   "d": "2026-12-31T07:30+00:00",
    "m": [
     "cu"
    ]
@@ -345,62 +393,19 @@
   {
    "n": "FT",
    "type": "major",
+   "t": "Copper surges after Trump imposes new tariff",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+   "d": "2026-12-31T04:27+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "FT",
+   "type": "major",
    "t": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVN6T29RQWxuX1RLX3dYTXNnRXp6V1dTcGhMdWRxZE1XTlpNMkVhYVFCMWZGNWp3ZGtBWWE4V1Y1VlVQaFM0eDBVM3RBbm1qZl9TMDJsZUhwaV92M3drLXF1Tm9WZnVVOEVjZjFmVkh2cjdIMzBybXJFdXdkTTd6S2tJZFI?oc=5",
    "d": "2026-12-31T00:09+00:00",
-   "m": [
-    "ni"
-   ]
-  },
-  {
-   "n": "Fastmarkets",
-   "type": "specialist",
-   "t": "Late publication of nickel, copper, lead warrant premiums",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXBJdWtQNFNwNllXa2Fka0dnZGxGd3EyblRLaEZnMU9uNjh2ZWlZZ0xHMDZ1RHVKTFhkbjZkR0ZzZm96blBBb25wcVJlVmpRRkdCdlNfMlp6Znpnbnpnc05nTjRHVUxoY2Voa0ZxUF9aSW1FUk5ndEQ3OFYzWC1OU1BfTHhfRHhaRUYxMVpaQ0t2Uy04NmhrMA?oc=5",
-   "d": "2026-12-30T20:40+00:00",
-   "m": [
-    "cu",
-    "ni"
-   ]
-  },
-  {
-   "n": "Mining.com",
-   "type": "specialist",
-   "t": "Codelco’s latest output drop puts reduced copper target in doubt",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
-   "d": "2026-12-30T16:34+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Northern Miner",
-   "type": "specialist",
-   "t": "Anglo pledges $100M in Chile copper spill relief",
-   "u": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
-   "d": "2026-12-30T16:22+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Mining.com",
-   "type": "specialist",
-   "t": "From dusty lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTZnb0stVTdSN2k1YVNIU3NHX21DVnp3RnpIekNwNEZTOTJuUHhNMUhBMUlmMEhrYWQ5LXJfQ25GNjR6bVVWREJWOG9rRWNzQTg1TEpRdDcyMWFCa0tBOTFOcGV0MWZtMm43dm9xVldYZGE3dU9Xb3ZuWTFobjQ4VVNRWUY?oc=5",
-   "d": "2026-12-30T14:29+00:00",
-   "m": [
-    "nd",
-    "dy",
-    "tb"
-   ]
-  },
-  {
-   "n": "The Oregon Group",
-   "type": "independent",
-   "t": "China’s Lygend in exclusive talks for $831 million Kabanga nickel stake as Chinese mine buying abroad hits multi-year high",
-   "u": "https://theoregongroup.com/latest-news/lygend-exclusive-talks-lifezone-kabanga-nickel-stake/",
-   "d": "2026-12-30T11:07+00:00",
    "m": [
     "ni"
    ]
