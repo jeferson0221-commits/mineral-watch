@@ -45,10 +45,10 @@
     "src": "te-ge"
    },
    "ex": {
-    "v": 11383.0,
+    "v": 11370.0,
     "unit": "USD/kg",
     "label": "Western dealer price, small lots",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "src": "smi"
    },
    "premium": true,
