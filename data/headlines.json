@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "n": "Mining.com",
+   "type": "specialist",
+   "t": "Copper price soars in New York as Trump imposes tariff on refined metal",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+   "d": "2027-01-01T00:52+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "WSJ",
+   "type": "major",
+   "t": "Copper Jan 2030 HGF30 (U.S.: Nymex)",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52ZjFPS01fR2JqOXRGRVJDTm5mMTZxS3VWNGNWWE9oRnN2ZnZsdDRadFNFZXFnZXRHczE1ZS15ZXBhcnh3WU04VEl3Q1pPdDV1QWhfWVNrSFZlc1lPMDVCUV8wWHFFX3cxR1lmYTJ4QQ?oc=5",
+   "d": "2026-12-31T22:06+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "Bloomberg",
    "type": "major",
    "t": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
@@ -73,13 +93,13 @@
    ]
   },
   {
-   "n": "AP",
-   "type": "major",
-   "t": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
-   "d": "2026-12-31T17:51+00:00",
+   "n": "SMM",
+   "type": "specialist",
+   "t": "Brazil spodumene falls 2.5% after lithium carbonate drop",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjVHZXNQbDNOVU1XSHZha3VkUFpvSTJuaDRKSGo5VTZHejZ4bUJHUlFOY1g3YldxSER5V2ZrejFFSFZieUlzVFVwRFJaSVlZLWpaZzB1RUZEM3ctZ2VrWHF6UE9GYldpdnRQa3ZsYmtwVlVMVERmLUl3M0pRQlNvZlh1cmFTR1Y1SHVuZmFWRHBuN2Y0YkFUOVlPNXFGVWZJMnYxSEhObnNQc1RER0s4X0E4VHRDQ3VDMVQ4Z2hwdUdEV2M2dDIySQ?oc=5",
+   "d": "2026-12-31T17:49+00:00",
    "m": [
-    "cu"
+    "li"
    ]
   },
   {
@@ -115,11 +135,11 @@
    ]
   },
   {
-   "n": "Bloomberg",
+   "n": "AP",
    "type": "major",
-   "t": "Watch Trump Announces 15% Tariff on Refined Copper",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbndUMWtKSEZNNmdtc0hwaTR5NHZ6U0xWWkNCUlg1VnF5VThPcUV0UG00eVUwamZ4MnRWS0dUQnNIaGV6X3J0TW1FODYtT1dkRVptd3hOc3hCZVRVUzFWNjRpc0s1alo3WmF6dm0yRzZFeU9PUmFVeUhlWXRPbGI5YTVlNU54dHFIeW5HRGRKWWtUX21BZ1paMzZDejdJLTg?oc=5",
-   "d": "2026-12-31T16:47+00:00",
+   "t": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
+   "d": "2026-12-31T17:17+00:00",
    "m": [
     "cu"
    ]
@@ -169,16 +189,6 @@
    "type": "major",
    "t": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-   "d": "2026-12-31T15:42+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "Mining.com",
-   "type": "specialist",
-   "t": "Copper price soars in New York as Trump imposes tariff on refined metal",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
    "d": "2026-12-31T15:42+00:00",
    "m": [
     "cu"
@@ -331,6 +341,14 @@
    ]
   },
   {
+   "n": "Bloomberg",
+   "type": "major",
+   "t": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
+   "d": "2026-12-31T10:05+00:00",
+   "m": []
+  },
+  {
    "n": "SMM",
    "type": "specialist",
    "t": "Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected.",
@@ -361,16 +379,6 @@
    ]
   },
   {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "SMM Cobalt Market Weekly: Year-End Trading Quiet as Supply Chain Awaits Post-Holiday Direction",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWncyckZDbjQ2YUEtdGJBUmUtVkhyN1kyZnpQdVcwcFhFNTdQTXMyZldvZDdoa2NPcGdEZVNzTU5uQkdtVExpSXlydFdLcVBPS1hsNlJLYW1uMU9aTGJzNDNqMkhodm9ZSzNJQTB2OVFhdkNXUUE0RFhVdWRzb19nRU9Nb2VPWi1kRGhoVHpBN19pQkNGZjF2VTk4X2JCLWdiNFVnY2lQVjJSMnl2YUJWOTJwUE03Y2VNdTN6RUZNN20wbzZBdjBYMi1TblZtSFJHMUtzTHhUcFBkS3pHX0Ruc09UZmx6LWpOSjN0QzJsdVJ6Xzg4X1ZYaTFDdHI?oc=5",
-   "d": "2026-12-31T09:39+00:00",
-   "m": [
-    "co"
-   ]
-  },
-  {
    "n": "Reuters",
    "type": "major",
    "t": "What do Trump's new copper tariffs cover and who supplies the US?",
@@ -395,19 +403,9 @@
    "type": "major",
    "t": "Copper surges after Trump imposes new tariff",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-   "d": "2026-12-31T04:27+00:00",
+   "d": "2026-12-31T04:26+00:00",
    "m": [
     "cu"
-   ]
-  },
-  {
-   "n": "FT",
-   "type": "major",
-   "t": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVN6T29RQWxuX1RLX3dYTXNnRXp6V1dTcGhMdWRxZE1XTlpNMkVhYVFCMWZGNWp3ZGtBWWE4V1Y1VlVQaFM0eDBVM3RBbm1qZl9TMDJsZUhwaV92M3drLXF1Tm9WZnVVOEVjZjFmVkh2cjdIMzBybXJFdXdkTTd6S2tJZFI?oc=5",
-   "d": "2026-12-31T00:09+00:00",
-   "m": [
-    "ni"
    ]
   }
  ]
