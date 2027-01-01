@@ -13,8 +13,8 @@
   {
    "n": "WSJ",
    "type": "major",
-   "t": "Copper Jan 2030 HGF30 (U.S.: Nymex)",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52ZjFPS01fR2JqOXRGRVJDTm5mMTZxS3VWNGNWWE9oRnN2ZnZsdDRadFNFZXFnZXRHczE1ZS15ZXBhcnh3WU04VEl3Q1pPdDV1QWhfWVNrSFZlc1lPMDVCUV8wWHFFX3cxR1lmYTJ4QQ?oc=5",
+   "t": "Copper Mar 2032 HGH32 (U.S.: Nymex)",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QWWpjTm9NRm5NZFhXTERRMndRajM5Xzg3eXpxT2N2UzNhUWx1NWFCV0NMNkdGRGhtQWNpNlZFbWxwVEtPTEhjaVBFUGJGYW1Zblh3ZWpCZlZyS2ppWDhLS3BRNHBKQ21zRVl2SHJXZw?oc=5",
    "d": "2026-12-31T22:06+00:00",
    "m": [
     "cu"
@@ -31,16 +31,6 @@
    ]
   },
   {
-   "n": "WSJ",
-   "type": "major",
-   "t": "Copper Jumps After U.S. Imposes New Tariff",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-   "d": "2026-12-31T20:02+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
    "n": "CNBC",
    "type": "major",
    "t": "Copper surges as White House imposes 15% tariff",
@@ -51,11 +41,11 @@
    ]
   },
   {
-   "n": "Reuters",
+   "n": "WSJ",
    "type": "major",
-   "t": "Trump hits refined copper imports with 15% tariff",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "d": "2026-12-31T18:51+00:00",
+   "t": "Copper Jumps After U.S. Imposes New Tariff",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+   "d": "2026-12-31T19:26+00:00",
    "m": [
     "cu"
    ]
@@ -65,7 +55,7 @@
    "type": "major",
    "t": "Canaccord Genuity's George Gianarikas discusses the race for rare earths",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWdFWHJQZVloTU1WLVRKS3dmR2Y0eHZpUkgzWVNMQUpmRGFJaXdab0l1bnhXdGU4WE02SWY4LTBjSHNsbXVfNmN5bFRHb0JJdndQZ0podEFMNUU5ZTY2QlhrU3hFZ1JkOXZTYUkzR0JzSjVjcVM0aDZCNTQ1WDIycTUyaTdDQXhxQzFpWG8tZGRoTGd1Y3diakpNWjZwdk9vTThoZGZuRlZnekhaV0VSNDdHWk8?oc=5",
-   "d": "2026-12-31T18:30+00:00",
+   "d": "2026-12-31T18:31+00:00",
    "m": [
     "nd",
     "dy",
@@ -100,16 +90,6 @@
    "d": "2026-12-31T17:49+00:00",
    "m": [
     "li"
-   ]
-  },
-  {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "d": "2026-12-31T17:38+00:00",
-   "m": [
-    "cu"
    ]
   },
   {
@@ -403,7 +383,27 @@
    "type": "major",
    "t": "Copper surges after Trump imposes new tariff",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-   "d": "2026-12-31T04:26+00:00",
+   "d": "2026-12-31T04:27+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "d": "2026-12-31T03:10+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Trump hits refined copper imports with 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "d": "2026-12-31T02:55+00:00",
    "m": [
     "cu"
    ]

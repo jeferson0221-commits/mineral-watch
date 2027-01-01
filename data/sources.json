@@ -27,17 +27,17 @@
  "te-cu": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/copper",
-  "d": "2026-12-31"
+  "d": "2027-01-01"
  },
  "te-ni": {
   "n": "Trading Economics",
   "u": "https://tradingeconomics.com/commodity/nickel",
-  "d": "2026-12-31"
+  "d": "2027-01-01"
  },
  "te-fx": {
   "n": "Trading Economics, USD/CNY 6.669",
   "u": "https://tradingeconomics.com/china/currency",
-  "d": "2026-12-31"
+  "d": "2027-01-01"
  },
  "smm-re": {
   "n": "SMM weekly review (China)",

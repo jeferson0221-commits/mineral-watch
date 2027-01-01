@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "usdcny": 6.669,
  "note": "Yuan prices are converted straight at 6.669 per dollar. Chinese domestic quotes usually include 13% VAT and this is not stripped out.",
  "items": {
@@ -204,7 +204,7 @@
     "v": 6.03,
     "unit": "USD/lb",
     "label": "Copper benchmark",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "src": "te-cu"
    },
    "d30": {
@@ -221,15 +221,15 @@
     "v": 14675.0,
     "unit": "USD/t",
     "label": "Nickel benchmark",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "src": "te-ni"
    },
    "d30": {
-    "p": -8.42,
+    "p": -8.02,
     "src": "te-ni"
    },
    "y1": {
-    "p": -12.86,
+    "p": -12.44,
     "src": "te-ni"
    }
   },
