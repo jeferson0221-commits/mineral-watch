@@ -5,7 +5,7 @@
    "type": "major",
    "t": "US chip curbs on China set to become law, risking renewed trade tensions",
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-   "d": "2027-01-01T20:39+00:00",
+   "d": "2027-01-01T22:45+00:00",
    "m": []
   },
   {
@@ -27,6 +27,16 @@
    "m": []
   },
   {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Reaction to US imposing import tariffs on refined copper",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+   "d": "2027-01-01T05:42+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "Mining.com",
    "type": "specialist",
    "t": "Copper price soars in New York as Trump imposes tariff on refined metal",
@@ -41,6 +51,16 @@
    "type": "major",
    "t": "Copper Jan 2030 HGF30 (U.S.: Nymex)",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52ZjFPS01fR2JqOXRGRVJDTm5mMTZxS3VWNGNWWE9oRnN2ZnZsdDRadFNFZXFnZXRHczE1ZS15ZXBhcnh3WU04VEl3Q1pPdDV1QWhfWVNrSFZlc1lPMDVCUV8wWHFFX3cxR1lmYTJ4QQ?oc=5",
+   "d": "2026-12-31T22:06+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "WSJ",
+   "type": "major",
+   "t": "Copper Mar 2032 HGH32 (U.S.: Nymex)",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QWWpjTm9NRm5NZFhXTERRMndRajM5Xzg3eXpxT2N2UzNhUWx1NWFCV0NMNkdGRGhtQWNpNlZFbWxwVEtPTEhjaVBFUGJGYW1Zblh3ZWpCZlZyS2ppWDhLS3BRNHBKQ21zRVl2SHJXZw?oc=5",
    "d": "2026-12-31T22:06+00:00",
    "m": [
     "cu"
@@ -173,6 +193,16 @@
   {
    "n": "Reuters",
    "type": "major",
+   "t": "Trump hits refined copper imports with 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "d": "2026-12-31T16:52+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
+   "n": "Reuters",
+   "type": "major",
    "t": "Copper miners rise as Trump announces tariffs on refined copper imports",
    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
    "d": "2026-12-31T15:52+00:00",
@@ -218,18 +248,6 @@
    "d": "2026-12-31T15:42+00:00",
    "m": [
     "cu"
-   ]
-  },
-  {
-   "n": "Mining.com",
-   "type": "specialist",
-   "t": "US-China rare earth feud risks ‘domino effect,’ mining CEO says",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVplbUgwQmF4NkN2eWRrMVJvN0p4bEhfY1NLNE9YZnBUOVVIQ2pzU0lfdnJPeUljelotU191SHFPMHMxOGNNOHRkcXlkUDZoQnlfWjBsZjI5b0hjc2d5QkxQT09Zbkx5aE11SlFoTW1UbWdNcTB1MmJqa3JpekMzS1NJeHpPZ0Vjck9uaEdid2Y4UQ?oc=5",
-   "d": "2026-12-31T15:14+00:00",
-   "m": [
-    "nd",
-    "dy",
-    "tb"
    ]
   },
   {
@@ -317,6 +335,16 @@
    ]
   },
   {
+   "n": "Reuters",
+   "type": "major",
+   "t": "Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFNGZlVhSXRnNjhZVlctNGxKbDBmQ1VCQV9xd2VNUHgtMlpHZzN1d29FMXJtYTZ2TFBfSWlBNnFpeWZjWEo4OEMzbEhmbFVBa1o4eEx4WlNTNUxsSUJVeEZGN000UklfTjJaXzNpQld2d3RKaHpRRGRxUVAwSm14LVo0ZU5hd2h6MlRN?oc=5",
+   "d": "2026-12-31T11:46+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "SMM",
    "type": "specialist",
    "t": "PV frame rates stable, schedules flat; aluminum dips weakly, copper rebounds on tariff policy.",
@@ -337,36 +365,6 @@
    ]
   },
   {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "[SMM Analysis] Bare Bright Copper Payable Indicator Breaks Through 100%: Why Is It Hard to Pull Back in the Short Term?",
-   "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNmZQZWdnVkFEb3F1WVpWYzNKZVdVSzZxQ1lka1VrX0VFekVZaTV2UGFvY2NkY3BoX3pxajNWUmg4cWdaUWZwZG4zODZKaTlOa2VNUjNNcFczU2VxSFFxMzZsOFRhMU9tTENxOW56RWVGYktQSVRlZ0RJbXhSbUREeVluMmozZWNJbXc5Nld1VHhvd05MTXlDaTdtTTVjbFFjdTVST3JUWUxIZTd5eXdNX045SXBndEtXRTZFdkdUdUtyZlg2bWJnVWFBZWRKOVY4b2RwREVOcThtbHJ0SWtwLTlRQmxyUF9McWpTaHNEVVhMNVBFbWh6bTdPMm1xYzFRRnZfZFVDcXJ0bnJfNVJUM1JwSzFoM2xU?oc=5",
-   "d": "2026-12-31T10:24+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "SPIC Starts First 400 kA Copper-Embedded Graphitised Cathode Cell",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXJUYmVmajRMdkpRVWRDYjJNdDJuempqclhHT3hWdjB2WXlnamlXVVdLWEM3eTluTkxoOHMyU1IzVU9NUTJSMldWSkJ2R21TRm5fT3p6U19uZ3dGdGIxYm5HTEdZZ0dZeXZRNE0wNmdfTDQzay13aUl2Qmh1NTlQMzhwV3NWelZwc2VncWpJVGFQUzN6bHUwcmFpeEZYNGhYRVh5bW0xNjB5cGYwcmJ2cHh1el9GdWU0cTVvT2tvdWdxaGVRWWpMMmtvMnhNbHdKZU84T1VvQQ?oc=5",
-   "d": "2026-12-31T10:18+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "SMM Analysis | Nickel fell towards NPI in December, cutting the discount to its narrowest since at least 2022",
-   "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSFFobWFERWRsOHo2YUxTRWltZHFmajhtTm9KdnE4NmoxV0NwZjd6Mm1FY1RIRDZCSkJ6ZGtwVkd3NF9BNkxiU1NnUHFiVm1hcXNDM3hmcnktbXRjZHB0NHpDRnNoX2cycVJuLXpITmdrcWVhVWUybW1XUWlxc3lEQjJVcGVGNTlreXlkejJiUEl5OHEzQ3B3ckRSMXV2SHlwTHJRT3VWWWZEV0o5MkhBQXhsRjJ3Vk53NjhZRG1EdUl3eTFHbHIzUUJXR0dmalBlVFhzdEhyVU5rNW8xZ2MyNWVrTjBySm1UcUxHZUZDYUU3RmREZzU3QzJrS0UyNjVLNEF2ek9KUGItbDZoZFE?oc=5",
-   "d": "2026-12-31T10:06+00:00",
-   "m": [
-    "ni"
-   ]
-  },
-  {
    "n": "Bloomberg",
    "type": "major",
    "t": "China Set to Start With Measured Retaliation Over US Chip Curbs",
@@ -375,13 +373,13 @@
    "m": []
   },
   {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Reaction to US imposing import tariffs on refined copper",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
-   "d": "2026-12-31T09:42+00:00",
+   "n": "SMM",
+   "type": "specialist",
+   "t": "Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected.",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNclB1eHd6OVJ1cEFLRmdfMHFlYzM4clZ3OVgtSHhfWkdDeUFuQlY3V2hILXpVM3dXdnR1ZHBSLVFhS0xZejY2YTVLbU9EQjhlOGNDcGlMbE84SnJId29fMkk5a3RMdnVjNzRENG9URHlKeFFVVUxfMnFzSnVuMWRuVkJQUWdyTHNwUEk2TlcxWWl5S192S29EaEUxQTl4QUVRNDJKSGxSdDdaRzVsVHNPYU5keVFGRlM4eEllRzlmNVZ4QXgyaHFDWjJqR1N1WHBKSEFCZXpBUkFTX3JBVnRyUnFVZllINmRvVHplLTdoTk9KWkp1MEpB?oc=5",
+   "d": "2026-12-31T09:53+00:00",
    "m": [
-    "cu"
+    "li"
    ]
   },
   {
@@ -395,11 +393,11 @@
    ]
   },
   {
-   "n": "Reuters",
-   "type": "major",
-   "t": "What do Trump's new copper tariffs cover and who supplies the US?",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5",
-   "d": "2026-12-31T08:11+00:00",
+   "n": "SMM",
+   "type": "specialist",
+   "t": "US copper cathode tariffs take effect, copper prices jump; spot premiums under pressure after the holiday.",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2pZeXhLYVg3Z3dhTFZjSHY3WHNITTFDWml2Y3BaZzlyNV9VS1Y3QTNKRjdUYUkwN2NCU2V1VDJUcmlLMVhHWTZoVFNWRU1UaDVfNjgxQVN2aGJ4RnRkZnpsYzVfdFRzWWcwWTZmZ0V2UExuTVBOd2FQd3E5RFdESFZheDVsWkdDQzd3b1R4UVhQTzBnVjFOWkl3TTlHT0Zvclh3UnlseUJUMThUblQxZG85ZGxnNjU5a0wwVVVVeWQ0YTkzWHl2OXE4VFUtWUZRN21GazdwaVNXVXFhTnZ3YW1GVS01WTF6Slpza2J3UGFpV24zaGp5Y0xZeFQ5NFNLNjdlQ1dSMlctdw?oc=5",
+   "d": "2026-12-31T09:38+00:00",
    "m": [
     "cu"
    ]
