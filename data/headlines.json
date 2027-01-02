@@ -1,12 +1,23 @@
 {
  "items": [
   {
-   "n": "Reuters",
+   "n": "FT",
    "type": "major",
-   "t": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-   "d": "2027-01-01T22:45+00:00",
+   "t": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1NzeTZ0QlBfNW9LZl9uRlVWV0d2MTJpbFFTOWY5elVxRTRWU0ZpU0gtbkNlb3VQOFFOQXJaYnFTR2tXczFXV0dweFVkQ1JVT2FXYUJ6S29iNzgxdFlGNUQtWDBtSGdWZUhtUURmLVk1VjZMRWdoZWh2YUlZN0N3SlYzT18?oc=5",
+   "d": "2027-01-02T05:00+00:00",
    "m": []
+  },
+  {
+   "n": "SMM",
+   "type": "specialist",
+   "t": "US crude, copper, zinc rose yearly; aluminum, lead, tin, nickel fell; SHFE silver dropped over 43%.",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcmRJMDAtSUsya2dubnNTTmRQOXJXeTR3WUdCSnQyMk5KWi1pZ1RYaGtrd0l2aHh3YlNsSDdCQmlSOGpUSnR2aUw2V3JJRXhOMkl6ckE5VW5CRmdNM1ZzM1JSZmYtdE9Ya0lzLWpaaUdHRy1GSE9YQjVIdmNjOE55ZmxKWlRFLWh1MU9NVmZFM3Nwb3BIdjZqOEtwMDdjSmhISjVLVXpYUzFheWZEaDVHM09ZLWx1eVl5Z2JtME16RGQ1TkZ0bkxRMFprRmRWWXdmQk54VGxFMERmdXVFMWtDWnFOc1JBc0tTU0RmQ3B5NU11UkJNSVZxaQ?oc=5",
+   "d": "2027-01-02T01:38+00:00",
+   "m": [
+    "cu",
+    "ni"
+   ]
   },
   {
    "n": "SMM",
@@ -87,6 +98,16 @@
    ]
   },
   {
+   "n": "FT",
+   "type": "major",
+   "t": "Copper surges after Trump imposes new tariff",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+   "d": "2026-12-31T20:31+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "WSJ",
    "type": "major",
    "t": "Copper Jumps After U.S. Imposes New Tariff",
@@ -139,6 +160,16 @@
    ]
   },
   {
+   "n": "AP",
+   "type": "major",
+   "t": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
+   "d": "2026-12-31T17:51+00:00",
+   "m": [
+    "cu"
+   ]
+  },
+  {
    "n": "SMM",
    "type": "specialist",
    "t": "Brazil spodumene falls 2.5% after lithium carbonate drop",
@@ -146,16 +177,6 @@
    "d": "2026-12-31T17:49+00:00",
    "m": [
     "li"
-   ]
-  },
-  {
-   "n": "Reuters",
-   "type": "major",
-   "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "d": "2026-12-31T17:38+00:00",
-   "m": [
-    "cu"
    ]
   },
   {
@@ -181,11 +202,11 @@
    ]
   },
   {
-   "n": "AP",
+   "n": "Reuters",
    "type": "major",
-   "t": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
-   "d": "2026-12-31T17:17+00:00",
+   "t": "Trump hits refined copper imports with 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "d": "2026-12-31T16:52+00:00",
    "m": [
     "cu"
    ]
@@ -193,8 +214,8 @@
   {
    "n": "Reuters",
    "type": "major",
-   "t": "Trump hits refined copper imports with 15% tariff",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
    "d": "2026-12-31T16:52+00:00",
    "m": [
     "cu"
@@ -261,16 +282,6 @@
    ]
   },
   {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "Tianhua New Energy: Subsidiary signs termination agreement for lithium hydroxide offtake agreement with Ford",
-   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRXdwSUdCUXFzeGF6ZDAwREJ3eUVnNmxlMVFjV1RINEVZNHpkTmJIRWpxSzRWcEtBOG1QaklXc1BjWDN3b3pZZ0dPMEtVQ2ROS3JzSkJSbzhXNjl2UE9zQXZyclYxbV85eGNTYVJvdUY4NzZBcWNXUEY4cE90b0xNNHFYVmRYRzRjTUlXQ2VtbG9rU1Nzd2FqbWRhdUJPbVNCOTl0dktXOTQ5X1lZOUQyZ2w4NVJXZUxzQko4a25rUDBMbUZNX2pCcmg1ejhkSW9UM2pBUGNXcUtuYzlSTmRubkpGb1NLdUJIUGNzV1I0R2tOWE9sd1JCWnpKOEJmaTFya0M5ZVI0cGxZek1TUm9V?oc=5",
-   "d": "2026-12-31T14:55+00:00",
-   "m": [
-    "li"
-   ]
-  },
-  {
    "n": "Fastmarkets",
    "type": "specialist",
    "t": "Fastmarkets discontinues cif CJK lithium hydroxide midpoint transitional spread, calculation prices",
@@ -327,8 +338,8 @@
   {
    "n": "SMM",
    "type": "specialist",
-   "t": "Will tariffs rewrite copper's yearly chart? COMEX, LME, and SHFE copper all surge on the last trading day.",
-   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNmtPbnJraFN3UkNYTkFtRVNLWVFZUXAySWpsRDNkcUFncy1ueDdjTXRkejJ5SUI1WG1raDllVmV5bU9CS1FTV0E5bVowMGVkaUQteEI0UFJqU1RhdG42amx4b0R2eTJaeFZfdERuc0I5OTdTTjR1Sm5Od3F3SVYxOXNaVE1zUTNzZHFRcFNtYndsZjd2dzVYUWlKMG9nX0Zfall4Y05YcWZOdVVTbm9oOWFrNWFnOFU1RlpGN09OQTF4bzg4MU5RZHVFUm9McjcxdFpDTEgzUlRYYnVUTlY5MzAtZXhVM24zS3BqX1FGT1NnWUlDNk9YN3FFTko4VWRydEt3OXgtMA?oc=5",
+   "t": "COMEX, LME, and SHFE copper surge on the last trading day; tariffs may reshape the yearly chart.",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeDlPakZNOUd6NVlIc3lYUFFsZ1hQZG1QVmRENC1TREVRMWpLSHZIT3pkLXdwRUFZQ3Q1TF96ODJkdVdidFlOXzNBQllLTzFhblU0aUFHTXo5UTU2a01pd0I0NGEwNlB5c1NGbGt2aWxLS1VlNFdJOEpzenFYbU9jYXFCZ1RtbGdNRDVIUHRfa2oxU0dDSzduWXgyTm5PREdpMTRBakt3b09tc1MxOWRlcmFSU0loSFVCQS1rREllVEEwSWFhbHNVb2g3cEVCU1lfaG93TGd0X3h5a2piMjZaX3FIQzFmR2lrR1ZfR3hGSXEwbkY0dUJQSEJ6OA?oc=5",
    "d": "2026-12-31T12:19+00:00",
    "m": [
     "cu"
@@ -347,12 +358,20 @@
   {
    "n": "SMM",
    "type": "specialist",
-   "t": "PV frame rates stable, schedules flat; aluminum dips weakly, copper rebounds on tariff policy.",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWQ3eVBNQWQ0cE5RQmhtLS1FZ2ZvVkJSelp1U3hfaDRobkdqMFRNejJ1aTFDQldqZFNIUFN2UTNGSmJEUkxzV0JDMW9xRGxvQ1ZhZGJzTEhDSFY2RXV5YmY5NWxfNnFaSkplbUl0TVU4TzRHdHduckRCanhNdkFvV25EZHBLNEVNNGhrdHgyZktyeGg2LTZ1M1RISUVDczJzTjR5ZlRUaVNzLUVmN3JvUkNsY1ExS1hKWElQSzRIS2xYY1Q4R1kyN1lYN19wN3NocGU2eGJWMWt4d0JaSFUtNkRXSnVMVkZOR3Y3WUxIWDhEc3E3aWdadA?oc=5",
-   "d": "2026-12-31T11:09+00:00",
+   "t": "US tariff policy strikes like a thunderbolt, copper prices surge violently [Wenhua Observation]",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZnUtUW0zWVpDLWxBbEJDcjE5UkNHM19zYmVySHM1c3hxTzJqUGJKMWJuYnRwVjVHOTFXejg3dzRVenVOa2JOSzZjOHh4dUhYS2hua1dLRG9OUDg5cmJvNjZZWW82dnBVWjMzeGZnd3lrVzlySW5pSEtjQnhVeTJnRjBQRDJURWRhVkd4ZEM2X2x2YVN1YWFqRjZ1TzNpckV3VVZJczJfRXZveEJVREtsZFVPZlJmSTNiMERKTVRMd3VfMEdlV1owQUdHVlF3QTQ3aGRiOHp0UkU4Z1RXc0l1a2xUOUlrTTVBQXRpNFJ1aW4tTU1nQ3hWXzhFOA?oc=5",
+   "d": "2026-12-31T11:12+00:00",
    "m": [
     "cu"
    ]
+  },
+  {
+   "n": "SMM",
+   "type": "specialist",
+   "t": "India Readies Guidelines for $312.67m Critical Mineral Processing Incentive Scheme",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3prdHR0aTZFa3M0Z0o3OThWRTBfREcwemt3U0FKSURoeVF2ZDZaSmpuUEtqR0FiRThDMFFyRGt6VjdMenlJRFhja2xZZDhLeGRiTnQtb1MtNWxuaTYwT1hnMTZvUG45YUEyMENMelZib3NROUxzYmhtNm56cml2QlYxUnFwWUdHaWw0bGJPcEtqcEo4NDlLYXAyd2tKbTJ4aDlmWEJock5OVFl0MkJ1d2ltMFZzZzlxN3ZuZ3ZhUm5BMGhLazQxbVBVZEpJSFlhNkJpNFdjd1Y1TVFCNjN0cVdqOVIycGtzQXVr?oc=5",
+   "d": "2026-12-31T10:47+00:00",
+   "m": []
   },
   {
    "n": "Bloomberg",
@@ -380,26 +399,6 @@
    "d": "2026-12-31T09:53+00:00",
    "m": [
     "li"
-   ]
-  },
-  {
-   "n": "The Oregon Group",
-   "type": "independent",
-   "t": "US imposes 15% tariff on refined copper from January 1",
-   "u": "https://theoregongroup.com/latest-news/us-15-percent-tariff-refined-copper-january-2027/",
-   "d": "2026-12-31T09:40+00:00",
-   "m": [
-    "cu"
-   ]
-  },
-  {
-   "n": "SMM",
-   "type": "specialist",
-   "t": "US copper cathode tariffs take effect, copper prices jump; spot premiums under pressure after the holiday.",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2pZeXhLYVg3Z3dhTFZjSHY3WHNITTFDWml2Y3BaZzlyNV9VS1Y3QTNKRjdUYUkwN2NCU2V1VDJUcmlLMVhHWTZoVFNWRU1UaDVfNjgxQVN2aGJ4RnRkZnpsYzVfdFRzWWcwWTZmZ0V2UExuTVBOd2FQd3E5RFdESFZheDVsWkdDQzd3b1R4UVhQTzBnVjFOWkl3TTlHT0Zvclh3UnlseUJUMThUblQxZG85ZGxnNjU5a0wwVVVVeWQ0YTkzWHl2OXE4VFUtWUZRN21GazdwaVNXVXFhTnZ3YW1GVS01WTF6Slpza2J3UGFpV24zaGp5Y0xZeFQ5NFNLNjdlQ1dSMlctdw?oc=5",
-   "d": "2026-12-31T09:38+00:00",
-   "m": [
-    "cu"
    ]
   }
  ]
